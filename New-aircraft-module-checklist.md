@@ -1,4 +1,4 @@
-This checklist describes the work needed to add support for a new aircraft module in Liberation. The same steps apply to both official modules and mods, though mods are often held to a lower standard.
+This checklist describes the work needed to add support for a new aircraft module in Retribution. The same steps apply to both official modules and mods, though mods are often held to a lower standard.
 
 The content below the line can be copied into the FR for tracking the work. Copy the source rather than the rendered view to preserve formatting in the bug. Mods should replace the first task (pydcs export) with the instructions in [[Modded aircraft support|Modded-Aircraft-Support]].
 
@@ -8,14 +8,14 @@ The tasks below are rated P0-P2 to indicate their importance:
 
 Priority | Description
 --- | ---
-P0 | Required. Module will not function in Liberation without completing these tasks. _Must_ be addressed before shipping in a release.
+P0 | Required. Module will not function in Retribution without completing these tasks. _Must_ be addressed before shipping in a release.
 P1 | Most modules complete these tasks. Commonly available features will not be available for the module if these tasks are skipped. Expect bug reports. Should be addressed before shipping in a release.
 P2 | Many modules don't complete these tasks. Completing these tasks is required for complete functionality. Can be addressed in future releases.
 
 - [ ] P0: pydcs export
   1. Export latest DCS data by following the instructions at the top of [pydcs_export.lua](https://github.com/pydcs/dcs/blob/master/tools/pydcs_export.lua)
   2. Send PR to pydcs
-  3. Update Liberation to the latest DCS
+  3. Update Retribution to the latest DCS
 - [ ] P0: Add unit data to `resources/units/aircraft`. See [the F-16C data](https://github.com/dcs-retribution/dcs-retribution/blob/develop/resources/units/aircraft/F-16C_50.yaml) for a complete example.
   - [ ] P0: Price. Compare to similar aircraft to determine what the price should be.
   - [ ] P0: Variants. These are the names that will be used in the UI. At least one is required, but variants should be added for faction-specific types as necessary (e.g. a CF-18 variant for the Canadian F/A-18).

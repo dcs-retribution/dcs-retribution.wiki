@@ -1,5 +1,5 @@
 # Overview
-Frontline movement in DCS: Liberation is based on the results of the running battle between ground units deployed out of the frontline's connected Control Points.  The frontline can come no closer than 5km to an uncaptured Control Point at the start of a mission.  The location of the frontline is based upon the relative Strength Ratings of the connected Control Points.
+Frontline movement in DCS: Retribution is based on the results of the running battle between ground units deployed out of the frontline's connected Control Points.  The frontline can come no closer than 5km to an uncaptured Control Point at the start of a mission.  The location of the frontline is based upon the relative Strength Ratings of the connected Control Points.
 
 # Base Strength
 ## Maximum and Minimum

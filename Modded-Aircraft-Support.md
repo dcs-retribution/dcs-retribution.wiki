@@ -2,7 +2,7 @@
 
 Well, we could, but... 
 
-It takes a lot of time to add support for a mod in Liberation. We prefer using the free time we can allocate to Liberation to develop features that will benefit the whole community of Liberation users.
+It takes a lot of time to add support for a mod in Retribution. We prefer using the free time we can allocate to Retribution to develop features that will benefit the whole community of Retribution users.
 
 > I'm willing to support the mod in liberation myself!
 
@@ -10,7 +10,7 @@ Here is how to do it:
 
 ## Pre-requisites: 
 
-* A development environment for DCS Liberation, see [Developer's Guide](Developer's-Guide)
+* A development environment for DCS Retribution, see [Developer's Guide](Developer's-Guide)
 * Basic Python programming knowledge
 * Basic Lua programming knowledge
 * A DCS World open beta installation
@@ -19,7 +19,7 @@ Here is how to do it:
 
 Adding support for a modded aircraft is much more complicated than adding its name in a faction file.
 
-In order for a modded aircraft to work with Liberation, we need to generate a data export for it to work with [pydcs](https://github.com/pydcs/dcs)
+In order for a modded aircraft to work with Retribution, we need to generate a data export for it to work with [pydcs](https://github.com/pydcs/dcs)
 
 Pydcs is the library we use to generate the .miz files, it is awesome, but it is not magical and can't support modded content natively if we don't tell it how do to do it. Its database also need to be updated every time DCS is updated.
 
@@ -61,7 +61,7 @@ These file contains a lot of metadata we need to be able to generate missions, s
 
 ## Step 2: Pydcs extensions injection:
 
-Once you've created your extension, you need to inject it's content into the pydcs version run by Liberation. In the Python file you created for the mod, decorate each unit type with either `@planemod`, `@vehiclemod`, or `@helicoptermod`. For example:
+Once you've created your extension, you need to inject it's content into the pydcs version run by Retribution. In the Python file you created for the mod, decorate each unit type with either `@planemod`, `@vehiclemod`, or `@helicoptermod`. For example:
 
 
 ```python
@@ -141,9 +141,9 @@ For campaign start setup and mod settings support, add your plane to the files [
         modLayout.addWidget(frenchpack, 6, 1)
 ```
 
-## Step 3 : Liberation flight planner database setup:
+## Step 3 : Retribution flight planner database setup:
 
-### DCS Liberation 7
+### DCS Retribution
 
 The aircraft preferences per task are kept in each aircraft's yaml file in `resources/units/aircraft/*.yaml`. Each task is assigned a weight describing the aircraft's relative strength at the given task. Aircraft with a higher weight for a given task will be preferred over those with a lower weight. If a task is omitted from the yaml file, the aircraft will not be capable of performing that mission type. For example:
 
@@ -184,11 +184,11 @@ tasks:
   TARCAP: 460
 ```
 
-The hornet has a BAI weight of 740 while the viper has a BAI weight of 750. Liberation will prefer choosing vipers to hornets when deciding which aircraft is better suited to BAI.
+The hornet has a BAI weight of 740 while the viper has a BAI weight of 750. Retribution will prefer choosing vipers to hornets when deciding which aircraft is better suited to BAI.
 
-Aircraft can have identical weights for a task. When multiple aircraft have the same weight for a task, they are treated as equal by Liberation. Selection criteria vary by many factors; one may be chosen randomly from the set of equal aircraft, one may be chosen arbitrarily, or a different but similar aircraft may be chosen. **These weights are only guidelines.** Use them to give Liberation hints about which aircraft are better at each task.
+Aircraft can have identical weights for a task. When multiple aircraft have the same weight for a task, they are treated as equal by Retribution. Selection criteria vary by many factors; one may be chosen randomly from the set of equal aircraft, one may be chosen arbitrarily, or a different but similar aircraft may be chosen. **These weights are only guidelines.** Use them to give Retribution hints about which aircraft are better at each task.
 
-For an overview of all tasks and weights in Liberation, run `dcs_liberation.exe dump-task-priorities` (from the command line). That will dump `Liberation/Debug/priorities.yaml` to your DCS Saved Games directory.
+For an overview of all tasks and weights in Retribution, run `dcs_liberation.exe dump-task-priorities` (from the command line). That will dump `Retribution/Debug/priorities.yaml` to your DCS Saved Games directory.
 
 ### DCS Liberation 6
 
@@ -220,7 +220,7 @@ and the following line after the weapons definition class:
 
 ## Step 5: Factions
 
-See [Custom Factions](Custom-Factions) and add the mods to the appropriate factions. If there are no appropriate factions, create a new one, but you don't need to worry about breaking existing factions by "requiring" the mod; Liberation will filter out mods that the player doesn't use.
+See [Custom Factions](Custom-Factions) and add the mods to the appropriate factions. If there are no appropriate factions, create a new one, but you don't need to worry about breaking existing factions by "requiring" the mod; Retribution will filter out mods that the player doesn't use.
 
 ## Step 6: Resource files for aircraft
 

@@ -1,4 +1,4 @@
-# How to get DCS Liberation?
+# How to get DCS Retribution?
 ## Download:
 You have two choices, either download a stable or a preview release:
 
@@ -9,25 +9,25 @@ You have two choices, either download a stable or a preview release:
 ## Installation:
 
 1. Extract the zip file to any directory other than Program Files and Program Files (x86). C:\Users\<Username>\Saved Games\ is a recommended location (it would look like C:\Users\<Username>\Saved Games\dcs_liberation\ when you're done). This _will be_ the install directory. It should preferably be a directory that's accessible without requiring Administrator privileges. Otherwise, in the shortcut's compatibility tab, select "Run this program as an administrator". 
-2. Then launch `liberation_main.exe` to launch DCS Liberation.
+2. Then launch `liberation_main.exe` to launch DCS Retribution.
 
 First launch splash screen
 
-![DCS Liberation first launch screenshot](https://user-images.githubusercontent.com/67376231/140951014-5dab4087-35e5-404e-a4e5-007db927bdb6.png)
+![DCS Retribution first launch screenshot](https://user-images.githubusercontent.com/67376231/140951014-5dab4087-35e5-404e-a4e5-007db927bdb6.png)
 
-**Important Note before you launch DCS Liberation :**
+**Important Note before you launch DCS Retribution :**
 
-DCS Liberation will modify the following file in your DCS installation: `<DCS Installation Directory>/Scripts/MissionScripting.lua`. This allows Liberation to record information about mission events. This will **not** prevent you from passing the integrity check to join multiplayer servers.
+DCS Retribution will modify the following file in your DCS installation: `<DCS Installation Directory>/Scripts/MissionScripting.lua`. This allows Retribution to record information about mission events. This will **not** prevent you from passing the integrity check to join multiplayer servers.
 
-This file will be modified whenever DCS Liberation is opened and the original will be replaced when DCS Liberation is closed.
+This file will be modified whenever DCS Retribution is opened and the original will be replaced when DCS Retribution is closed.
 
-**You must always launch DCS Liberation before you launch DCS.**
+**You must always launch DCS Retribution before you launch DCS.**
 
-If you don't, DCS will load the file before it is changed and DCS Liberation will not be able to retrieve mission progress.
+If you don't, DCS will load the file before it is changed and DCS Retribution will not be able to retrieve mission progress.
 
 Experienced users can also disable the automatic modification of the `MissionScripting.lua`. This can be achieved by leaving the `DCS Installation Directory` preference empty.
 
-**Warning**: If you leave the `DCS Installation Directory` empty, you have to manually edit the `MissionScripting.lua`. Otherwise DCS Liberation can not work properly. This is only recommended for expert users. A description on how to manually edit the file can be found in the [Dedicated-Server-Guide](https://github.com/dcs-retribution/dcs-retribution/wiki/Dedicated-Server-Guide#modding-missionscriptinglua).
+**Warning**: If you leave the `DCS Installation Directory` empty, you have to manually edit the `MissionScripting.lua`. Otherwise DCS Retribution can not work properly. This is only recommended for expert users. A description on how to manually edit the file can be found in the [Dedicated-Server-Guide](https://github.com/dcs-retribution/dcs-retribution/wiki/Dedicated-Server-Guide#modding-missionscriptinglua).
 
 #
 # Start your first campaign 
@@ -81,7 +81,7 @@ Generator settings:
 
 Mod settings:
 * If you want any of these mods considered during your campaign generators, please select accordingly
-* You are required to have the selected mods already installed and operational prior to DCS Liberation campaign generation
+* You are required to have the selected mods already installed and operational prior to DCS Retribution campaign generation
 
 #
 ### Difficulty and automation options
