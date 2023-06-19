@@ -129,7 +129,7 @@ The `players` field operates the same as the `pilots` field, but the created pil
 
 
 
-The `aircraft` field should match the variant name of the aircraft as specified in the unit data file. For more information about variant names, see https://github.com/dcs-liberation/dcs_liberation/wiki/Custom-Factions#aircraft-and-ground-unit-names.
+The `aircraft` field should match the variant name of the aircraft as specified in the unit data file. For more information about variant names, see https://github.com/dcs-retribution/dcs-retribution/wiki/Custom-Factions#aircraft-and-ground-unit-names.
 
 The `bases` field is new in DCS Liberation 5.0 and can be used to override the default bases that the squadron will operate from. The defaults are set based on the aircraft type:
 

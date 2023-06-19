@@ -1,6 +1,6 @@
 # Base Capture
 
-Liberation follows standard DCS base capture mechanics. It requires:
+Retribution follows standard DCS base capture mechanics. It requires:
 1. A friendly ground unit within the base radius
 2. No enemy ground units within the base radius. 
 

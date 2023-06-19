@@ -1,4 +1,4 @@
-**The tutorial is out of date for DCS Liberation 3.0.** See the other sections of [the manual](https://github.com/dcs-liberation/dcs_liberation/wiki) for help. If you want to help us update the tutorial, [join the #doc-maintenance channel in our discord](https://discord.gg/fpJRYBV9).
+**The tutorial is out of date for DCS Liberation 3.0.** See the other sections of [the manual](https://github.com/dcs-retribution/dcs-retribution/wiki) for help. If you want to help us update the tutorial, [join the #doc-maintenance channel in our discord](https://discord.gg/fpJRYBV9).
 
 Now that you're on turn 1, you should see some messages about reinforcements and mission planning in the info panel at the bottom of the screen: 
 
@@ -55,11 +55,11 @@ It may take some time to generate the mission. When complete, a window will appe
 
 **Do not close this Window until your mission is complete. Generated missions are only valid for as long as this window is open.** If you need to make changes to your plan, close the window, make your changes, and then press take off again. **You will need to load the newly generated mission.**
 
-If the window does not appear, check the command prompt window that opened with Liberation and look for error messages in the log. You will likely need to [file a bug](https://github.com/dcs-liberation/dcs_liberation/issues).
+If the window does not appear, check the command prompt window that opened with Liberation and look for error messages in the log. You will likely need to [file a bug](https://github.com/dcs-retribution/dcs-retribution/issues).
 
 ## Launching the mission
 
-Launch DCS World, open the mission editor, and open the mission `liberation_nextturn` that should have been generated in the default mission folder.
+Launch DCS World, open the mission editor, and open the mission `retribution_nextturn` that should have been generated in the default mission folder.
 
 ![Mission browser](https://imgur.com/HrcFa7V.png)
 

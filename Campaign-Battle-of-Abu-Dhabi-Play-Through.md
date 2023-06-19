@@ -21,10 +21,10 @@
 
     -   **Item 1**
 
-        This is a list of campaigns available in Liberation.
+        This is a list of campaigns available in Retribution.
         Each campaign listing begins with the name of the map or terrain it is set in, follwed by the name of the campaign itself.
         We click on each campaign to select it, as well as to get some more details about setting it up or running it.
-        (If we are interested in developing our own custom campaign, have a look [here](https://github.com/dcs-liberation/dcs_liberation/wiki/Custom-campaigns)).
+        (If we are interested in developing our own custom campaign, have a look [here](https://github.com/dcs-retribution/dcs-retribution/wiki/Custom-campaigns)).
 
     -   **Item 2**
 
@@ -37,7 +37,7 @@
     -   **Item 3**
 
         Take note of the performance impact rating.
-        We have some *limited* ability to [tweak this](https://github.com/dcs-liberation/dcs_liberation/wiki/Performance-Options) later on in the game, but we really should take into consideration the power of our machine or server when selecting a campaign.
+        We have some *limited* ability to [tweak this](https://github.com/dcs-retribution/dcs-retribution/wiki/Performance-Options) later on in the game, but we really should take into consideration the power of our machine or server when selecting a campaign.
 
     -   **Item 4**
 
@@ -48,7 +48,7 @@
         Under "Time Period" we can select the time period we want to set the campaign in.
         The time period that we choose has TWO effects on gameplay:
         -   The season (Spring, Summer, Fall, Winter) determines the season textures on the campaign map.
-        -   The year will *ONLY* make a difference if we later on choose to have era-dependent weapons restrictions in our campaign setup. Selecting this option (which will be available under the game settings once we start the campaign) will result in Liberation restricting all flights to only load up on ordnance that was in service by the year we set here. So, for example, if we set the campaign to play out in the "Cold War -- Fall [1970]", then our flights will not have access to AIM-120's, JDAMs/JSOWs, etc.
+        -   The year will *ONLY* make a difference if we later on choose to have era-dependent weapons restrictions in our campaign setup. Selecting this option (which will be available under the game settings once we start the campaign) will result in Retribution restricting all flights to only load up on ordnance that was in service by the year we set here. So, for example, if we set the campaign to play out in the "Cold War -- Fall [1970]", then our flights will not have access to AIM-120's, JDAMs/JSOWs, etc.
 
     Next to the campaign itself, the time period is probably the most important option we will want to consider on this page.
     For now, let us select "**Persian Gulf - Battle of Abu Dhabi**" as the campaign, and leave all the settings at their defaults, including the default time period (Summer 1995).
@@ -87,11 +87,11 @@
     We will still be able to play the mission for longer than this, but we will find things strange as the enemy may not have any CAPs on station or indeed much activity at all.
     (Also note that we can always end the mission anytime, with the caveat that some of the AI may not have completed their assigned tasks).
 
-    The second box lets Liberation know what game modification we want to use in the mission generation.
+    The second box lets Retribution know what game modification we want to use in the mission generation.
     Two very important things to note here!
 
-    -   First, we need to have independently downloaded and installed the mods for the missions to work! Liberation does not bundle these mods, nor will it download them for us.
-    -   Second, even if we have the mods installed, if the factions that we have selected do not explicitly include the various types offered, Liberation will not generate missions that include them!
+    -   First, we need to have independently downloaded and installed the mods for the missions to work! Retribution does not bundle these mods, nor will it download them for us.
+    -   Second, even if we have the mods installed, if the factions that we have selected do not explicitly include the various types offered, Retribution will not generate missions that include them!
 
     For now, the only option on this page that we are going to select will be "Use Supercarrier module" (assuming we have it).
     After that, we click on "Next >" to proceed to the final set of options in the wizard.
@@ -114,11 +114,11 @@
         The single biggest way we can influence the number of units in play in a particular mission is by changing the budget.
         If we find our games are a stutter fest or unplayable on our computers, then we can dial down the budgets for *both* sides here (e.g., dropping both sides down to 1000 or less).
 
-    This page also allows us to decide whether or not the Liberation AI will automatically use some of our funding to repair damage, or purchase ground troops and aircraft.
+    This page also allows us to decide whether or not the Retribution AI will automatically use some of our funding to repair damage, or purchase ground troops and aircraft.
 
     ![](https://i.imgur.com/WLczUxC.jpg)
 
-    For this example, we are going to ask Liberation to manage all our resources for us by checking all the following boxes:
+    For this example, we are going to ask Retribution to manage all our resources for us by checking all the following boxes:
 
     - Automate runway repairs
     - Automate front-line purchases
@@ -128,22 +128,22 @@
 
     ![](https://i.imgur.com/FmX9l3U.jpeg)
 
-    Here all we have to do is click on "finish", and Liberation will do its thing to generate the campaign based on our options.
-    Then, the next screen we will be presented with will be the main Liberation interface, ready for us to dive into Turn 0 of our brand new campaign!
+    Here all we have to do is click on "finish", and Retribution will do its thing to generate the campaign based on our options.
+    Then, the next screen we will be presented with will be the main Retribution interface, ready for us to dive into Turn 0 of our brand new campaign!
 
 
 ## The Interface and Its Elements
 
-Looking at the main interface of Liberation, we see a number of elements and panels.
+Looking at the main interface of Retribution, we see a number of elements and panels.
 
 ![](https://i.imgur.com/f4pbmiI.jpg)
 
 1.  This is the toolbar. From here we can create new campaigns, load saved ones, change the campaign and mission generation settings, etc.
 2.  This is our package window. Once we have planned some missions, we will see each package listed here.
 3.  This is our package flights window. Each package consists of one or more flights. For each package currently selected in the previous panel, the flights that make it up will be listed here.
-4.  This is our information window, where a log of various activities carried out by Liberation gets reported.
+4.  This is our information window, where a log of various activities carried out by Retribution gets reported.
 5.  This is our main map view window, and is discussed in dtail below.
-6.  This is our "budget" in the abstract notional economy that Liberation uses to manage the game balance in terms of units and equipment fielded.
+6.  This is our "budget" in the abstract notional economy that Retribution uses to manage the game balance in terms of units and equipment fielded.
 7.  This is where we will go to generate a mission.
 
 ### The Map Window in Detail
@@ -159,7 +159,7 @@ The main map window is what we will use primarily to visualize and plan our camp
         Most of these Control Points lie along the campaign axis (discussed below), but note that our carrier and helicopter carrier are also Control Points, given their capacity to base aircraft.
     -   Hovering our mouse over each icon shows we some information about the forces represented by each icon.
     -   Right-clicking on a non-Control Point icon brings up some details about the group's composition.
-    -   Right-clicking on a friendly (blue) Control Point icon brings up a dialog which allows we to manage assets and resources related to this group, including "purchase" (under Liberation's notional econonmy) of aircraft, ground units, etc.
+    -   Right-clicking on a friendly (blue) Control Point icon brings up a dialog which allows we to manage assets and resources related to this group, including "purchase" (under Retribution's notional econonmy) of aircraft, ground units, etc.
     -   For special naval Control Points, such as aircraft and helicopter carriers, right-clicking and dragging on its icon allows we to relocate the ships. The (future) new station will be indicated by a semi-transparent icon connected to the current location by a line, and it will only take effect the next turn. During the mission, carriers will always steam into the wind and relocate to the designated position between missions.
     -   Left-clicking on any icon brings up a package scheduling dialog which allows we to frag missions relating to this group. For friendly groups, we can, for e.g., plan BARCAPs. For enemy groups we can plan various strikes, CAS, BAI, DEAD, SEAD, etc. missions.
 -   A thick line, running shows the principle axis of the compaign, which connects all the Control Points of the campaign, both ours and the enemy. This is discussed in detail below.
@@ -206,17 +206,17 @@ Turn 0 is actually a "pre-game" turn, where we will do two things:
     Of course, *both* sides will be affected by the same weapons restriction.
     Obviously, this will have a major impact on the dynamics of the game, potentially make it a lot more interesting and challenging.
 
-    In the bottom box (2), we can decide how much of our strategic and tactical planning is done for us by Liberation.
-    We have already asked Liberation to manage our assets and resources in the campaign setup, and this is indicated by the checked boxes: "Automate runway repairs", "Automate front-line purchases", and "Automate aircraft purchases".
+    In the bottom box (2), we can decide how much of our strategic and tactical planning is done for us by Retribution.
+    We have already asked Retribution to manage our assets and resources in the campaign setup, and this is indicated by the checked boxes: "Automate runway repairs", "Automate front-line purchases", and "Automate aircraft purchases".
 
-    But here we can also fine tune Liberation's mission planning with respect to how players are assigned missions by selecting one of the options from the "Automatic package planning behavior" drop down box.
+    But here we can also fine tune Retribution's mission planning with respect to how players are assigned missions by selecting one of the options from the "Automatic package planning behavior" drop down box.
 
     ![](https://i.imgur.com/esd6Le5.jpg)
 
-    You can read about the various options available [here](https://github.com/dcs-liberation/dcs_liberation/wiki/Squadrons-and-pilots).
-    For now, we are going to ask Liberation to run the mission planning for us, and set this to "Prefer player pilots", to make sure that sorties get assigned to human pilots first, and flights will only be assigned to AI after all human pilot slots are filled.
+    You can read about the various options available [here](https://github.com/dcs-retribution/dcs-retribution/wiki/Squadrons-and-pilots).
+    For now, we are going to ask Retribution to run the mission planning for us, and set this to "Prefer player pilots", to make sure that sorties get assigned to human pilots first, and flights will only be assigned to AI after all human pilot slots are filled.
 
-    We also go ahead and ask Liberation to start human-piloted flights as soon as possible, to allow for the fact that humans are, after all, humans, and lack the infinite patience of AI:
+    We also go ahead and ask Retribution to start human-piloted flights as soon as possible, to allow for the fact that humans are, after all, humans, and lack the infinite patience of AI:
 
     ![](https://i.imgur.com/djjqA7I.jpg)
 
@@ -231,13 +231,13 @@ Turn 0 is actually a "pre-game" turn, where we will do two things:
         -   "Player flights ignore TOT and spawn immediately": checking this box will allow we to spawn in anytime, as opposed to waiting for our flight's fragged start time.
              Our published route and waypoint timing will still reflect the mission plan, though, of course, it will be up to we to fly it accordingly.
         -   "Default start type for AI aircraft": We can adjust the start type for each flight individually when we frag them, but this sets the defaults for our side as well as the enemy.
-        -   "Desired mission duration": As noted above, we are free to spawn in anything and quit the mission anytime. What this option determines is mission planning time frame that Liberation does for the enemy faction as well as our side (if we allow Liberation to plan our missions).
+        -   "Desired mission duration": As noted above, we are free to spawn in anything and quit the mission anytime. What this option determines is mission planning time frame that Retribution does for the enemy faction as well as our side (if we allow Retribution to plan our missions).
 
     -   The bottom box has some important ways for we to manage performance.
         In particular, we probably want to *UNCHECK* "Smoke visual effect on frontline" and "Generate infantry squades along vehicles".
-        As noted in [the optimization tips](https://github.com/dcs-liberation/dcs_liberation/wiki/Performance-Options), culling of distant units will help by preventing aircraft spawning more than a certain distance from the frontlines.
+        As noted in [the optimization tips](https://github.com/dcs-retribution/dcs-retribution/wiki/Performance-Options), culling of distant units will help by preventing aircraft spawning more than a certain distance from the frontlines.
 
-5.  After this, we select the "Lua Plugins" page, and select some extra mods, plugins, or scripting goodies we want Liberation to implement in our missions.
+5.  After this, we select the "Lua Plugins" page, and select some extra mods, plugins, or scripting goodies we want Retribution to implement in our missions.
 
     ![](https://i.imgur.com/0UzM25J.jpeg)
 
@@ -253,15 +253,15 @@ Turn 0 is actually a "pre-game" turn, where we will do two things:
 
 After we have selected all the settings and options we want, close the dialog box.
 
-6.  The final step here is to let Liberation know who are human pilots are.
-    More specifically, we are going to tell Liberation which of the pilot "roles" are going to be filled out by humans and which will be filled out by AI.
+6.  The final step here is to let Retribution know who are human pilots are.
+    More specifically, we are going to tell Retribution which of the pilot "roles" are going to be filled out by humans and which will be filled out by AI.
     Click on the "AIR WING" button on the tool bar to call up the Air Wing dialog:
 
     ![](https://i.imgur.com/ruPH8iX.jpg)
 
     Here, we see a list of squadrons available to us, and the type of aircraft that they fly.
     We choose pilot slots to be assigned to humans, as opposed to the default AI, based on the aircraft.
-    So, for example, if we want to fly the F/A-18C in the missions generated by DCS, we would need to let Liberation know to assign a pilot slot from an F/A-18C squadron to a human player.
+    So, for example, if we want to fly the F/A-18C in the missions generated by DCS, we would need to let Retribution know to assign a pilot slot from an F/A-18C squadron to a human player.
     We select an F/A18C squadron from the list and double-click it to call up the pilot assignment dialog:
 
     ![](https://i.imgur.com/lfxElEI.jpg)
@@ -285,14 +285,14 @@ After we have selected all the settings and options we want, close the dialog bo
 
     ![](https://i.imgur.com/7mJoc8I.jpeg)
 
-8.  *Now* we click on "Begin Campaign" on the upper right hand corner of the Liberation window to proceed to Turn 1.
+8.  *Now* we click on "Begin Campaign" on the upper right hand corner of the Retribution window to proceed to Turn 1.
 
 
     ![](https://i.imgur.com/wsJyKPH.jpeg)
 
 ## Turn 1: Mission Planning
 
-Liberation works in the background for a while, crunches the numbers, and then shows us all the sorties, flights, and packages planned for the next turn.
+Retribution works in the background for a while, crunches the numbers, and then shows us all the sorties, flights, and packages planned for the next turn.
 
 ![](https://i.imgur.com/4hrAJUs.jpg)
 
@@ -326,9 +326,9 @@ All missions will have at least the following waypoints:
 
 We can adjust the route to our liking by clicking and dragging the pins.
 We can adjust the route of *any* flight, not just the player-assigned ones.
-Liberation will automatically calculate the timings of each waypoint to meet the fragged TOT (Time on Target) for each flight.
+Retribution will automatically calculate the timings of each waypoint to meet the fragged TOT (Time on Target) for each flight.
 
-Note that we are able to zoom into the Liberation map quite a bit, giving us a nice idea of the terrain features.
+Note that we are able to zoom into the Retribution map quite a bit, giving us a nice idea of the terrain features.
 We can edit the routes of the flights, ours or AI, to exploit terrain features to provide concealment from SAMs, enemy radars, AAA, etc.
 
 ![](https://i.imgur.com/4SsQXs3.jpg)
@@ -337,11 +337,11 @@ We can edit the routes of the flights, ours or AI, to exploit terrain features t
 
 ## Setting the Front Line Stance
 
-Ultimately, success or failure in Liberation, as in the real world, comes from success or failure of the ground war.
+Ultimately, success or failure in Retribution, as in the real world, comes from success or failure of the ground war.
 We can use our airpower to shape the battlespace in favor of the ground way in many ways, to a greater or lesser extent.
-But we can also change the style of ground war fought by setting the [front line stance](https://github.com/dcs-liberation/dcs_liberation/wiki/Frontline-Strategies-Stances).
+But we can also change the style of ground war fought by setting the [front line stance](https://github.com/dcs-retribution/dcs-retribution/wiki/Frontline-Strategies-Stances).
 
-We left-click on the Blue Control Point (base) next to the front line to call up the asset manager, click on the Ground Forces HQ tab, and the use the drop box to select a  [front line stance](https://github.com/dcs-liberation/dcs_liberation/wiki/Frontline-Strategies-Stances).
+We left-click on the Blue Control Point (base) next to the front line to call up the asset manager, click on the Ground Forces HQ tab, and the use the drop box to select a  [front line stance](https://github.com/dcs-retribution/dcs-retribution/wiki/Frontline-Strategies-Stances).
 
 ![](https://i.imgur.com/cazngXa.jpg)
 
@@ -351,12 +351,12 @@ Before anything else, let us save the game in its current state so that we can a
 
 ![](https://i.imgur.com/v6pN5IJ.jpg)
 
-Then w click on the "Take Off" button in the toolbar on the upper right, and Liberation will generate a mission for us.
+Then w click on the "Take Off" button in the toolbar on the upper right, and Retribution will generate a mission for us.
 
 ![](https://i.imgur.com/OBcifEw.jpg)
 
-Liberation will now  create a file called "``liberation_nextturn.miz``" in our DCS saved missions directory (typically "``C:/Users/<Name>/Saved Games/DCS/Missions``").
-Liberation then shows us a window, indicating that it is now waiting for use to run and complete the mission in DCS.
+Retribution will now  create a file called "``retribution_nextturn.miz``" in our DCS saved missions directory (typically "``C:/Users/<Name>/Saved Games/DCS/Missions``").
+Retribution then shows us a window, indicating that it is now waiting for use to run and complete the mission in DCS.
 
 ![](https://i.imgur.com/NvTa5PS.jpg)
 
@@ -364,7 +364,7 @@ Liberation then shows us a window, indicating that it is now waiting for use to 
 
 Now, let us launch DCS so that we can actually fly the mission!
 Upon starting DCS, we will find the mission file located in the default Mission folder.
-When we load up the mission we will be offered all the client slots that we allocated during the Liberation planning phase.
+When we load up the mission we will be offered all the client slots that we allocated during the Retribution planning phase.
 If we made sure to select "Player flights ignore TOT and spawn immediately" or our fragged start time is T+00:00:00, we will spawn in to our cockpit right away.
 
 In the cockpit, calling up the kneeboard and jumping back a few pages will give us:
@@ -381,7 +381,7 @@ Timings are everything.
 
 We can quit and exit the mission at any time.
 So it's up to us whether we want to fly the whole 9 yards from start to finish.
-But note this: the state of the "world" at the time we exit the mission (that is, actually quit the game, not just slot into another client) is, as far as Liberation is concerned, the absolute final outcome of the turn.
+But note this: the state of the "world" at the time we exit the mission (that is, actually quit the game, not just slot into another client) is, as far as Retribution is concerned, the absolute final outcome of the turn.
 Any missions, AI or player, that have not completed will not have their tasks magically completed.
 So if we exit the mission before other flights have started or completed their missions, whether or not we have completed ours (or if we have crashed), then we will not have progressed as far as we have planned and probably have to frag those missions again in the next turn.
 
@@ -389,10 +389,10 @@ If we are unsatisfied with the outcome of the mission, ours or any other flights
 
 ## Completing the Mission and the Next Turn
 
-Once we have exited the mission, Liberation will automatically detect its completion, and it's dialog box will change to offer us chance to accept the results.
-(Note that we will have to Alt-Tab to switch focus to the Liberation window to see this dialog, especially if DCS is still running.)
-Here we can click on "Accept" if we are happy and want to proceed to the next turn, or just "Abort" if we want to try the same mission again (remembering that we need to click "TAKE OFF" to generate the mission and get Liberation prepared to read the results).
+Once we have exited the mission, Retribution will automatically detect its completion, and it's dialog box will change to offer us chance to accept the results.
+(Note that we will have to Alt-Tab to switch focus to the Retribution window to see this dialog, especially if DCS is still running.)
+Here we can click on "Accept" if we are happy and want to proceed to the next turn, or just "Abort" if we want to try the same mission again (remembering that we need to click "TAKE OFF" to generate the mission and get Retribution prepared to read the results).
 
-If we accept the results of the mission by clicking on the appropriate button in the , then Liberation will present a summary of all the losses during the missions, including base capture events.
-Then these changes will be applied to the Liberation's version of the "world", new income generated is added to the budgets, and we are ready for the next turn!
+If we accept the results of the mission by clicking on the appropriate button in the , then Retribution will present a summary of all the losses during the missions, including base capture events.
+Then these changes will be applied to the Retribution's version of the "world", new income generated is added to the budgets, and we are ready for the next turn!
 

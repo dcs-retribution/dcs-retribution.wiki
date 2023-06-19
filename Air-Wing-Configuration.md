@@ -1,4 +1,4 @@
-Now that we have a good basic understanding of what DCS Liberation is, thanks to the [Getting started guide](Getting-started) and we covered the basic [UI elements](Tutorial-UI), let's start a campaign.
+Now that we have a good basic understanding of what DCS Retribution is, thanks to the [Getting started guide](Getting-started) and we covered the basic [UI elements](Tutorial-UI), let's start a campaign.
 
 An important, if not the most important aspect of a campaign, is the _air wing configuration_
 

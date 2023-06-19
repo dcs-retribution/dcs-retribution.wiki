@@ -64,8 +64,8 @@ Once you have the ocean file dissolved and projected to the correct UTM projecti
 
 Once again this is saved as a temporary file which you now can save to disk.
 
-### 3.2 Generating Liberation-usable land and sea data.
-The final step is now to generate the land mass for Liberation as well as the actual ocean. Remember, we want to keep this data as lightweight as possible so we will first simplify the data. Use Vector->Geometry tools->Simplify and try different values 
+### 3.2 Generating Retribution-usable land and sea data.
+The final step is now to generate the land mass for Retribution as well as the actual ocean. Remember, we want to keep this data as lightweight as possible so we will first simplify the data. Use Vector->Geometry tools->Simplify and try different values 
 
 ![Simplify](https://user-images.githubusercontent.com/20801481/191523064-c2a99d11-6e8e-4006-9e90-d4fd17fbce98.JPG)
 
