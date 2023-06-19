@@ -2,7 +2,7 @@
 
 [Getting Started](Getting-started)
 
-1. [DCS Liberation UI](Tutorial-UI)
+1. [DCS Retribution UI](Tutorial-UI)
 2. [Air Wing Configuration](Air-Wing-Configuration)
 3. [Turn Zero](Turn-Zero)
 4. [First operation](First-operation)
@@ -39,9 +39,9 @@
 
 [Dedicated server guide](Dedicated-Server-Guide)
 
-[WebUI for Dedicated Servers](Using-noVNC-and-Liberation-as-Web-Interface)
+[WebUI for Dedicated Servers](Using-noVNC-and-Retribution-as-Web-Interface)
 
-## Modding Liberation
+## Modding Retribution
 
 [Custom campaigns](Custom-Campaigns)
 
@@ -57,7 +57,7 @@
 
 ## Contributing
 
-[Contributing to DCS Liberation](Contributing-to-DCS-Liberation)
+[Contributing to DCS Retribution](Contributing-to-DCS-Retribution)
 
 [Campaign maintenance](Campaign-maintenance)
 
