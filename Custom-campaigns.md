@@ -298,6 +298,24 @@ _pro tip: 300ft spacing between the invisible FARP pads recommended_
 The group name of the unit is used to name the FOB.
 
 #
+#### Ground spawns and roadbases
+
+You can insert ground spawn slots in campaigns by placing either an A-10A or an AJS37 at a runway or ramp. This will cause an invisible FARP, an ammo dump and a fuel dump to be placed (behind the slot in case of A-10A, to the side in case of AJS37) in the generated campaigns. The ground spawn slot can be used by human controlled aircraft in generated missions (there is also a separate option in settings to allow AI aircraft to be placed there, but the AI will start in the air if not enough ramp or runway slots are available). The ground spawn slots increase the total parking capacity of the base. The first waypoint of the placed aircraft will be the center of a SCENERY REMOVE OBJECTS ZONE trigger zone (which might or might not work in multiplayer due to a DCS limitation). The SCENERY REMOVE OBJECTS ZONE trigger can be used to clear runways/roads of lightposts, trees etc. Placing FARPs will also clear them. 
+
+Ground spawns can be inserted in both airfields and FOBs. You can use them, for example, to:
+- Activate the abandoned airport at Nicosia in Cyprus:
+![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/466eaead-4893-4b87-95e8-ad1252e1a30a)
+- Activate the small airstrips in the Kutaisi outskirts in Georgia:
+![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/84e8afe4-cc97-4195-be60-10c21e7a87bb)
+![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/b062d19c-4bf4-46ba-8d2b-491a0a649f88)
+- Create a roadbase at the real-life location of the H3 Highway Strip in Iraq:
+![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/95431d60-83bb-4981-9140-9d5253592d42)
+![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/1bc69b7d-6fcc-4312-9fee-8abec71948d5)
+- Fly WWII era planes from the dirt airstrips east of Sayqal in Syria:
+![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/f55cbc58-a37a-4be3-82fd-f276d1b8a24e)
+![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/4a38ef3d-e68e-4fb7-87b6-c7d1cd55e949)
+
+#
 #### Campaign inversion
 
 Inverting the campaign allows the player to play the campaign in reverse (starting from the North instead of the South, for example). This doesn't simply swap all of the control points, but swaps a number of control points as defined by the mission designer so that the player doesn't begin the campaign with most of the control points already captured.
