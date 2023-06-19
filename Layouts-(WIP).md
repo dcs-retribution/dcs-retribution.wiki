@@ -1,0 +1,1 @@
+Moved to https://dcs-liberation.readthedocs.io/en/latest/modding/layouts.html

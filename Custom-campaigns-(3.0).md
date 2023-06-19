@@ -1,0 +1,1 @@
+Moved to https://github.com/dcs-liberation/dcs_liberation/wiki/Custom-campaigns.
