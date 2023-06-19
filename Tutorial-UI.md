@@ -14,10 +14,10 @@ Now that you have started a new campaign, let's go through the UI to get an unde
 
 Buttons from left to right
 - *New Game* - starts the process of a new campaign as described in the [Getting Started](Getting-Started) guide.
-- *Open* - Load a previously saved campaign file `*.liberation`
+- *Open* - Load a previously saved campaign file `*.retribution`
 - *Save* - Save the currently active campaign
-- *Discord Server* - Link to the DCS Liberation Discord server
-- *Github Repo* - Link to the DCS Liberation Github repository (code & wiki)
+- *Discord Server* - Link to the DCS Retribution Discord server
+- *Github Repo* - Link to the DCS Retribution Github repository (code & wiki)
 - *Settings* - opens current campaign settings dialogue
 - *Stats* - opens current campaign statistics dialogue
 - *Notes* - opens the campaign notes
