@@ -36,7 +36,6 @@ Retribution contains the following features:
 - Ability to operate Harriers from FOBs/FARPs by human pilots.
 - Campaign designers can add ground spawns (for human pilots) to existing airfields or even create complete roadbases for use in campaigns.
 - Splash damage script which also supports cluster weapons
-- Additional performance settings
 - Many others...
 
 Retribution also contains some features which either used to be part of Liberation and got removed (such as the option to only generate night missions) or which were implemented but never merged into the release versions (such as the configurable front line width).
