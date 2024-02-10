@@ -112,7 +112,11 @@ A player performing this mission is expected to fire HARMs in PB mode so that th
 
 ### SEAD Escort
 
-A SEAD escort mission protects any other flights that are requesting an escort from SAM threats. Flight plans that pass within the range of enemy SAMs will request a SEAD escort. A SEAD escort will fly a flight plan similar to the rest of the package while engaging detected SAMs near the flight path and will then RTB.
+A SEAD escort mission protects any other flights that are requesting an escort from SAM threats. Flight plans that pass within the range of enemy SAMs will request a SEAD escort. A SEAD escort will fly the same flight plan to the rest of the package, escorting the main flight of the package while engaging detected SAMs.
+
+### SEAD Sweep
+
+A SEAD sweep will fly a flight plan similar to the rest of the package while engaging detected SAMs near the flight path and will then RTB.
 
 This differs from SEAD by engaging *any* SAM threatening the package between the join and split points rather than only the package's target.
 
