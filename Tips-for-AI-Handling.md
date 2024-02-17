@@ -1,5 +1,3 @@
-AI Handling
-
 Note: Pretty much all of the tips below are years out of date and no longer recommended.
 
 | TASK | AIRCRAFT | ISSUE | SOLUTION | NOTES |
