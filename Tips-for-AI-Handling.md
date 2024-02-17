@@ -1,5 +1,7 @@
 AI Handling
 
+Note: Pretty much all of the tips below are years out of date and no longer recommended.
+
 | TASK | AIRCRAFT | ISSUE | SOLUTION | NOTES |
 | ---- | -------- | ----- | -------- | ----- |
 | Anti-ship | AV-8B | Frequently shot down by ships | 4 x S-3B is effective | Aircraft that use AGM-65s for anti-ship often fly directly over the target. |
