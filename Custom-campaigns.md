@@ -389,7 +389,7 @@ Bunkers | 2
 Villages | 0,25
 Army camps | 0.5
 
-Note: The values above are subject to change. The `REWARDS` defined in https://github.com/dcs-retribution/dcs-retribution/blob/develop/game/config.py are the source of truth.
+Note: The values above are subject to change. The `REWARDS` defined in https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/config.py are the source of truth.
 
 To define a strike target location, place a Tech Combine structure. The unit may be either red or blue (the only difference is currently readability of the mission editor, but in the future will determine which coalition owns the objective).
 
