@@ -1,5 +1,7 @@
 This is a list of campaigns created by the community. Feel free to edit this page! If you want to add a campaign, copy a row of the table below and fill it out with your campaign.
 
+**The campaigns below were all created several years ago for Liberation, not Retribution. They are outdated and will likely provide sub-optimal play experience, if they even run at all.**
+
 Map | Campaign name | Liberation version | Author | Description | Download link
 --- | --- | --- | --- | --- | ---
 --- | --- | --- | --- | --- | ---
