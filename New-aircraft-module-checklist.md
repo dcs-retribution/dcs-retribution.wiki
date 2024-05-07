@@ -13,7 +13,7 @@ P1 | Most modules complete these tasks. Commonly available features will not be 
 P2 | Many modules don't complete these tasks. Completing these tasks is required for complete functionality. Can be addressed in future releases.
 
 - [ ] P0: pydcs export
-  1. Export latest DCS data by following the instructions at the top of [pydcs_export.lua](https://github.com/dcs-retribution/pydcs/dcs/blob/master/tools/pydcs_export.lua)
+  1. Export latest DCS data by following the instructions at the top of [pydcs_export.lua](https://github.com/dcs-retribution/pydcs/blob/master/tools/pydcs_export.lua)
   2. Send PR to pydcs
   3. Update Retribution to the latest DCS
 - [ ] P0: Add unit data to `resources/units/aircraft`. See [the F-16C data](https://github.com/dcs-retribution/dcs-retribution/blob/develop/resources/units/aircraft/F-16C_50.yaml) for a complete example.
