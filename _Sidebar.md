@@ -33,6 +33,8 @@
 
 [Community campaigns](Community-campaigns)
 
+[Pretense generator](Pretense-generator)
+
 [Preview Builds](Preview-builds)
 
 ## Dedicated Servers
