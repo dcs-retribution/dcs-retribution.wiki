@@ -5,7 +5,10 @@ The content below the line can be copied into the FR for tracking the work. Copy
 ---
 
 - [ ] pydcs export
-  1. Export latest DCS data by following the instructions at the top of [pydcs_export.lua](https://github.com/dcs-retribution/pydcs/blob/master/tools/pydcs_export.lua)
+  1. Export latest DCS data
+    1. [airport_import.py](https://github.com/dcs-retribution/pydcs/blob/master/tools/airport_import.py)
+    1. [coord_export.lua](https://github.com/dcs-retribution/pydcs/blob/master/tools/coord_export.lua)
+    1. [export_map_projection.py](https://github.com/dcs-retribution/pydcs/blob/master/tools/export_map_projection.py)
   2. Send PR to pydcs
   3. Update Retribution to the latest DCS
 - [ ] Add beacons for the new terrain
