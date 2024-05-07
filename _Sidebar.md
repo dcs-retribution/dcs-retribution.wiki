@@ -69,6 +69,8 @@
 
 [[Adding a new aircraft module|New-aircraft-module-checklist]]
 
+[[Adding a new terrain module|New-terrain-module-checklist]]
+
 [Release process](Release-process)
 
 ## Misc
