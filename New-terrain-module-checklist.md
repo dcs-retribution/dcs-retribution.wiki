@@ -5,7 +5,7 @@ The content below the line can be copied into the FR for tracking the work. Copy
 ---
 
 - [ ] pydcs export
-  1. Export latest DCS data by following the instructions at the top of [pydcs_export.lua](https://github.com/pydcs/dcs/blob/master/tools/pydcs_export.lua)
+  1. Export latest DCS data by following the instructions at the top of [pydcs_export.lua](https://github.com/dcs-retribution/pydcs/dcs/blob/master/tools/pydcs_export.lua)
   2. Send PR to pydcs
   3. Update Retribution to the latest DCS
 - [ ] Add beacons for the new terrain
