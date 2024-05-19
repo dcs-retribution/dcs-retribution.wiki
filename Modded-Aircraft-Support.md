@@ -194,7 +194,7 @@ For an overview of all tasks and weights in Retribution, run `dcs_liberation.exe
 
 Please note, that this is no longer required in DCS Retribution, as the capability list has been replaced by the task weights, detailed above. These instructions are only retained for DCS Liberation version 6 reference purposes.
 
-Open [ai_flight_planner_db.py](https://github.com/dcs-retribution/dcs-retribution/blob/179850cdb6011dc897227cf25ebebf32168443ba/gen/flights/ai_flight_planner_db.py)
+Open [ai_flight_planner_db.py](https://github.com/dcs-retribution/dcs-retribution/blob/179850cdb6011dc897227cf25ebebf32168443ba/game/ato/ai_flight_planner_db.py)
 
 Add your plane to the lists it needs to be in, so DCS Liberation is aware of its capabilities. **These lists are in priority order**: 
 
