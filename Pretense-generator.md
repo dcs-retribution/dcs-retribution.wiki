@@ -12,6 +12,7 @@ Dzsekeb has done a lot of balancing work on the campaigns he has released as off
 # Campaign requirements
 Please note that Not every Retribution campaign will work, and not with all factions. Examples:
 * The campaign needs to have at least one front line for Pretense to work
+* The campaign needs to have at least two control points per side
 * The campaign control point network needs to correspond to a suitable Pretense zone network
     - All Pretense zones need to be connected to the network. Increase the extra zone connections in the settings, if needed.
 * Each campaign control point should have at least one theater ground object group and one building/structure
