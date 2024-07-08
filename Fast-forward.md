@@ -2,7 +2,7 @@
 
 Fast forward is a useful feature that moves clock ahead so players don't have to wait until take-off time. Fast forward continues until it hits a defined end condition. These can be:
 
-* first contact
+* first contact (entering enemy threat range or reaching ingress waypoint)
 * startup
 * taxi time
 * takeoff
