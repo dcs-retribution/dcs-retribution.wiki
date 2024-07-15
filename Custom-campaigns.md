@@ -578,6 +578,8 @@ Medium range SAMs include most radar SAMs that do not qualify as long range SAMs
 To define a medium range SAM location, place a CJTF Red unit of any of the following types:
 
 * SAM Hawk LN M192
+* SAM NASAMS LN AIM-120B
+* SAM NASAMS LN AIM-120C
 * SAM SA-2 LN SM-90
 * SAM SA-3 S-125 LN 5P73
 
@@ -609,7 +611,7 @@ Objective type | Coalition | Unit types | Clearance
 -|-|-|-
 EWR | Red | EWR 1L13 | 50ft
 Long range SAM | Red | SAM Patriot LN M901<br />SAM SA-10 S-300PS LN 5P85C<br />SAM SA-10 S-300PS LN 5P85D | 1000ft
-Medium range SAM | Red | SAM Hawk LN M192<br />SAM SA-2 LN SM-90<br />SAM SA-3 S-125 LN 5P73 | 800ft
+Medium range SAM | Red | SAM Hawk LN M192<br />SAM NASAMS LN AIM-120B<br />SAM NASAMS LN AIM-120C<br />SAM SA-2 LN SM-90<br />SAM SA-3 S-125 LN 5P73 | 800ft
 Short range SAM | Red | SAM Avenger (Stinger)<br />SAM Rapier LN<br />SAM SA-19 Tunguska "Grison"<br />SAM SA-9 Strela 1 "Gaskin" TEL | 800ft
 AAA | Either | AAA 8,8cm Flak 18<br />SPAAA Vulcan M163<br />SPAAA ZSU-23-4 Shilka "Gun Dish" | 700ft
 Factory | Blue| Workshop A | Building should fit
