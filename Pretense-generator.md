@@ -9,6 +9,13 @@ Each Retribution control point is generated as a zone in the Pretense campaign. 
 
 Dzsekeb has done a lot of balancing work on the campaigns he has released as official Pretense campaigns. This is naturally different compared to the Retribution generated campaigns. The campaigns generated with Retribution will have their balance defined primarily by the Retribution campaign configuration.
 
+# Downloading the Pretense generator preview build
+Click on the link to the PR above, then click on "Checks"
+![image](https://github.com/user-attachments/assets/70fd17bd-cc6a-4a12-9eb7-bc48c8d803db)
+![image](https://github.com/user-attachments/assets/dcd03ed5-2ab9-4c42-9ce0-864114ae3ab8)
+Scroll down to the bottom of the page to download the artifact with Pretense generator included. You need to be logged in to Github to see it.
+![image](https://github.com/user-attachments/assets/513d1f1b-4b8d-4820-8891-e87fc951c236)
+
 # Campaign requirements
 Please note that Not every Retribution campaign will work, and not with all factions. Examples:
 * The campaign needs to have at least one front line for Pretense to work
