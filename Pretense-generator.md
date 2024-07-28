@@ -1,5 +1,5 @@
 # Overview
-DCS Retribution is capable of generating a Pretense campaign (still in preview, PR here: https://github.com/dcs-retribution/dcs-retribution/pull/204) in addition to the regular campaign missions in its dynamic campaign. Click the Pretense logo with the word "Generate" in the top bar to generate a miz file (pretense_campaign.miz) which has a self-contained Pretense campaign within, generated from the currently running turn on your Retribution campaign.
+DCS Retribution is capable of generating a Pretense campaign in addition to the regular campaign missions in its dynamic campaign. Click the Pretense logo with the word "Generate" in the top bar to generate a miz file (pretense_campaign.miz) which has a self-contained Pretense campaign within, generated from the currently running turn on your Retribution campaign.
 
 ![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/deb8758b-64bd-498a-a7dc-a5c2ccc68a92)
 
@@ -8,13 +8,6 @@ Inclusion of the Pretense script as a plugin in Retribution has been done with D
 Each Retribution control point is generated as a zone in the Pretense campaign. Zones are connected based on the supply routes and shipping lanes defined in the Retribution campaign configuration. In addition, additional zone connections can be added using the Pretense options in settings.
 
 Dzsekeb has done a lot of balancing work on the campaigns he has released as official Pretense campaigns. This is naturally different compared to the Retribution generated campaigns. The campaigns generated with Retribution will have their balance defined primarily by the Retribution campaign configuration.
-
-# Downloading the Pretense generator preview build
-Click on the link to the PR above, then click on "Checks"
-![image](https://github.com/user-attachments/assets/70fd17bd-cc6a-4a12-9eb7-bc48c8d803db)
-![image](https://github.com/user-attachments/assets/dcd03ed5-2ab9-4c42-9ce0-864114ae3ab8)
-Scroll down to the bottom of the page to download the artifact with Pretense generator included. You need to be logged in to Github to see it.
-![image](https://github.com/user-attachments/assets/513d1f1b-4b8d-4820-8891-e87fc951c236)
 
 # Campaign requirements
 Please note that Not every Retribution campaign will work, and not with all factions. Examples:
