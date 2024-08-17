@@ -3,6 +3,7 @@ The latest build of the development branch can be found [here](https://github.co
 **This is a development branch. Sometimes we break things, and plenty of things will be works in progress. Save games may not work across builds, and you should back up any save games you don't want to lose before loading them with a development build.**
 
 # Downloading a preview build of a specific Pull Request
+Note: You should only do this if you are looking to download a SPECIFIC pull request that has not been merged into the main dev branch, not if you're just looking for the latest alpha or beta build.
 Click on the Pull Request you are interested in, then click on "Checks"
 ![image](https://github.com/user-attachments/assets/70fd17bd-cc6a-4a12-9eb7-bc48c8d803db)
 ![image](https://github.com/user-attachments/assets/dcd03ed5-2ab9-4c42-9ce0-864114ae3ab8)
