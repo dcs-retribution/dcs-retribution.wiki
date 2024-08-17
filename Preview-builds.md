@@ -4,7 +4,9 @@ The latest build of the development branch can be found [here](https://github.co
 
 # Downloading an alpha or beta build
 1. Make sure you are signed in to Github. Github does not allow downloading of preview builds without an account.
-2. The download link is at the bottom of the page. Look for the section titled "Artifacts".
+2. If you wish to find the latest beta build, the easiest way is to click on the latest link in the #betas channel on our Discord
+3. If you are after the latest alpha build, download the most recent Commit build (not pull requests) from the main dev branch here: https://github.com/dcs-retribution/dcs-retribution/actions
+2. The download link is at the bottom of the page after you click on a build. Look for the section titled "Artifacts".
 3. If the zip file you have downloaded does not contain an executable, you have likely downloaded the source code instead of the compiled build.
 4. Do not overwrite one build with another. Delete the old build's files first.
 
