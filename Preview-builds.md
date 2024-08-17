@@ -6,10 +6,11 @@ The latest build of the development branch can be found [here](https://github.co
 1. Make sure you are signed in to Github. Github does not allow downloading of preview builds without an account.
 2. The download link is at the bottom of the page. Look for the section titled "Artifacts".
 3. If the zip file you have downloaded does not contain an executable, you have likely downloaded the source code instead of the compiled build.
-4. Do not overwrite one build with another.
+4. Do not overwrite one build with another. Delete the old build's files first.
 
 # Downloading a preview build of a specific Pull Request
-Note: You should only do this if you are looking to download a SPECIFIC pull request that has not been merged into the main dev branch, not if you're just looking for the latest alpha or beta build.
+Note: You should only follow the instructions below if you are looking to download a SPECIFIC pull request that has not been merged into the main dev branch, not if you're just looking for the latest alpha or beta build. See the section above for alpha/beta build instructions.
+
 Click on the Pull Request you are interested in, then click on "Checks"
 ![image](https://github.com/user-attachments/assets/70fd17bd-cc6a-4a12-9eb7-bc48c8d803db)
 ![image](https://github.com/user-attachments/assets/dcd03ed5-2ab9-4c42-9ce0-864114ae3ab8)
