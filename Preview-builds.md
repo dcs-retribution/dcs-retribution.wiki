@@ -11,7 +11,7 @@ The latest build of the development branch can be found [here](https://github.co
 4. Do not overwrite one build with another. Delete the old build's files first.
 
 # Downloading a preview build of a specific Pull Request
-Note: You should only follow the instructions below if you are looking to download a SPECIFIC pull request that has not been merged into the main dev branch, not if you're just looking for the latest alpha or beta build. See the section above for alpha/beta build instructions.
+Note: You should only follow the instructions below if you are looking to download the preview build from a SPECIFIC pull request that has not been merged into the main dev branch, not if you're just looking for the latest alpha or beta build. For most folks, this is not something you would need to do. See the section above for alpha/beta build instructions.
 
 Click on the Pull Request you are interested in, then click on "Checks"
 ![image](https://github.com/user-attachments/assets/70fd17bd-cc6a-4a12-9eb7-bc48c8d803db)
