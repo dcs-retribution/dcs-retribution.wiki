@@ -68,6 +68,10 @@ A BARCAP mission can be planned at any friendly objective area. Its purpose is t
 
 A CAS mission can be planned at a front line by right clicking on it on the map. Its purpose is to provide support to ground forces. The flight will arrive at the target area at the package's TOT and begin searching for targets within a predefined range of the center of the front line. The flight will search for targets until it is either bingo or winchester. Note that AI-controlled flights will not actively search for enemy targets and will only engage what happens to enter their visual range. This is a DCS limitation. Therefore, AI CAS flights may not engage every single target on the frontline, particularly during poor weather conditions.
 
+### Armed Recon
+
+Armed Recon can be planned over any objective or enemy target, and tasked aircraft will engage any ground targets they encounter within a small defined radius. It is very useful for mopping up stragglers after your DEAD or BAI aircraft have hit their targets. If no targets are found, the flight will RTB. Like CAS, the effectiveness of this mission type when flown by the AI is affected by weather conditions.
+
 ### DEAD
 
 A DEAD mission can be planned against enemy air defenses. Its purpose is to destroy enemy air defenses. The flight will rendezvous with the rest of its package and aim to have weapons on the target at the package's TOT. After releasing its weapons, the flight will RTB.
