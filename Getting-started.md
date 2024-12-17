@@ -5,6 +5,8 @@ You have two choices, either download a stable or a preview release:
 1. [Stable release](https://github.com/dcs-retribution/dcs-retribution/releases)
 2. [Preview builds](Preview-builds)
 
+Stable releases can get outdated very quickly. Many users prefer using the alpha or beta preview builds, which are far more up to date.
+
 #
 ## Installation:
 
