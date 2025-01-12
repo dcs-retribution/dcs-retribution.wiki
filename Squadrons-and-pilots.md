@@ -156,3 +156,47 @@ This can be used for creating Marine Hornet squadrons as in the example above.
 ### Generated squadrons
 
 If the campaign includes an aircraft type that does not have predefined squadrons available, a squadron with a randomised name will be generated for it.
+
+
+## Radio Presets
+
+You can set up custom squadrons with radio presets. This is handy for multiplayer squadrons so regularly used radio frequencies stay consistent.
+
+Here is an example squadron yaml with radio presets.
+
+---
+name: 82nd CAB (PG)
+nickname: Pegasus Brigade
+female_pilot_percentage: 50
+country: USA
+role: Transport/Light Attack
+aircraft: C-130J-30 Super Hercules
+livery: TACG218 Line
+mission_types:
+  - Transport
+  - Air Assault
+  - CAS
+  - BAI
+  - OCA/Aircraft
+radio_presets:
+  intra_flight:
+    - 282.00
+    - 281.00
+    - 280.00
+    - 251.10
+    - 248.20
+    - 250.10
+    - 248.30
+    - 250.95
+    - 248.55
+    - 251.15
+    - 250.55
+    - 250.20
+    - 251.20
+    - 250.90
+    - 250.00
+    - 251.25
+    - 250.60
+    - 306.10
+    - 315.00
+    - 315.50
