@@ -164,32 +164,24 @@ You can set up custom squadrons with radio presets. This is handy for multiplaye
 
 Here is an example squadron yaml with radio presets.
 
+
+```yaml
 ---
 name: 82nd CAB (PG)
-
 nickname: Pegasus Brigade
-
 female_pilot_percentage: 50
-
 country: USA
-
 role: Transport/Light Attack
-
 aircraft: C-130J-30 Super Hercules
-
 livery: TACG218 Line
-
 mission_types:
   - Transport
   - Air Assault
   - CAS
   - BAI
   - OCA/Aircraft
-
 radio_presets:
-
   intra_flight:
-
     - 282.00
     - 281.00
     - 280.00
@@ -210,3 +202,4 @@ radio_presets:
     - 306.10
     - 315.00
     - 315.50
+```
