@@ -1,3 +1,6 @@
+**IMPORTANT: DUE TO A DCS BUG, CLIENTS ON DEDICATED SERVER HAVE A HIGH CHANCE TO FREEZE. THIS IS DUE TO AN ISSUE WITH UNCONTROLLED AIRCRAFT SWITCHING TO ACTIVE. AS A WORKAROUND UNTIL ED FIXES THIS, SET ALL AI TO WARM START IN THE SETTINGS. THIS IS A DEDICATED SERVER ONLY BUG, SO SINGLEPLAYER IS FINE.**
+
+
 Running a Retribution mission with the dedicated server, even for single-player and <em>even on the same machine</em>, can significantly improve frame rates, but may cause AI wingmen to behave strangely during taxi.
 
 ## Dedicated Server set up without DCS server files
