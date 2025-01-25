@@ -1,5 +1,5 @@
 # Overview
-DCS Retribution is capable of generating a Pretense campaign in addition to the regular campaign missions in its dynamic campaign. Click the Pretense logo with the word "Generate" in the top bar to generate a miz file (pretense_campaign.miz) which has a self-contained Pretense campaign within, generated from the currently running turn on your Retribution campaign.
+DCS Retribution is capable of generating a Pretense campaign in addition to the regular campaign missions in its dynamic campaign. Click the Pretense logo with the word "Generate" in the top bar to generate a miz file (pretense_campaign.miz) which has a self-contained Pretense campaign within, generated from the currently running turn on your Retribution campaign. Please note that it can take several minutes to generate the Pretense campaign, especially on heavier Retribution campaigns.
 
 ![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/deb8758b-64bd-498a-a7dc-a5c2ccc68a92)
 
