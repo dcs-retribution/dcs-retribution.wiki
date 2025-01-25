@@ -10,7 +10,7 @@ Each Retribution control point is generated as a zone in the Pretense campaign. 
 Dzsekeb has done a lot of balancing work on the campaigns he has released as official Pretense campaigns. This is naturally different compared to the Retribution generated campaigns. The campaigns generated with Retribution will have their balance defined primarily by the Retribution campaign configuration.
 
 # Campaign requirements
-Please note that Not every Retribution campaign will work, and not with all factions. Examples:
+Please note that not every Retribution campaign will work, and not with all factions. Examples:
 * The campaign needs to have at least one front line for Pretense to work
 * The campaign needs to have at least two control points per side
 * The campaign control point network needs to correspond to a suitable Pretense zone network
