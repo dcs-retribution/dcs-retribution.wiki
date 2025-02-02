@@ -1,6 +1,8 @@
 The latest build of the development branch can be found [here](https://github.com/dcs-retribution/dcs-retribution/actions/workflows/build.yml?query=branch%3Adev+event%3Apush). That page shows the build for every change that goes into our development branch. Builds at the top of the page are newer. If you click on them and are logged in to GitHub, you can download the release from the "Artifacts" section of the page.
 
-**This is a development branch. Sometimes we break things, and plenty of things will be works in progress. Save games may not work across builds (though we strive for compatibility), and you should back up any save games you don't want to lose before loading them with a development build.**
+**This is a development branch. Occasionally, there are broken things. But it's still better to use a current build that supports the latest version of DCS than an old build that no longer works right on the current DCS version.
+
+Save games almost always work across builds (we strive for compatibility), but you should back up any save games you definitely don't want to lose before loading them with a development build, just in case.**
 
 # Downloading an alpha or beta build
 1. Make sure you are signed in to Github. Github does not allow downloading of preview builds without an account.
