@@ -5,7 +5,7 @@ You have two choices, either download a stable or a preview release:
 1. [Stable release (WARNING: very likely to be outdated)](https://github.com/dcs-retribution/dcs-retribution/releases)
 2. [Preview builds (Recommended for most users)](Preview-builds)
 
-Stable releases can get outdated very quickly. Unless the current release build is pretty new, you should be using the alpha or beta preview builds, which are far more up to date. Retribution is under active development and there is typically at least one new alpha build a week. We suggest that users update regularly, particularly whenever support for new DCS updates are implemented. If you're not sure which build to use, ask on Discord (though most of the time, the recommendation will be the latest alpha). Click on the Preview Builds link above for instructions on how to download them.
+Stable releases get outdated very quickly. Unless the current release build is pretty new (i.e. there have been no DCS updates since it was released), you are better off using the alpha or beta preview builds, which are far more up to date. Retribution is under active development and there is typically at least one new alpha build a week. We suggest that users update regularly, particularly whenever support for new DCS updates are implemented. If you're not sure which build to use, ask on Discord (though most of the time, the recommendation will be the latest alpha). Click on the Preview Builds link above for instructions on how to download them.
 
 #
 ## Installation:
