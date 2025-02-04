@@ -1,6 +1,6 @@
 # How to get DCS Retribution?
 ## Download:
-It is **HIGHLY** recommended that you download an up-to-date preview build, unless the stable release build is very new. Downloading an out-of-date release build is one of the most common mistakes new users make. Out-of-date release builds will almost certainly not work with the latest version of DCS. Pick one of the two below.
+It is **HIGHLY** recommended that you download an up-to-date preview build, unless the stable release build is very new. Downloading an out-of-date release build is one of the most common mistakes new users make. Out-of-date release builds will almost certainly not work with the latest version of DCS. Now that you've been warned, pick one of the two below.
 
 1. [Stable release (WARNING: very likely to be outdated.)](https://github.com/dcs-retribution/dcs-retribution/releases)
 2. [Preview builds (Recommended for most users. Yes, that means you.)](Preview-builds)
