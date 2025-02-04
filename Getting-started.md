@@ -54,7 +54,7 @@ Click on next to start campaign configuration
 #
 ### Theater configuration
 
-Choose your campaign/map and start date. Stay away from the very performance heavy campaigns like Black Sea (which is marked as 3/3 for performance) for now. As an example, Operation Vectron's Claw is a Caucasus campaign that runs pretty well and allows both carrier ops and land bases.
+Choose your campaign/map and start date. Stay away from the very performance heavy campaigns like Black Sea (which is marked as 3/3 for performance) for now. As an example, Operation Vectron's Claw is a Caucasus campaign that runs pretty well and allows both carrier ops and land bases. Note that the picture below is of a very old build from years ago, hence the low number of campaigns available. Retribution has many more campaigns available at this point.
 
 ![Theater configuration](https://user-images.githubusercontent.com/67376231/140952505-bc3dbcc3-2cea-4cf9-b5a2-9fbd9c583c7a.png)
 
