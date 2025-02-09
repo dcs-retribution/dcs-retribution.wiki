@@ -10,8 +10,11 @@ Stable releases get outdated very quickly. Unless the current release build is p
 #
 ## Installation:
 
-1. Extract the zip file to any directory other than Program Files and Program Files (x86). C:\Users\<Username>\Saved Games\ is a recommended location (it would look like C:\Users\<Username>\Saved Games\dcs_retribution\ when you're done). This _will be_ the install directory. It should preferably be a directory that's accessible without requiring Administrator privileges. Otherwise, in the shortcut's compatibility tab, select "Run this program as an administrator". 
-2. Then launch `retribution_main.exe` to launch DCS Retribution.
+1. Extract the zip file to any directory other than Program Files and Program Files (x86). C:\Users\<Username>\Saved Games\ is a recommended location (it would look like C:\Users\<Username>\Saved Games\dcs_retribution\ when you're done). This _will be_ the install directory. It should preferably be a directory that's accessible without requiring Administrator privileges. Otherwise, in the shortcut's compatibility tab, select "Run this program as an administrator".
+
+2. Do NOT overwrite an old install with a new one. Delete the old version first before installing a new build.
+
+3. Then launch `retribution_main.exe` to launch DCS Retribution.
 
 First launch splash screen
 
