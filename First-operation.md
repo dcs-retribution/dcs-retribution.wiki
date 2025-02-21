@@ -1,5 +1,3 @@
-**The tutorial is out of date for DCS Liberation 3.0.** See the other sections of [the manual](https://github.com/dcs-retribution/dcs-retribution/wiki) for help. If you want to help us update the tutorial, [join the #doc-maintenance channel in our discord](https://discord.gg/fpJRYBV9).
-
 Now that you're on turn 1, you should see some messages about reinforcements and mission planning in the info panel at the bottom of the screen: 
 
 ![Info panel](https://user-images.githubusercontent.com/315852/102669213-d741e900-4142-11eb-83d3-858e62643fec.png)
