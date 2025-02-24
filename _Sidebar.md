@@ -55,7 +55,7 @@
 
 [Custom Loadouts](Custom-Loadouts)
 
-[Modded aircraft support](Modded-Aircraft-Support)
+[Modded aircraft/unit support](Modded-Unit-Support)
 
 ## Contributing
 
