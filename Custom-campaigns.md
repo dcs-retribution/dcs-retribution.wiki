@@ -10,7 +10,7 @@ If the campaign does not appear in the New Game wizard, there is likely an issue
 
 ### Campaign changes in the dev branch
 
-Breaking campaign changes to do not get documented on the wiki immediately, but will always be listed in the notes next to `CAMPAIGN_FORMAT_VERSION` in [game/version.py](https://github.com/dcs-retribution/dcs-retribution/blob/develop/game/version.py).
+Breaking campaign changes to do not get documented on the wiki immediately, but will always be listed in the notes next to `CAMPAIGN_FORMAT_VERSION` in [game/version.py](https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/version.py).
 
 ## Descriptor file
 
