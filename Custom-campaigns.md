@@ -1,4 +1,4 @@
-**Please see [version.py](https://github.com/dcs-retribution/dcs-retribution/blob/develop/game/version.py) for the correct campaign version number when creating/updating campaigns.**
+**Please see [version.py](https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/version.py) for the correct campaign version number when creating/updating campaigns.**
 
 Campaigns in DCS Retribution can be modified using the mission editor. Each campaign is defined by a YAML file to provide metadata, and a DCS mission file (`.miz` file) to set up the theater.
 
