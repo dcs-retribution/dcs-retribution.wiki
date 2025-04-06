@@ -10,8 +10,6 @@ You can find the default factions included in Retribution in the **\resources\fa
 
 ![](https://imgur.com/hiqrYEh.png)
 
-Note that until DCS Liberation 7, you will need to restart Liberation for new or updated factions to be detected.
-
 If there is no error, your custom faction will appear in the New Game Wizard. Please note that factions saved in your DCS saved games folder will appear at the bottom of the list and not in alphabetical order.
 
 If there is an error with the file it will not appear, please check the content of the console output, it might contain hints about the error. First, please verify the yanl/json syntax is valid.
