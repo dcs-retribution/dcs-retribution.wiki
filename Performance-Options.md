@@ -48,11 +48,11 @@ Often the vehicles will not be able to traverse the entire length of the supply 
 
 # Skynet IADS Script
 
-Using Skynet can actually help improve performance as it manages most of the SAMs in the campaign and keeps them shut off until an enemy unit is within a pre-determined firing range. In doing so, it helps by saving some processing power that would otherwise be used to keep all the SAMs operating all the time.
+Using Skynet can help improve performance as it manages most of the SAMs in the campaign and keeps them shut off until an enemy unit is within a pre-determined firing range. However, AI SEAD aircraft will no longer complete their mission objective and will simply RTB if Skynet is on. Using Skynet is not a necessary to get playable framerates in most campaigns. We recommend users weigh the pros and cons before using Skynet for singleplayer.
 
 # Tacview
 
-Disabling Tacview has resulted in framerate increases for a number of Liberation users. Most users report single digit frame increases but a few users have also experienced double digit gains. Consider turning Tacview off when running Liberation missions if you have already exhausted all other options and still need a few more frames to make your campaign playable.
+Disabling Tacview has resulted in framerate increases for a number of Retribution users. Most users report single digit frame increases but a few users have also experienced double digit gains. Consider turning Tacview off when running Retribution missions if you have already exhausted all other options and still need a few more frames to make your campaign playable.
 
 # Use a Dedicated Server
 
