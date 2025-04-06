@@ -55,7 +55,3 @@ Units transferring by airlift will not be directly present in the mission but wi
 Ground units can be moved between bases by opening a base's menu and clicking the "Transfer Units" button at the bottom of the page. This button will only be present if there is a safe path from the selected base to another friendly base. In the transfer creation window, select the destination base and the units to move, then click "Create Transfer Order" to accept.
 
 Note that manual creation of transfers is only needed when redeploying existing units. Transfer orders for purchased units will automatically be created to move them from the factory to their destination.
-
-Further work that's planned:
-* Redeployment of reserves from non-front line bases: https://github.com/dcs-liberation/dcs_liberation/issues/823
-* Transfer via rail for alternate ground transportation networks: https://github.com/dcs-liberation/dcs_liberation/issues/826
