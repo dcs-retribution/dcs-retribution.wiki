@@ -1,4 +1,4 @@
-Below are some of the settings that you can try adjusting to optimize the performance of your Liberation campaign.
+Below are some of the settings that you can try adjusting to optimize the performance of your Retribution campaign.
 
 Given the wide amount of differences between systems, it will take some trial and error for you to find the settings that work for your campaign. Don't be afraid to test out different settings to see how they impact your game! 
 
