@@ -28,7 +28,7 @@ Units can be relocated by road, cargo ship, or airlift. A single transfer may ma
 
 Airlift is given lowest priority because airlifts require the use of planes and helicopters that could be used for other tasks. Convoys are self-propelled, and cargo ships are free and have no other purpose.
 
-The decision of route and transport method is re-evaluated at the beginning of each turn, or whenever a new transport order is created. This means that transfers interrupted by a base being captured (or, later, a bridge being destroyed) will cause the group to re-route if possible.
+The decision of route and transport method is re-evaluated at the beginning of each turn, or whenever a new transport order is created. This means that transfers interrupted by a base being captured will cause the group to re-route if possible.
 
 ### Convoys
 
