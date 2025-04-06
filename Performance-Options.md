@@ -56,4 +56,4 @@ Disabling Tacview has resulted in framerate increases for a number of Liberation
 
 # Use a Dedicated Server
 
-Users have also reported that setting up a dedicated server even on a local machine has helped improve their performance. Refer to the [Dedicated Server Guide wiki page](Dedicated-Server-Guide) for more information on how to set a server up.
+While setting up a dedicated server on your local machine helped improve their performance in the past, this is no longer helpful nowadays that the DCS client has multi-threading. We do not recommend doing so as it will have no benefit at best and potentially worsen performance. However, using an external dedicated server can still be helpful for those who wish to run Retribution campaigns in multiplayer. Refer to the [Dedicated Server Guide wiki page](Dedicated-Server-Guide) for more information on how to set a server up.
