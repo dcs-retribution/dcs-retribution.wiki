@@ -53,7 +53,7 @@ It may take some time to generate the mission. When complete, a window will appe
 
 **Do not close this Window until your mission is complete. Generated missions are only valid for as long as this window is open.** If you need to make changes to your plan, close the window, make your changes, and then press take off again. **You will need to load the newly generated mission.**
 
-If the window does not appear, check the command prompt window that opened with Liberation and look for error messages in the log. You will likely need to [file a bug](https://github.com/dcs-retribution/dcs-retribution/issues).
+If the window does not appear, check the command prompt window that opened with Retribution and look for error messages in the log. You will likely need to [file a bug](https://github.com/dcs-retribution/dcs-retribution/issues).
 
 ## Launching the mission
 
@@ -81,9 +81,9 @@ This was a BARCAP mission, so follow your flight plan to the mission location an
 
 ## Submitting mission results
 
-**Note:** This section was written for an older version of DCS Liberation. The text is accurate, but the screenshots are out of date.
+**Note:** This section was written for an older version of DCS Retribution. The text is accurate, but the screenshots are out of date.
 
-Once you exit the mission in DCS World, in DCS Liberation a mission result window will appear, click on Accept results and then OK to proceed to next turn. If Liberation hasn't detected that the mission has ended, click on the Manually Submit button, then select the state.json file (it should be within the Liberation folder by default).
+Once you exit the mission in DCS World, in DCS Retribution a mission result window will appear, click on Accept results and then OK to proceed to next turn. If Retribution hasn't detected that the mission has ended, click on the Manually Submit button, then select the state.json file (it should be within the Retribution folder by default).
 
 ![Mission complete window](https://user-images.githubusercontent.com/315852/102678870-1468a400-4160-11eb-8d3d-1c5fa4a150e3.png)
 
@@ -95,4 +95,4 @@ Depending on your results, the frontline will progress in your favor or not. Her
 
 ![Map view for the next turn](https://user-images.githubusercontent.com/315852/102678899-4aa62380-4160-11eb-9336-d319eca93b5d.png)
 
-Now repeat until the end of the war! Have fun playing DCS Liberation!
+Now repeat until the end of the war! Have fun playing DCS Retribution!
