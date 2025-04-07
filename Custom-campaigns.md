@@ -326,7 +326,7 @@ A FOB a a capturable point that can spawn ground units but not aircraft.
 
 - A FOB is defined by placing a Truck SKP-11 Mobile ATC.
 - A CJTF Blue group will create a FOB that begins owned by blue and a CJTF Red group will begin owned by red.
-- To attach a Heliport to a FOB, the desired amount of FARP pads have to be placed in the form of a static _invisible FARP_ close to the FOB.
+- To attach a Heliport to a FOB, the desired amount of FARP pads have to be placed in the form of a static _FARP_ or _invisible FARP_ close to the FOB.
     - The FARP can belong to either CJTF Blue or CJTF Red to be included in the campaign.
 
 _pro tip: 300ft spacing between the invisible FARP pads recommended_
