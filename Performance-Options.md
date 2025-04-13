@@ -4,10 +4,9 @@ Given the wide amount of differences between systems, it will take some trial an
 
 # Distant Unit Culling
 
-Enabling "Culling of distant units" in the Mission Generator settings can improve performance by removing some distant units from the game.
+Enabling "Culling of distant units" in the Mission Generator settings can improve performance by removing some distant units from the generated mission. One could potentially turn on culling for the first turn (where performance will likely be the worst) and then reduce the distance or disable it entirely for subsequent turns.
 
 ![Picture of culling options](https://i.imgur.com/sDfpF5f.jpg)
-
 
 Distant unit culling removes all ground units (including buildings) that are beyond the set range from any culling exclusion zone. These culling exclusion zones are placed:
 
@@ -17,11 +16,11 @@ Distant unit culling removes all ground units (including buildings) that are bey
 
 Culling exclusion zones can be displayed on the map using the "Culling exclusion zones" option in the "square pancakes stack" icon in the top left corner of the map in the Retribution UI. If set too large, culling will have little effect. If set too small, the game experience will suffer as many SAMs will likely be culled.
 
-**Air units are never culled.** Restricting departure airfields for air units does little to limit unit counts, so does not help performance. Instead, the income scale modifiers can be used to limit the amount of aircraft the AI is able to purchase.
+**Air units are never culled.** Restricting departure airfields for air units does little to limit unit counts, so does not help performance. Instead, the income scale modifiers can be used to limit the amount of aircraft the AI is able to purchase. Using proper squadron size limits can also help limit aircraft numbers.
 
 # Budget
 
-The starting budget and income multiplier not only affects the difficulty of your campaign but it can have a dramatic impact on performance in your campaign. If you are finding that the default values are causing too much of a burden on your campaign, try adjusting them down. If you already see a negative performance impact in your first turn flying a mission, try lowering the starting budget and re-generating the campaign.
+The starting budget and income multiplier not only affects the difficulty of your campaign but it can have a dramatic impact on performance in your campaign. If you are finding that the default values are causing too much of a burden on your campaign, try adjusting them down. If you already see a negative performance impact in your first turn flying a mission, try lowering the starting budget and re-generating the campaign. As a rough guide, keep the maximum aircraft under 150 per side.
 
 The starting budget and income multiplier is set during the initial campaign generation:
 
@@ -37,14 +36,13 @@ In addition to unit culling and budget management, the mission generator page in
 
 ![](https://imgur.com/fgDgTfy.jpg)
 
-**Smoke visual effect on frontline:** can have a big framerate impact if you are looking directly at it. If you regularly perform CAS and notice a drop in framerates while you are over the frontlines, consider turning this option off.
+**Smoke visual effect on frontline:** can have a big framerate impact if you are looking directly at it. If you regularly perform CAS and notice a drop in framerates while you are over the frontlines, consider turning this option off. Note that this only has an impact on GPU, so if you are CPU bound (and most people are), it may have little to no impact unless you are using a very old video card.
 
-**Convoys drive the full distance between control points** is a performance option which will limit the length of the convoy routes, when the setting is disabled (it's enabled by default). DCS ground vehicle pathfinding AI is CPU heavy, especially when traversing long distances or when having to avoid obstacles and buildings, so this setting aims to help with campaigns which have a lot of ground vehicles between control points.
-Often the vehicles will not be able to traverse the entire length of the supply route during the mission, so running pathfinding for the whole route will be unnecessary.
+**Convoys drive the full distance between control points** is a performance option which will limit the length of the convoy routes, when the setting is disabled (it's enabled by default). DCS ground vehicle pathfinding AI is CPU heavy, especially when traversing long distances or when having to avoid obstacles and buildings, so this setting aims to help with campaigns which have a lot of ground vehicles between control points. Often the vehicles will not be able to traverse the entire length of the supply route during the mission, so running pathfinding for the whole route will be unnecessary. This is more of a problem on old campaigns that do not have supply routes and convoy spawns properly defined. On newer campaigns, it should not have a significant impact.
 
-**Generate infantry squads along vehicles:** More units usually equals more resources required. Infantry does not count towards the behind-the-scenes determination of a frontline victory/loss so removing them will not affect gameplay. Note: manpads will still spawn when this option is still turned off if you have the Manpads on frontline option checked.
+**Generate infantry squads along vehicles:** More units equals more resources required. Infantry does not count towards the behind-the-scenes determination of a frontline victory/loss so removing them will not affect gameplay. Note: manpads will still spawn when this option is still turned off if you have the Manpads on frontline option checked.
 
-**Include destroyed units carcass:** Another case where more units equals more resources required. Unchecking this box will remove dead units and should help improve performance.
+**Include destroyed units carcass:** Another case where more units equals more resources required. Unchecking this box will remove dead units and will help improve performance.
 
 # Skynet IADS Script
 
@@ -52,8 +50,8 @@ Using Skynet can help improve performance as it manages most of the SAMs in the 
 
 # Tacview
 
-Disabling Tacview has resulted in framerate increases for a number of Retribution users. Most users report single digit frame increases but a few users have also experienced double digit gains. Consider turning Tacview off when running Retribution missions if you have already exhausted all other options and still need a few more frames to make your campaign playable.
+Using Tacview can lead to significant framerate drops as every aircraft, ground unit, missile, and bomb is being tracked. Consider turning Tacview off when running Retribution missions.
 
 # Use a Dedicated Server
 
-While setting up a dedicated server on your local machine helped improve their performance in the past, this is no longer helpful nowadays that the DCS client has multi-threading. We do not recommend doing so as it will have no benefit at best and potentially worsen performance. However, using an external dedicated server can still be helpful for those who wish to run Retribution campaigns in multiplayer. Refer to the [Dedicated Server Guide wiki page](Dedicated-Server-Guide) for more information on how to set a server up.
+While setting up a dedicated server on your local machine helped improve their performance in the past, this is no longer helpful nowadays that the DCS client has multi-threading. We do not recommend doing so as it will have no benefit at best and potentially worsen performance. Most Retribution campaigns are designed to run fine without requiring a dedicated server. However, using an external dedicated server can still be helpful for those who wish to run Retribution campaigns in multiplayer. Refer to the [Dedicated Server Guide wiki page](Dedicated-Server-Guide) for more information on how to set a server up.
