@@ -625,7 +625,7 @@ Coastal defenses | Red | AShM SS-N-2 Silkworm | 800ft
 Ship | Red | Arleigh Burke IIa | 5000ft
 Armor group | Either | MBT M1A2 Abrams | 500ft
 FOB | Either | Truck SKP-11 Mobile ATC | 100ft
-Invisible FOB | Either | Truck M939 Heavy | 100ft
+Invisible FOB | Either | Truck M939 Heavy | None Needed
 Comms | Either | Comms tower M | Building should fit
 Power | Either | GeneratorF | 350ft
 Command Center | Either | Command Center | Building should fit
