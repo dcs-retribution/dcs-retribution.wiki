@@ -30,4 +30,4 @@ Ground units are important, since they will fight on the front line to progress 
 
 ## Ending the turn
 
-The units you bought will not be delivered until next turn. Spend your remaining budget and click the pass turn button to continue to the first turn.
+The units you bought will not be delivered until next turn. Spend your remaining budget and click the Begin Campaign button to continue to the first turn.
