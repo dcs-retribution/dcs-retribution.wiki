@@ -617,15 +617,17 @@ squadrons:
       aircraft:
         - VF-101
     - primary: BARCAP
-      secondary: air-to-air
+      secondary: air-to-air  # can be "any", "air-to-air" or "air-to-ground"
       aircraft:
         - VF-102
     - primary: SEAD
-      secondary: air-to-ground
+      secondary: [SEAD Sweep, SEAD Escort]  # can be a list of flight-types
       aircraft:
         - A-4E Skyhawk
     - primary: Strike
-      secondary: air-to-ground
+      secondary:  # alternative way of defining a list of flight-types
+        - OCA/Runway
+        - OCA/Aircraft
       aircraft:
         - A-4E Skyhawk
     - primary: AEW&C
