@@ -439,7 +439,160 @@ mission_types:
   - Fighter sweep
   - TARCAP
 ```
-
+### 17th WPS
+```
+---
+name: USAF 17th WPS AF90
+nickname: Big Eagles
+female_pilot_percentage: 50
+country: USA
+role: Strike Fighter
+aircraft: F-15E Strike Eagle (Suite 4+)
+livery: none  # gets overridden by livery_set...
+livery_set:
+  - USAF 17th WPS AF90-257
+  - USAF 17th WS AF90 High Vis Clean
+  - USAF 17th WS AF90 Low Vis Clean
+mission_types:
+  - BARCAP
+  - DEAD
+  - Escort
+  - Intercept
+  - OCA/Aircraft
+  - OCA/Runway
+  - SEAD Escort
+  - Strike
+  - Fighter sweep
+  - TARCAP
+```
+### 13th FS
+```
+---
+name: 13th FS
+nickname: Panthers
+female_pilot_percentage: 50
+country: USA
+role: Strike Fighter
+aircraft: F-16CM Fighting Falcon (Block 50)
+livery: 13th_Fighter_Squadron
+mission_types:
+  - BAI
+  - BARCAP
+  - CAS
+  - DEAD
+  - Escort
+  - Intercept
+  - OCA/Aircraft
+  - OCA/Runway
+  - SEAD
+  - SEAD Escort
+  - Strike
+  - Fighter sweep
+  - TARCAP
+radio_presets:  # for player flights only
+  inter_flight:
+    - 282.00
+    - 281.00
+    - 280.00
+    - 264.00
+    - 264.10
+    - 264.20
+    - 253.10
+    - 253.20
+    - 253.30
+    - 253.40
+    - 253.50
+    - 253.60
+    - 251.10
+    - 250.10
+    - 250.95
+    - 251.15
+    - 250.55
+    - 250.20
+    - 251.20
+    - 250.90
+  intra_flight:
+    - 31.00
+    - 31.10
+    - 31.20
+    - 31.30
+    - 31.40
+    - 31.50
+    - 31.60
+    - 31.70
+    - 31.80
+    - 32.00
+    - 32.10
+    - 32.20
+    - 32.30
+    - 32.40
+    - 30.10
+    - 30.20
+    - 30.30
+    - 30.40
+    - 128.60
+    - 128.10
+```
+### 82nd CAB
+```
+---
+name: RNLAF Redskins 301 Sqn
+nickname: Redskins
+female_pilot_percentage: 2
+country: The Netherlands
+role: Attack Helicopter
+aircraft: AH-64D Apache Longbow
+livery: 301 Squadron Redskins Netherlands
+mission_types:
+  - CAS
+  - BAI
+  - OCA/Aircraft
+radio_presets:
+  intra_flight:
+    - 129.00
+    - 130.00
+    - 131.00
+    - 132.00
+    - 133.00
+    - 135.00
+    - 137.00
+    - 139.00
+    - 128.10
+    - 128.60
+  inter_flight:
+    - 282.00
+    - 281.00
+    - 280.00
+    - 251.10
+    - 250.10
+    - 250.95
+    - 251.15
+    - 250.55
+    - 250.20
+    - 251.20
+  3:
+    - 33.10
+    - 33.20
+    - 33.30
+    - 33.40
+    - 33.50
+    - 33.60
+    - 33.70
+    - 33.80
+    - 33.90
+    - 33.00
+  4:
+    - 30.00
+    - 30.10
+    - 30.20
+    - 31.00
+    - 31.10
+    - 31.20
+    - 32.00
+    - 32.10
+    - 32.20
+    - 32.30
+```
 #
 ## Campaign configuration
 
