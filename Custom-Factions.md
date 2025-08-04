@@ -5,7 +5,7 @@ Good news, you can now mod factions in Retribution!
 
 And these custom factions can be created easily with a text editor as a yaml or json file (prefer yaml for new factions).
 
-You can find the default factions included in Retribution in the **\resources\factions\\** folder within the Retribution install directory. If you have created your own custom faction files and wish to place them in a more permanent location, you have the option of placing them instead in the DCS folder itself, by creating a folder call "Factions" (Retribution will read faction files from either location). This would be the same location that is listed as your "DCS Saved Game Directory" under File > Preferences in Retribution. As an example, if you are running Openbeta, it would likely be **C:\users\\\<your username\>\\Saved Games\DCS.openbeta\Retribution\Factions\\**. 
+You can find the default factions included in Retribution in the **\resources\factions\\** folder within the Retribution install directory. If you have created your own custom faction files and wish to place them in a more permanent location, you have the option of placing them instead in the DCS folder itself, by creating a folder call "Factions" (Retribution will read faction files from either location). This would be the same location that is listed as your "DCS Saved Game Directory" under File > Preferences in Retribution. As an example, it would likely be **C:\users\\\<your username\>\\Saved Games\DCS.openbeta\Retribution\Factions\\** or **C:\users\\\<your username\>\\Saved Games\DCS\Retribution\Factions\\**.
 
 
 ![](https://imgur.com/hiqrYEh.png)
