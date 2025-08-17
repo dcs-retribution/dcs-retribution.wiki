@@ -301,6 +301,10 @@ Control points are the spawn locations and (in most cases) the capturable positi
 
 To make an airbase that starts controlled by blue, assign the airbase to the blue coalition in the mission editor. To make an airbase that starts controlled by red, assign the airbase to red.
 
+#### Control point influence zones
+
+Control point influence zones are trigger zones defined in the campaign miz file that determine what units are owned by a CP. This allows for finer control over unit placement allowing you to place a unit closer to an enemy CP than your own and still control it. Control point influence zones must be RED and must have the property value of the CP name.
+
 #
 #### Carriers and LHAs
 
