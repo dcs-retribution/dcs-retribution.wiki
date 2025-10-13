@@ -545,6 +545,8 @@ Armor groups are ground units that defend the assigned location. These groups wi
 
 ### IADS - Integrated Air Defence System
 
+**Warning: Skynet is NOT recommended if you want AI SEAD Aircraft to do their job. It is an unrealistic gameism (actual SAMs are not set up this way) meant to give larger multiplayer squadrons an additional challenge for coordination. It will NOT improve the play experience if you are playing solo or in small multiplayer groups alongside AI aircraft.**
+
 DCS Retribution will create Air Defence Assets like SAM Systems, Point Defense, EWRs, Power Sources, Connection Nodes and Command Centers during campaign generation and connects them with each other to build an IADS Network of participating assets. This IADS Network will be used in the generated mission by the [Skynet Plugin](https://github.com/walder/Skynet-IADS) created by Walder which improves the overall handling of the AI with the Anti Air units as well as bringing in more realistic options like Connection Nodes, Power Sources and Command Centers.
 
 #### IADS Network
