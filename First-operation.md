@@ -83,7 +83,7 @@ This was a BARCAP mission, so follow your flight plan to the mission location an
 
 **Note:** This section was written for an older version of DCS Retribution. The text is accurate, but the screenshots are out of date.
 
-Once you exit the mission in DCS World, in DCS Retribution a mission result window will appear, click on Accept results and then OK to proceed to next turn. If Retribution hasn't detected that the mission has ended, click on the Manually Submit button, then select the state.json file (it should be within the Retribution folder by default).
+Once you exit the mission in DCS World, in DCS Retribution a mission result window will appear, click on Accept results and then OK to proceed to next turn. If DCS hasn't updated the state.json to signify the mission has ended (which does happen occasionally), Retribution won't know to show the Accept Results button. However, this isn't really a problem as you can click on the Manually Submit button, then select the state.json file (it should be within the Retribution folder by default).
 
 ![Mission complete window](https://user-images.githubusercontent.com/315852/102678870-1468a400-4160-11eb-8d3d-1c5fa4a150e3.png)
 
