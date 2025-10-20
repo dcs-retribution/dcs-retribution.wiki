@@ -299,7 +299,7 @@ Control points are the spawn locations and (in most cases) the capturable positi
 
 #### Airbase control
 
-To make an airbase that starts controlled by blue, assign the airbase to the blue coalition in the mission editor. To make an airbase that starts controlled by red, assign the airbase to red.
+To make an airbase that starts controlled by blue, assign the airbase to the blue coalition in the mission editor. To make an airbase that starts controlled by red, assign the airbase to red. To make an airbase that starts neutral and can be captured by blue or red, check the `dynamic spawns` checkbox on the airbase.
 
 #### Control point influence zones
 
@@ -329,6 +329,7 @@ The altitude of the unit is not currently relevant, as the spawn altitude of uni
 A FOB a a capturable point that can spawn ground units but not aircraft.
 
 - A FOB is defined by placing a Truck SKP-11 Mobile ATC or if you want a FOB without the FOB statics, a Truck M939 Heavy.
+- A neutral FOB that can be captured by either blue or red is defined by placing a RED KrAZ6322.
 - A CJTF Blue group will create a FOB that begins owned by blue and a CJTF Red group will begin owned by red.
 - To attach a Heliport to a FOB, the desired amount of FARP pads have to be placed in the form of a static _FARP_ or _invisible FARP_ close to the FOB.
     - The FARP can belong to either CJTF Blue or CJTF Red to be included in the campaign.
@@ -662,6 +663,7 @@ Coastal defenses | Red | AShM SS-N-2 Silkworm | 800ft
 Ship | Red | Arleigh Burke IIa | 5000ft
 Armor group | Either | MBT M1A2 Abrams | 500ft
 FOB | Either | Truck SKP-11 Mobile ATC | 100ft
+Neutral FOB | RED | KrAZ6322 | 100ft
 Invisible FOB | Either | Truck M939 Heavy | None Needed
 Comms | Either | Comms tower M | Building should fit
 Power | Either | GeneratorF | 350ft
