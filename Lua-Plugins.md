@@ -45,6 +45,9 @@ The CTLD plugin allows special options to pickup and deploy troops as well as sp
 Special options in the LUA Options dialog allow to customize this plugin to the personal needs. This plugin is tailored to the special needs of DCS Retribution using a lua script. It is possible to disable the Retribution specific adoptions which allows all default functionialities of the CTLD plugin like spawning any type of crate or adding custom units or zones within the Mission Editor which will be used by CTLD. Please read the [GitHub Documentation](https://github.com/ciribob/DCS-CTLD) of CTLD if you want to use these special options.
 
 ### Skynet plugin
+
+WARNING: We do NOT recommend using Skynet/IADS for singleplayer or for play in small multiplayer groups. The DCS AI cannot handle Skynet/IADS.
+
 An IADS (Integrated Air Defence System) script for DCS (Digital Combat Simulator) written by walder (https://github.com/walder/Skynet-IADS)
 
 ### The *JTACAutolase* plugin
