@@ -6,14 +6,13 @@ Save games almost always work across builds (we strive for compatibility), but y
 
 # Downloading an alpha or beta build
 1. Make sure you are signed in to Github. Github does not allow downloading of preview builds without an account.
-2. The beta builds are typically stable but will lack some of the latest features and bug fixes.
-3. Alpha builds are a bit more cutting edge, and do occasionally contain uncaught bugs. But generally, they are fine for use.
+2. The beta builds are typically stable but will lack the latest features, bug fixes, and often, support for the latest version of DCS.
+3. Alpha builds are a bit more cutting edge, and do occasionally contain uncaught bugs. But generally, they are fine for use and most of our users are on the alpha.
 4. If you wish to use the latest alpha build, the easiest way is to click on the latest link in the #alphas channel on our Discord
-5. Similarly, if you prefer to use the beta build, the easiest way is to click on the latest link in the #betas channel on our Discord
-6. If you are after the latest alpha build, click on the latest link in the #alphas channel on our discord.
-7. The download link is at the bottom of the page after you click on a build. Look for the section titled "Artifacts".
-8. If the zip file you have downloaded does not contain an executable, you have likely downloaded the source code instead of the compiled build.
-9. Do not overwrite one build with another. Delete the old build's files first.
+5. Similarly, if you prefer to use the beta build, the easiest way is to click on the latest link in the #betas channel on our Discord (note that as of November 2025, there is no usable beta build available. Use the alpha if that's still the case.)
+6. The download link is at the bottom of the page after you click on a build. Look for the section titled "Artifacts".
+7. If the zip file you have downloaded does not contain an executable, you have likely downloaded the source code instead of the compiled build. This typically happens because you are not logged in on Github.
+8. Do not overwrite one build with another. Delete all of the old build's files first.
 
 # Downloading a preview build of a specific Pull Request
 Note: You should only follow the instructions below if you are looking to download the preview build from a SPECIFIC pull request that has not been merged into the main dev branch (e.g. if we have suggested on the Discord that you do so for testing purposes), not if you're just looking for the latest alpha or beta build. It is likely that you will encounter problems if you download a random unmerged pull request. For most folks, this is not something you would need to do. See the section above for alpha/beta build instructions.
