@@ -6,10 +6,10 @@ Save games almost always work across builds (we strive for compatibility), but y
 
 # Downloading an alpha or beta build
 1. Make sure you are signed in to Github. Github does not allow downloading of preview builds without an account.
-2. The beta builds are typically stable but will lack the latest features, bug fixes, and often, support for the latest version of DCS.
-3. Alpha builds are a bit more cutting edge, and do occasionally contain uncaught bugs. But generally, they are fine for use and most of our users are on the alpha.
+2. The beta builds are typically stable but will lack the latest features, bug fixes, and often, support for the latest version of DCS. Beta builds are also not always available.
+3. Alpha builds are a bit more cutting edge, and do occasionally contain uncaught bugs. But generally, they are fine for use and nearly all of our users are on the alpha.
 4. If you wish to use the latest alpha build, the easiest way is to click on the latest link in the #alphas channel on our Discord
-5. Similarly, if you prefer to use the beta build, the easiest way is to click on the latest link in the #betas channel on our Discord (note that as of November 2025, there is no usable beta build available. Use the alpha if that's still the case.)
+5. Similarly, if you prefer to use the beta build, the easiest way is to click on the latest link in the #betas channel on our Discord (note that as of November 2025, there is no usable beta build available.)
 6. The download link is at the bottom of the page after you click on a build. Look for the section titled "Artifacts".
 7. If the zip file you have downloaded does not contain an executable, you have likely downloaded the source code instead of the compiled build. This typically happens because you are not logged in on Github.
 8. Do not overwrite one build with another. Delete all of the old build's files first.
