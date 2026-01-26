@@ -1,3 +1,5 @@
-Preview builds, or simply betas, can be found under the [Actions](https://github.com/dcs-retribution/dcs-retribution/actions) tab, however this page will contain builds from all branches, including those that are still incomplete. We highly recommend using builds from test/* branches exclusively for which we try to release a new build once a week, unless hotfixes need to be deployed.
+While beta builds were previously offered, pretty much all our active users are on the alpha branch nowadays. That is what we recommend everyone use.
 
-We also recommend joining [our Discord](https://discord.gg/b4x34Bg4We) where we have a "betas" channel that will automatically send notifications whenever a new test build is available.
+Alpha builds can be found under the [Actions](https://github.com/dcs-retribution/dcs-retribution/actions) tab, however this page will contain builds from all branches, including those that are still incomplete. We try to release at least one new alpha build a week, when time and resources allow.
+
+We also recommend joining [our Discord](https://discord.gg/b4x34Bg4We) where we have an "#alphas" channel that will automatically send notifications whenever a new alpha build is available.
