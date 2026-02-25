@@ -1,6 +1,6 @@
 # Using Fast Forward
 
-Fast forward is a useful feature that moves clock ahead so players don't have to wait until take-off time. Fast forward continues until it hits a defined end condition. These can be:
+Fast forward is a useful feature that moves clock ahead so players don't have to wait until take-off time. It's also very handy if you want to get the bulk of your own side's AI aircraft airborne and on the way to their targets when you spawn in. You feel like you're slotting in to a conflict already in progress, rather than every single jet starting up and taxiing at the same time you do. Fast forward continues until it hits a defined end condition. These can be:
 
 * first contact (entering enemy threat range or reaching ingress waypoint)
 * startup
@@ -15,7 +15,9 @@ Fast forward can be found in Settings / Mission Generator menu. To turn on FF, s
 
 ## Player interruptions
 
-It is possible that player startup time happens before first contact. If you want to startup, taxi or take-off your plane, you must select corresponding option in `Player missions interrupt fast forward`
+It is possible that player startup time happens before first contact. If you want to startup, taxi or take-off your plane, you must select corresponding option in `Player missions interrupt fast forward`.
+
+We recommend trialing a +15 min past ASAP TOT offset on your player flight. On larger maps, you can sometimes push it out as far as +20 min.
 
 ## Auto-resolve combat
 
