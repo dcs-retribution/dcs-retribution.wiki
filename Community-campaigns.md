@@ -1,6 +1,6 @@
-**The campaigns below were all created years ago for Liberation, not Retribution. They are very outdated and will almost certainly not run properly, if at all.**
+**The campaigns below were all created years ago for Liberation, not Retribution. They are very outdated and will not run properly, if at all.**
 
-All campaigns that are supported by Retribution are already bundled with Retribution. If you are a campaign author and have a campaign that you would like included with Retribution (and are willing to continue maintaining it), please submit it in either a pull request here on Github or via our Discord.
+All campaigns that are supported by Retribution are already bundled with Retribution. If you are a campaign designer and have a campaign that you would like included with Retribution (and are willing to continue maintaining it), please submit it in either a pull request here on Github or via our Discord.
 
 This page is left here as is for historical reasons.
 
