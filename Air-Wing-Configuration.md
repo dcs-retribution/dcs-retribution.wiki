@@ -29,9 +29,8 @@ Players have full freedom, changing those, but will have to handle the consequen
 Default factions define the general availability of **aircraft** for a campaign. However, the final list of aircraft shown in the _Air Wing Configuration_ dialogue depends on a few things.
 
 1. Is the aircraft part of the faction?
-2. Is the aircraft capable of doing the required tasks/mission types?
-3. Does a preset squadron exist? if not, one will be auto-generated
-4. How does the campaign setup look like, in terms of starting squadron slots and their defined tasks/mission types?
+2. Does a preset squadron exist? if not, one will be auto-generated
+3. How does the campaign setup look like, in terms of starting squadron slots and their airframe's defined tasks/mission types?
 
 
 ![Air Wing Configuration](https://user-images.githubusercontent.com/67376231/141738419-104040a0-4a2a-4e93-83aa-4a2de7b93918.png)
@@ -402,19 +401,6 @@ country: USA
 role: Strike Fighter
 aircraft: F-14B Tomcat
 livery: VF-101 Dark
-mission_types:
-  - BAI
-  - BARCAP
-  - CAS
-  - DEAD
-  - Escort
-  - Intercept
-  - OCA/Aircraft
-  - OCA/Runway
-  - SEAD
-  - Strike
-  - Fighter sweep
-  - TARCAP
 ```
 ### VF-102
 ```
@@ -425,19 +411,6 @@ country: USA
 role: Strike Fighter
 aircraft: F-14B Tomcat
 livery: VF-102 Diamondbacks 102 (2000)
-mission_types:
-  - BAI
-  - BARCAP
-  - CAS
-  - DEAD
-  - Escort
-  - Intercept
-  - OCA/Aircraft
-  - OCA/Runway
-  - SEAD
-  - Strike
-  - Fighter sweep
-  - TARCAP
 ```
 ### 17th WPS
 ```
@@ -453,17 +426,6 @@ livery_set:
   - USAF 17th WPS AF90-257
   - USAF 17th WS AF90 High Vis Clean
   - USAF 17th WS AF90 Low Vis Clean
-mission_types:
-  - BARCAP
-  - DEAD
-  - Escort
-  - Intercept
-  - OCA/Aircraft
-  - OCA/Runway
-  - SEAD Escort
-  - Strike
-  - Fighter sweep
-  - TARCAP
 ```
 ### 13th FS
 ```
@@ -475,20 +437,6 @@ country: USA
 role: Strike Fighter
 aircraft: F-16CM Fighting Falcon (Block 50)
 livery: 13th_Fighter_Squadron
-mission_types:
-  - BAI
-  - BARCAP
-  - CAS
-  - DEAD
-  - Escort
-  - Intercept
-  - OCA/Aircraft
-  - OCA/Runway
-  - SEAD
-  - SEAD Escort
-  - Strike
-  - Fighter sweep
-  - TARCAP
 radio_presets:  # for player flights only
   inter_flight:
     - 282.00
@@ -543,10 +491,6 @@ country: The Netherlands
 role: Attack Helicopter
 aircraft: AH-64D Apache Longbow
 livery: 301 Squadron Redskins Netherlands
-mission_types:
-  - CAS
-  - BAI
-  - OCA/Aircraft
 radio_presets:
   intra_flight:
     - 129.00
