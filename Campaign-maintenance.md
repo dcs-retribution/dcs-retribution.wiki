@@ -23,4 +23,4 @@ We don't recommend anyone take on more than one or two campaigns, perhaps more i
 ## Resources
 
 * [Campaign design guide](Custom-Campaigns)
-* [Campaign format version details](https://github.com/dcs-retribution/dcs-retribution/blob/develop/game/version.py)
+* [Campaign format version details](https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/version.py)
