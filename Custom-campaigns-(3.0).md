@@ -1,1 +1,0 @@
-Moved to https://github.com/dcs-retribution/dcs-retribution/wiki/Custom-campaigns.
