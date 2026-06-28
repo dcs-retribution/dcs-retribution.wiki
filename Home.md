@@ -42,8 +42,6 @@ Retribution also contains some features which either used to be part of Liberati
 
 For an extensive list of differences, please see the [Changelog](https://github.com/dcs-retribution/dcs-retribution/blob/dev/changelog.md)
 
-The DCS Retribution development team has also partnered with [WRL (We Run Liberation)](https://werunliberation.com/), an active multiplayer group which designs their own campaigns and regularly organizes events where these campaigns are flown. We are working closely with the WRL crew on development and testing, and you can find many of their campaigns included with Retribution.
-
 # What's behind the name "Retribution"?
 
 The project was forked from Liberation during September-October 2022, around the time of the Kharkiv and Kherson counteroffensives. Given that the premise of many of the campaigns generated with Retribution is to go on the attack against an aggressor, and also given that Liberation was originally created by an Ukrainian citizen, the name seemed to fit.
