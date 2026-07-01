@@ -21,7 +21,7 @@ For better illustration, the corresponding files will be shown as well
 - [Faction configuration](#Faction-configuration) — see the shipped [`usn_1985.json`](https://github.com/dcs-retribution/dcs-retribution/blob/main/resources/factions/usn_1985.json) and [`syria_1982.json`](https://github.com/dcs-retribution/dcs-retribution/blob/main/resources/factions/syria_1982.json) files
 - [Squadron example](#Squadron-example) — squadrons live in the [`resources/squadrons`](https://github.com/dcs-retribution/dcs-retribution/tree/main/resources/squadrons) folder (one subfolder per aircraft)
 
-#
+---
 As shown in the campaign example below, the author designed it around a specific map/region/timeline and factions, to create the desired scenario.
 
 Players have full freedom, changing those, but will have to handle the consequences of their choices.
@@ -71,7 +71,7 @@ If you look closely at the _Air Wing Configuration_ screenshot above, you will n
 
 - F-14A Tomcat (Block 135-GR Late)
 - F-4E Phantom II
-#
+---
 Why, you keep asking?
 
 Well for **Naval-1** ...
@@ -145,7 +145,7 @@ That automatically rules out the placement of any combat focused aircraft/squadr
 
 The example below also shows, that even if an aircraft is defined, that is not available to the chosen faction, the planner will look for the best suiting air frame and place it.
 
-#
+---
 #### Gazipasa
 ```
 # Gazipasa
@@ -211,7 +211,7 @@ UH-1H Iroquois
 AH-1W SuperCobra
 ![image](https://user-images.githubusercontent.com/67376231/141744110-91f7bc0c-181e-44b6-9229-697212b42e3e.png)
 
-#
+---
 ## Faction configuration
 
 Faction files live in the [`resources/factions`](https://github.com/dcs-retribution/dcs-retribution/tree/main/resources/factions) folder. The loader accepts `.json`, `.yaml`, and `.yml` — both formats parse to the same structure. The annotated reference below is written as YAML so each key can be commented; the shipped files happen to be JSON ([`usn_1985.json`](https://github.com/dcs-retribution/dcs-retribution/blob/main/resources/factions/usn_1985.json), [`syria_1982.json`](https://github.com/dcs-retribution/dcs-retribution/blob/main/resources/factions/syria_1982.json)).
@@ -368,7 +368,7 @@ This is the shipped [`syria_1982.json`](https://github.com/dcs-retribution/dcs-r
 }
 ```
 
-#
+---
 ## Squadron example
 
 Squadron definitions live in the [`resources/squadrons`](https://github.com/dcs-retribution/dcs-retribution/tree/main/resources/squadrons) folder, one subfolder per aircraft. Each file is a YAML document. The example below lists **every** key the loader reads, with optional keys labelled and their defaults noted.
@@ -416,7 +416,7 @@ radio_presets:                     # default: {}. Player-flight radio presets, f
 ```
 
 > **Note:** older squadron files carried a `mission_types:` list. The loader no longer reads it — a squadron's assignable missions come from its aircraft's capabilities, narrowed by the campaign slot's `primary`/`secondary` (see [Campaign configuration](#Campaign-configuration)). The key is silently ignored and should be removed from new files.
-#
+---
 ## Campaign configuration
 
 Campaigns live in the [`resources/campaigns`](https://github.com/dcs-retribution/dcs-retribution/tree/main/resources/campaigns) folder. The `squadrons:` block maps each starting control point (by name or numeric id) to a list of squadron slots. Each slot accepts these keys:
