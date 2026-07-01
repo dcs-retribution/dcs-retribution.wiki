@@ -2,7 +2,7 @@
 
 Campaigns in DCS Retribution can be modified using the mission editor. Each campaign is defined by a YAML file to provide metadata, and a DCS mission file (`.miz` file) to set up the theater.
 
-The included campaigns can be modified, or new campaigns can be added to the `resources/campaigns` directory of the Retribution install.
+The included campaigns can be modified, or new campaigns can be added to the `resources/campaigns` directory of the Retribution install. Retribution also loads user campaigns from `<DCS Saved Games>/Retribution/Campaigns/` (this directory is searched first, before the bundled `resources/campaigns`), which mirrors the user directory used for custom factions and squadrons — placing your campaigns there keeps them separate from the install.
 
 DCS Retribution must be restarted after campaign changes are made. Campaign changes only affect new games; ongoing campaigns will not be affected by changes to the campaign data.
 
@@ -19,7 +19,7 @@ The campaign uses a YAML file to describe some metadata. To create a new campaig
 This YAML file defines the following fields (unless otherwise stated, fields are required):
 
 * `name`: The name of the campaign that will be shown in the New Game wizard.
-* `theater`: The map for the campaign (either: `Caucasus`, `Persian Gulf`, `Nevada`, `Normandy`, `Syria` or `The Channel`).
+* `theater`: The map for the campaign. One of: `Caucasus`, `Persian Gulf`, `Nevada`, `Normandy`, `Syria`, `The Channel`, `Falklands`, `Sinai`, `Kola`, `Afghanistan`, `Iraq`, `MarianaIslands`, or `GermanyCW`.
 * `authors`: The authors of the campaign that will be shown in the New Game wizard.
 * `description`: A description of the campaign that will be shown in the New Game wizard.
 * `version`: The version of the campaign format this campaign was built for. This supports a UI hint in the new game wizard to warn users about campaigns that were built for an incompatible version of the game.
@@ -27,7 +27,7 @@ This YAML file defines the following fields (unless otherwise stated, fields are
   Note that this field is **not** the DCS Retribution version, but the version of the campaign file format. The latest version is defined by `CAMPAIGN_FORMAT_VERSION` in [game/version.py](https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/version.py). See the top of this guide for the format version appropriate for current releases of Retribution.
 
   If `version` is not set or is `"0"`, the campaign is from an unknown version of the game and will be marked as incompatible in the new game wizard.
-* `recommended_player_faction`: (Optional) The recommended player faction (will be automatically selected by default on the faction selection page). As of campaign version 10.6 this can also include an in-line definition of a campaign-specific faction. See [Operation Allied Sword](https://github.com/dcs-retribution/dcs-retribution/blob/dca256364aa677cdea2e73bf0701acbb6bf6f17e/resources/campaigns/operation_allied_sword.yaml#L5) for an example.
+* `recommended_player_faction`: (Optional) The recommended player faction (will be automatically selected by default on the faction selection page). This can also include an in-line definition of a campaign-specific faction. See [Operation Allied Sword](https://github.com/dcs-retribution/dcs-retribution/blob/dca256364aa677cdea2e73bf0701acbb6bf6f17e/resources/campaigns/operation_allied_sword.yaml#L5) for an example.
 * `recommended_enemy_faction`: (Optional) The recommended enemy faction (will be automatically selected by default on the faction selection page). As with the player faction, this can also be an in-line definition of a campaign-specific faction.
 * `recommended_start_date`: (Optional) The recommended start date for the campaign in YYYY-MM-DD format. This field can optionally include a start time to set the time for turn 1. E.g. `2004-01-07 06:00:00`. If the time is omitted, the campaign will start at a random hour in the middle of the day.
 * `recommended_player_money`: (Optional) The recommended player budget as integer. Default=2000.
@@ -62,6 +62,12 @@ squadrons:
 * `SECONDARY_TASKS`: Defines secondary tasks that the squadron will be allowed to perform if the squadron is capable of them. This can be either the literal strings `any`, `air-to-air`, or `air-to-ground`, or a list of specific task types. This property is optional. If not specified the auto-planner will only assign those squadrons to the primary task type.
 * `PREFERRED_AIRCRAFT`: A list of either aircraft type names (using the same names as [custom factions](https://github.com/dcs-retribution/dcs-retribution/wiki/Custom-Factions)), or a list of squadron names. Each name will be tried in order and the first option valid for the coalition will be selected. If no preferred aircraft are compatible with the coalition, a squadron will be automatically generated based on `PRIMARY_TASK`.
 
+Each squadron entry also accepts the following optional fields:
+
+* `size`: The maximum number of pilots for the squadron (default 12).
+* `aircraft_type`: The actual DCS unit-type key to resolve the aircraft. Use this when the names in `aircraft` are human-readable squadron/display names rather than unit-type keys, to decouple the displayed name from type resolution.
+* `name`, `nickname`, `female_pilot_percentage`: When present, these override the corresponding fields of the matched squadron definition before the squadron is created. (These are the same fields documented for standalone squadron YAML files; here they act as per-entry overrides.)
+
 For a complete example, see the [Operation Vectron's Claw campaign description](https://github.com/dcs-retribution/dcs-retribution/blob/dev/resources/campaigns/operation_vectrons_claw.yaml).
 
 When choosing preferred aircraft, although the property is optional, it is best to pick at list at least one aircraft that is valid for the default faction configuration of your campaign to ensure that your campaign's out-of-the-box behavior works as you expect. You can list *any* aircraft here if you want to cater to non-default factions. For example, if your default faction for the player is USA 2005 but you want to provide good defaults for Russia, format the squadron info in the following format. You can see in the picture how the two squadrons both have an alternate aircraft defined. The first aircraft on the list is always tried first, followed by the rest in order. You can define more than 2 if you wish to.
@@ -77,7 +83,7 @@ A best practice to follow is to set up one base per side as a transit hub. This 
 Retribution can automatically generate the IADS network for you but if you want to have more control about the network and which assets are connected with each other it is possible to define the whole IADS network in the campaign.yaml. The iads configuration will only be used when the campaign supports the advanced iads (set `advanced_iads` to true) and the checkbox to use the Advanced mode is checked during campaign generation.
 
 To define the iads network in the campaign.yaml one has to add all connections to the `iads_config` property. Every primary node which should participate to the network has to be added to the list with the exact Group Name used in the campaign.miz.
- 
+
 Primary nodes are:
 * SAM
 * EWR
@@ -102,7 +108,7 @@ Every primary node can have 0..N connections (Comms, Power Source, Point Defense
 
 Example of the IADS Configuration used in the Golan Heights campaign:
 ```yaml
-version: "10.2" # Campaign Version 10.2 allows the advanced iads network config
+version: "10.8" # Use the current CAMPAIGN_FORMAT_VERSION from version.py; the advanced IADS network config has been supported since 10.2
 advanced_iads: true # Campaign has connection_nodes / power_sources / command_centers
 iads_config:
   - Aircraft Carrier # A naval group participating to the IADS network without any connections
@@ -140,6 +146,19 @@ ground_forces:
 The first part (for instance `SAM-LR-BasselAlAssad` in the example above) references the *group* name in the mission file.
 
 The second part (in this example `SA-5/S-200`) references the group name as present in the faction file or the definitions present in `resources/groups`.
+
+### Overriding carrier names and types
+
+By default a carrier placeholder in the `.miz` (e.g. a CVN-74) spawns as that unit type with a generated name. A top-level `carriers` section lets you override the in-game name and unit type of a carrier at campaign start, keyed by the carrier's group name in the `.miz`:
+
+```yaml
+carriers:
+  Blue CV:                       # group name of the carrier in the campaign .miz
+    preferred_name: CVN-71 Theodore Roosevelt
+    preferred_type: CVN_71       # a ShipUnitType variant id
+```
+
+Both `preferred_name` and `preferred_type` are required for each entry; an entry missing either is skipped with a warning.
 
 ### Common issues with a custom campaign yaml file and their solutions
 
@@ -268,7 +287,7 @@ Correct:
 ### Defining settings
 Any setting can be defined as a suggested default in the campaign.
 
-The syntax is as follows : 
+The syntax is as follows :
 
 ```
 name: Syria - The Long Road to H3
@@ -286,13 +305,13 @@ settings:
 ```
 
 For the name and values a setting can take, refer to the user interface and the [settings file.](https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/settings/settings.py)
-#
+---
 ## Designing campaigns in the mission editor
 
 When creating a campaign it may be easiest to start with an existing campaign in the same theater and modify it to suit your needs. If starting from scratch, ensure that Combined Joint Task Forces Blue and Combined Joint Task Forces Red are assigned to the blue and red coalitions respectively, as these will be used to define many of the campaigns properties.
 #### [Unit Type Quick Reference](#unit-type-quick-reference-1)
 
-#
+---
 ### Control points
 
 Control points are the spawn locations and (in most cases) the capturable positions in the campaign.
@@ -305,7 +324,7 @@ To make an airbase that starts controlled by blue, assign the airbase to the blu
 
 Control point influence zones are trigger zones defined in the campaign miz file that determine what units are owned by a CP. This allows for finer control over unit placement allowing you to place a unit closer to an enemy CP than your own and still control it. Control point influence zones must be RED and must have the property value of the CP name.
 
-#
+---
 #### Carriers and LHAs
 
 To create a carrier, place a CVN-74 where you want it to be in the campaign. The carrier will be red if it belongs to CJTF Red and blue if it belongs to CJTF Blue.
@@ -316,14 +335,14 @@ Note that the presence of the carrier or LHA in the game will depend on the play
 
 The carrier or LHA's group name is used to determine which squadrons should be located at the base. See the earlier section about squadron presets for more information.
 
-#
+---
 #### Off-map spawns
 
 To create a point where aircraft from other theaters can be spawned into the mission in-air, place an F-15C. As with carriers and LHAs, use CJTF Red or Blue to assign the point to either faction.
 
 The altitude of the unit is not currently relevant, as the spawn altitude of units in Retribution depends on the faction's doctrine and the unit type.
 
-#
+---
 #### Forward Operating Bases
 
 A FOB a a capturable point that can spawn ground units but not aircraft.
@@ -342,10 +361,10 @@ _pro tip: 300ft spacing between the invisible FARP pads recommended_
 
 The group name of the unit is used to name the FOB.
 
-#
+---
 #### Ground spawns and roadbases
 
-You can insert ground spawn slots in campaigns by placing either an A-10A or an AJS37 at a runway or ramp. This will cause an invisible FARP, an ammo dump and a fuel dump to be placed (behind the slot in case of A-10A, to the side in case of AJS37) in the generated campaigns. The ground spawn slot can be used by human controlled aircraft in generated missions (there is also a separate option in settings to allow AI aircraft to be placed there, but the AI will start in the air if not enough ramp or runway slots are available). The ground spawn slots increase the total parking capacity of the base. The first waypoint of the placed aircraft will be the center of a SCENERY REMOVE OBJECTS ZONE trigger zone (which might or might not work in multiplayer due to a DCS limitation). The SCENERY REMOVE OBJECTS ZONE trigger can be used to clear runways/roads of lightposts, trees etc. Placing FARPs will also clear them. 
+You can insert ground spawn slots in campaigns by placing an A-10A, an AJS37, or a C-130 at a runway or ramp. The C-130 marks a large ground-spawn slot, for parking aircraft that need more room. This will cause an invisible FARP, an ammo dump and a fuel dump to be placed (behind the slot in case of A-10A, to the side in case of AJS37) in the generated campaigns. The ground spawn slot can be used by human controlled aircraft in generated missions (there is also a separate option in settings to allow AI aircraft to be placed there, but the AI will start in the air if not enough ramp or runway slots are available). The ground spawn slots increase the total parking capacity of the base. The first waypoint of the placed aircraft will be the center of a SCENERY REMOVE OBJECTS ZONE trigger zone (which might or might not work in multiplayer due to a DCS limitation). The SCENERY REMOVE OBJECTS ZONE trigger can be used to clear runways/roads of lightposts, trees etc. Placing FARPs will also clear them.
 
 Ground spawns can be inserted in both airfields and FOBs. You can use them, for example, to:
 - Activate the abandoned airport at Nicosia in Cyprus:
@@ -364,14 +383,14 @@ The A-10A's wingspan can be used to illustrate how much space to allocate to eac
 
 In some instances, when adding additional slots at airfields, spawning fuel, ammo and FARP statics may be undesirable. For this purpose, there is an option in settings called **Remove ground spawn statics, including invisible FARPs, at airbases**. Enabling this will prevent Retribution from generating these statics if the ground spawns are located at an airfield. Ground spawns at FOB control points will be unaffected.
 
-#
+---
 #### Campaign inversion
 
 Inverting the campaign allows the player to play the campaign in reverse (starting from the North instead of the South, for example). This doesn't simply swap all of the control points, but swaps a number of control points as defined by the mission designer so that the player doesn't begin the campaign with most of the control points already captured.
 
 To specify that an airbase should be owned by the player when the campaign is inverted, set the "unlimited aircraft" property of the warehouse. To specify the same for a FOB, carrier, LHA, or off-map spawn, set the "late activation" property of the group.
 
-#
+---
 ### Supply routes
 
 Supply routes are defined by placing a CJTF Blue M113 at an airfield and defining a route to the connected control point. Front lines progress along supply routes, and supply routes also define road networks for ground unit transit. This M113 should be placed with waypoints set to offroad. The purpose of the supply route waypoints are twofold - they allow the creation of an aethetically pleasing supply route on the Retribution map while at the same time assisting the generation of a convoy route in DCS.
@@ -438,17 +457,17 @@ The heading of the unit placed as spawn location will be maintained in the gener
 
 Strike targets are buildings that generate income for the owning coalition. These come in a variety of types depending on the faction:
 
-Type | Income
+Target (REWARDS key) | Income
 -|-
-Fuel depots | 2
-Warehouses | 2
-FARPs | 1
-Oil derricks | 10
-Bunkers | 2
-Villages | 0,25
-Army camps | 0.5
+Warehouse (`ware`) | 2
+Fuel depot (`fuel`) | 2
+FARP (`farp`) | 1
+Oil platform (`oil`) | 10
+Oil derrick (`derrick`) | 8
+Village (`village`) | 0.25
+Army camp (`allycamp`) | 0.5
 
-Note: The values above are subject to change. The `REWARDS` defined in https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/config.py are the source of truth.
+Note: `factory` (2.5) and `ammo` are intentionally omitted from this table — they have special behavior and are documented in the Factories and Ammunition Depots sections below. WW2 bunkers can be placed as targets but currently generate no income (there is no bunker entry in `REWARDS`). The values above are subject to change; the `REWARDS` dict in https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/config.py is the source of truth.
 
 To define a strike target location, place a Tech Combine structure. The unit may be either red or blue (the only difference is currently readability of the mission editor, but in the future will determine which coalition owns the objective).
 
@@ -466,21 +485,26 @@ To define a map object strike target, right click the building in the mission ed
 
 Create new trigger zone through the Mission Editor's sidebar, and give it the color of blue  (`0 Red`, `0 Green`, `255 Blue`; there is a shortcut button that is blue in case you do not want to type the RGB numbers in manually). Place this trigger zone such that it encloses each of the centers of the objective's white trigger zones. This defines the objective area (named, targetable group of buildings), whereas the white zones define the individual buildings of the objective location. Each group zone must have a unique name.
 
-Create a property for the objective definition with the value field set to any of the entries listed in the `REWARDS` defined in https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/config.py. **This must be the first property in the group zone.** This field defines the category (objective type) of the group, which impacts income generation per building.
+Create a property for the objective definition with the value field set to one of the category values below. **This must be the first property in the group zone.** This field defines the category (objective type) of the group.
 
-* `power`
+Income-generating categories — these appear in the `REWARDS` dict in https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/config.py and generate income per building:
+
 * `ware`
 * `fuel`
 * `farp`
-* `fob`
-* `comms`
 * `oil`
 * `derrick`
 * `village`
 * `allycamp`
-* `commandcenter`
 
-Each **structure** will generate its own income, not each **group**. This means that large groups of structures will generate large amounts of income. 
+Structural / IADS categories — these serve functional roles (IADS network, capture logic) and generate **no** income:
+
+* `power`
+* `comms`
+* `commandcenter`
+* `fob`
+
+Each **structure** will generate its own income, not each **group**. This means that large groups of income-generating structures will generate large amounts of income.
 
 Note that `factory` and `ammo` have different behavior. See the documentation on factories and ammunition depots below.
 
@@ -544,7 +568,11 @@ Armor groups are ground units that defend the assigned location. These groups wi
 
 - To define potential locations for garrison groups, place a (red or blue) MBT M1A2 Abrams.
 
-### IADS - Integrated Air Defence System
+### Rebel zones
+
+Rebel zones spawn random ground units within an area at mission generation, creating dynamic insurgent/neutral activity. Define one with a trigger zone whose name begins with `Rebels`. The zone's colour selects the side that owns the spawned units: **blue** (RGB `0, 0, 255`) spawns them for OWNFOR, **red** (RGB `255, 0, 0`) for OPFOR.
+
+The units to spawn are listed as zone properties: each property's **key** is a DCS vehicle unit id, and its **value** is either a fixed count or a range (e.g. `2` or `1-4`). At generation, that many groups of the unit are placed at random points inside the zone. Invalid unit ids or counts are skipped with a warning in the log.
 
 **Warning: Skynet is NOT recommended if you want AI SEAD Aircraft to do their job. It is an unrealistic gameism (actual SAMs are not set up this way) meant to give larger multiplayer squadrons an additional challenge for coordination. It will NOT improve the play experience if you are playing solo or in small multiplayer groups alongside AI aircraft.**
 
@@ -569,7 +597,7 @@ The advanced assets like Comms, Power and C2 can be placed like any other ground
 
 #### Skynet Plugin
 
-Retribution adds the [Skynet Plugin](https://github.com/walder/Skynet-IADS) to the created dcs mission if the user enables the plugin in the campaign settings. This plugin is enabled by default in Retribution V6.0 as it is heavily integrated into the Retribution system which created the IADS Network. Skynet allows to set specific options for SAM Systems which can be overwritten in the unit.yaml for the Search Radar of the SAM Systems. Which SAM Systems are supported by Skynet and which Search Radar is used for wich SAM system can be found in this file: [skynet-iads-supported-types.lua](https://github.com/walder/Skynet-IADS/blob/develop/skynet-iads-source/skynet-iads-supported-types.lua)
+Retribution adds the [Skynet Plugin](https://github.com/walder/Skynet-IADS) to the created dcs mission if the user enables the plugin in the campaign settings. This plugin is enabled by default in Retribution, as it is heavily integrated into the Retribution system which created the IADS Network. Skynet allows to set specific options for SAM Systems which can be overwritten in the unit.yaml for the Search Radar of the SAM Systems. Which SAM Systems are supported by Skynet and which Search Radar is used for wich SAM system can be found in this file: [skynet-iads-supported-types.lua](https://github.com/walder/Skynet-IADS/blob/develop/skynet-iads-source/skynet-iads-supported-types.lua)
 
 To overwrite specific skynet properties the following options can be set in the unit.yaml of the Search Radar (Patriot SR as example):
 
@@ -644,7 +672,7 @@ To define a AAA location, place a unit (red or blue) of any of the following typ
 * SPAAA Vulcan M163
 * SPAAA ZSU-23-4 Shilka "Gun Dish"
 
-#
+---
 ## Unit Type Quick Reference:
 
 Objective type | Coalition | Unit types | Clearance
