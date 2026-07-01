@@ -22,7 +22,7 @@
     -   **Item 1**
 
         This is a list of campaigns available in Retribution.
-        Each campaign listing begins with the name of the map or terrain it is set in, follwed by the name of the campaign itself.
+        Each campaign listing begins with the name of the map or terrain it is set in, followed by the name of the campaign itself.
         We click on each campaign to select it, as well as to get some more details about setting it up or running it.
         (If we are interested in developing our own custom campaign, have a look [here](https://github.com/dcs-retribution/dcs-retribution/wiki/Custom-campaigns)).
 
@@ -105,7 +105,7 @@
     There are two things to consider here:
 
     -   Next to equipment types (SA-10's vs SA-2's? Su-35s vs MiG-19's?), this is probably the single most important way to dial in the game balance.
-        If we find ourselves going up against an anemic opposition that can barely put together a noticable CAP to provide a nice challenge to our strikes, or find ourselves rolling into victory without much satisfaction, increase the opposing faction budget.
+        If we find ourselves going up against an anemic opposition that can barely put together a noticeable CAP to provide a nice challenge to our strikes, or find ourselves rolling into victory without much satisfaction, increase the opposing faction budget.
         Alternatively, if we find ourselves facing hordes of aircraft and SAMs and tanks and are overwhelmed, do the opposite: decrease the opposing faction budget.
         We can also, of course, decrease our budgets to make our life more challenging, or increase our budget to allow us to generate extra sorties to deal with the hordes.
         The approach we take should probably be driven by the second consideration below: performance.
@@ -142,7 +142,7 @@ Looking at the main interface of Retribution, we see a number of elements and pa
 2.  This is our package window. Once we have planned some missions, we will see each package listed here.
 3.  This is our package flights window. Each package consists of one or more flights. For each package currently selected in the previous panel, the flights that make it up will be listed here.
 4.  This is our information window, where a log of various activities carried out by Retribution gets reported.
-5.  This is our main map view window, and is discussed in dtail below.
+5.  This is our main map view window, and is discussed in detail below.
 6.  This is our "budget" in the abstract notional economy that Retribution uses to manage the game balance in terms of units and equipment fielded.
 7.  This is where we will go to generate a mission.
 
@@ -157,12 +157,12 @@ The main map window is what we will use primarily to visualize and plan our camp
 -   Our forces are represented by blue icons, while the enemy is represented by red icons.
     -   The darker shaded icons represent *Control Points* --- important strategic objectives that structure the battlespace, as well as places in which we will base our aircraft, vehicles, and troops.
         Most of these Control Points lie along the campaign axis (discussed below), but note that our carrier and helicopter carrier are also Control Points, given their capacity to base aircraft.
-    -   Hovering our mouse over each icon shows we some information about the forces represented by each icon.
+    -   Hovering our mouse over each icon shows us some information about the forces represented by each icon.
     -   Right-clicking on a non-Control Point icon brings up some details about the group's composition.
-    -   Right-clicking on a friendly (blue) Control Point icon brings up a dialog which allows we to manage assets and resources related to this group, including "purchase" (under Retribution's notional econonmy) of aircraft, ground units, etc.
-    -   For special naval Control Points, such as aircraft and helicopter carriers, right-clicking and dragging on its icon allows we to relocate the ships. The (future) new station will be indicated by a semi-transparent icon connected to the current location by a line, and it will only take effect the next turn. During the mission, carriers will always steam into the wind and relocate to the designated position between missions.
-    -   Left-clicking on any icon brings up a package scheduling dialog which allows we to frag missions relating to this group. For friendly groups, we can, for e.g., plan BARCAPs. For enemy groups we can plan various strikes, CAS, BAI, DEAD, SEAD, etc. missions.
--   A thick line, running shows the principle axis of the compaign, which connects all the Control Points of the campaign, both ours and the enemy. This is discussed in detail below.
+    -   Right-clicking on a friendly (blue) Control Point icon brings up a dialog which allows us to manage assets and resources related to this group, including "purchase" (under Retribution's notional economy) of aircraft, ground units, etc.
+    -   For special naval Control Points, such as aircraft and helicopter carriers, right-clicking and dragging on its icon allows us to relocate the ships. The (future) new station will be indicated by a semi-transparent icon connected to the current location by a line, and it will only take effect the next turn. During the mission, carriers will always steam into the wind and relocate to the designated position between missions.
+    -   Left-clicking on any icon brings up a package scheduling dialog which allows us to frag missions relating to this group. For friendly groups, we can, for e.g., plan BARCAPs. For enemy groups we can plan various strikes, CAS, BAI, DEAD, SEAD, etc. missions.
+-   A thick line, running shows the principal axis of the campaign, which connects all the Control Points of the campaign, both ours and the enemy. This is discussed in detail below.
     -   This is the primary axis along which the campaign will be fought, and on which we will advance or retreat as we capture or lose Control Points arranged upon it.
     -   The dark red section of the axis, which runs from FOB Ras Al Khaminah to Liwa in the southeast, represents the part of the axis under enemy control.
     -   The salmon-colored section of the axis, running between FOB Ras Al Khaminah and Khasab, represent the current segment of the campaign axis that is being fought over.
@@ -228,24 +228,24 @@ Turn 0 is actually a "pre-game" turn, where we will do two things:
 
         -   "Use Supercarrier Module": check this box if we have this module.
         -   "Put Objective Markers on the Map": selecting this option will create a separate waypoint for each strike target.
-        -   "Player flights ignore TOT and spawn immediately": checking this box will allow we to spawn in anytime, as opposed to waiting for our flight's fragged start time.
-             Our published route and waypoint timing will still reflect the mission plan, though, of course, it will be up to we to fly it accordingly.
+        -   "Player flights ignore TOT and spawn immediately": checking this box will allow us to spawn in anytime, as opposed to waiting for our flight's fragged start time.
+             Our published route and waypoint timing will still reflect the mission plan, though, of course, it will be up to us to fly it accordingly.
         -   "Default start type for AI aircraft": We can adjust the start type for each flight individually when we frag them, but this sets the defaults for our side as well as the enemy.
         -   "Desired mission duration": As noted above, we are free to spawn in anything and quit the mission anytime. What this option determines is mission planning time frame that Retribution does for the enemy faction as well as our side (if we allow Retribution to plan our missions).
 
-    -   The bottom box has some important ways for we to manage performance.
-        In particular, we probably want to *UNCHECK* "Smoke visual effect on frontline" and "Generate infantry squades along vehicles".
+    -   The bottom box has some important ways for us to manage performance.
+        In particular, we probably want to *UNCHECK* "Smoke visual effect on frontline" and "Generate infantry squads alongside vehicles".
         As noted in [the optimization tips](https://github.com/dcs-retribution/dcs-retribution/wiki/Performance-Options), culling of distant units will help by preventing aircraft spawning more than a certain distance from the frontlines.
 
 5.  After this, we select the "Lua Plugins" page, and select some extra mods, plugins, or scripting goodies we want Retribution to implement in our missions.
 
     ![](https://i.imgur.com/0UzM25J.jpeg)
 
-    -   "JTAC Autolase": we want this checked if we want integrated lasing of targets by an AI pseudo-JTAC (visualized as a invulnerable and invisible-to-the-enemy Predator drone currently).
+    -   "JTAC Autolase": we want this checked if we want integrated lasing of targets by an AI pseudo-JTAC (visualized as an invulnerable, invisible-to-the-enemy drone).
     -   "SkynetIADS": we want this checked! The default SAM behavior in DCS is very dumb -- their radars are active all the time, and they instantly launch as soon as the tip of our aircraft pokes into their wildest maximum range.
         This makes them easy to detect and defeat by "cheesing" (just poke in and out of their maximum range until they run out of ammo).
         Skynet *greatly* improves their behavior in a range of ways, including: simulating an IADS (Integrated Air Defense System, by linking together information from multiple sensor platforms including EW radars); the radars being dark until something is in range; the missiles not firing until something has a decent probability of not escaping; radars going dark when they detect anti-radiation missiles heading their way, etc. etc.
-        It changes the gameplayer entirely and for the better.
+        It changes the gameplay entirely and for the better.
         SAM sites can actually be suppressed for example, by HARMs.
         Furthermore, it also improves performance as radars are a major resource hog.
     -   "EWRS": if we select this, we will be provided a sort of "super-AWACS-on-steroids" feed during the DCS mission.
@@ -262,7 +262,7 @@ After we have selected all the settings and options we want, close the dialog bo
     Here, we see a list of squadrons available to us, and the type of aircraft that they fly.
     We choose pilot slots to be assigned to humans, as opposed to the default AI, based on the aircraft.
     So, for example, if we want to fly the F/A-18C in the missions generated by DCS, we would need to let Retribution know to assign a pilot slot from an F/A-18C squadron to a human player.
-    We select an F/A18C squadron from the list and double-click it to call up the pilot assignment dialog:
+    We select an F/A-18C squadron from the list and double-click it to call up the pilot assignment dialog:
 
     ![](https://i.imgur.com/lfxElEI.jpg)
 
@@ -282,11 +282,9 @@ After we have selected all the settings and options we want, close the dialog bo
 7.  We are now done with the Turn 0 and *almost* ready to begin the campaign!
     First, though, let us save the game in its current state, so that all our campaign setup does not get lost should something go wrong.
 
-
     ![](https://i.imgur.com/7mJoc8I.jpeg)
 
 8.  *Now* we click on "Begin Campaign" on the upper right hand corner of the Retribution window to proceed to Turn 1.
-
 
     ![](https://i.imgur.com/wsJyKPH.jpeg)
 
@@ -356,7 +354,7 @@ Then w click on the "Take Off" button in the toolbar on the upper right, and Ret
 ![](https://i.imgur.com/OBcifEw.jpg)
 
 Retribution will now  create a file called "``retribution_nextturn.miz``" in our DCS saved missions directory (typically "``C:/Users/<Name>/Saved Games/DCS/Missions``").
-Retribution then shows us a window, indicating that it is now waiting for use to run and complete the mission in DCS.
+Retribution then shows us a window, indicating that it is now waiting for us to run and complete the mission in DCS.
 
 ![](https://i.imgur.com/NvTa5PS.jpg)
 
@@ -373,7 +371,7 @@ In the cockpit, calling up the kneeboard and jumping back a few pages will give 
 -   Our flight plan, including our waypoint times, as well as ATC comms, TACANs, etc.
 -   Our support plan -- tanker and AWACS comms and TACANs
 
-Regardless of our spawn time, it will be up to use to keep (or not keep!) the mission plan.
+Regardless of our spawn time, it will be up to us to keep (or not keep!) the mission plan.
 If we spawn early, we can take the extra time to set up, look around, etc., before rolling up to take off.
 If we take off early, we may need to spend a longer time orbiting the HOLD point to meet the correct departure time and keep the mission timing.
 If we take off too late or are otherwise delayed, we may need to speed up, skip the hold, etc. to keep our mission timings.
@@ -393,6 +391,9 @@ Once we have exited the mission, Retribution will automatically detect its compl
 (Note that we will have to Alt-Tab to switch focus to the Retribution window to see this dialog, especially if DCS is still running.)
 Here we can click on "Accept" if we are happy and want to proceed to the next turn, or just "Abort" if we want to try the same mission again (remembering that we need to click "TAKE OFF" to generate the mission and get Retribution prepared to read the results).
 
-If we accept the results of the mission by clicking on the appropriate button in the , then Retribution will present a summary of all the losses during the missions, including base capture events.
+If we accept the results of the mission by clicking on the appropriate button in the results dialog, then Retribution will present a summary of all the losses during the missions, including base capture events.
 Then these changes will be applied to the Retribution's version of the "world", new income generated is added to the budgets, and we are ready for the next turn!
 
+---
+
+This walkthrough covers campaign setup through the end of Turn 1. From here the campaign loop simply repeats — plan, fly, accept results — turn after turn. For deeper coverage of the ongoing gameplay, see the manual pages: [Mission planning](Mission-planning), [Frontline movement](Frontline-Movement), [Auto purchase options](Auto-purchase-options), [Unit transfers](Unit-Transfers), and [Base capture](Base-Capture).
