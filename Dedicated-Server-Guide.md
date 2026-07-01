@@ -2,19 +2,17 @@ Running a Retribution mission with the dedicated server, even for single-player 
 
 ## Dedicated Server set up without DCS server files
 
-First download a premade .bat file and move it to "X:\DCS World OpenBeta\bin"
-https://www.mediafire.com/file/pfjh1gfsnisvi1u/dcs-server.bat/file
+Create a small `.bat` file to launch DCS in dedicated-server mode:
 
-Don't wish to download? no problem!
-1. create a text file name it something on the lines of "DCS server start.bat" or which ever you prefer but make sure you edit the type of file by 
-   inserting .bat instead of "x.txt"  should look on the lines of "x.bat"
-2. open text file and copy and paste this code (no quotes) "DCS.exe --server --norender -w DCS.server1" and hit save. 
-3. drag the just now created file in the same directory stated above "X:\DCS World OpenBeta\bin" and follow instructions below. 
+1. Create a text file and name it something like `DCS server start.bat` — make sure the extension is `.bat`, not `.txt`.
+2. Open it and paste this line (no quotes): `DCS.exe --server --norender -w DCS.server1` and save.
+3. Move the file into your DCS `bin` directory, e.g. `X:\DCS World\bin`, and follow the instructions below.
 
+To start the server, simply double-click the `.bat` file, which opens an instance of DCS that stays on the "DCS" splash screen — this is normal.
 
-To Start the server simply double click the .bat file provided, which will now open an instance of dcs and it will stay on the "DCS" splash screen which is normal.
+To manage your server, go to `X:\DCS World\WebGUI` and open `index.html`, which opens the WebUI server manager in your default browser.
 
-To manage your server simply go to "X:\DCS World OpenBeta\WebGUI" and open "index.html" which now will open the WebUI server manager on your default internet browser. 
+*(On older installs the path may read `DCS World OpenBeta` instead of `DCS World`; OpenBeta has since been unified with the stable branch.)*
 
 
 ## Preparing the server
@@ -41,22 +39,22 @@ The easiest way to do it is to replace the original file (`<dcs installation>\Sc
 Sometimes, you'll have an already modded file because you're using scripts that need access to specific packages.
 That's alright, as long as the `os`, `io` and `lfs` packages are accessible.
 
-To ensure this, simply be certain that these particular lines are commented out : 
+To ensure this, simply be certain that these particular lines are commented out :
 
 __Original:__
 
 ```lua
-	sanitizeModule('os')
-	sanitizeModule('io')
-	sanitizeModule('lfs')
+        sanitizeModule('os')
+        sanitizeModule('io')
+        sanitizeModule('lfs')
 ```
 
 __Commented out:__
 
 ```lua
-	--sanitizeModule('os')
-	--sanitizeModule('io')
-	--sanitizeModule('lfs')
+        --sanitizeModule('os')
+        --sanitizeModule('io')
+        --sanitizeModule('lfs')
 ```
 
 *Be advised, as soon as you use the dcs-updater to install a new version of DCS, this file will be restored and you'll have to mod it again !*
@@ -65,8 +63,8 @@ __Commented out:__
 
 If you're using [slmod](https://github.com/mrSkortch/DCS-SLmod), you have to be extra careful.
 
-It also has [a specific version](https://github.com/mrSkortch/DCS-SLmod/blob/master/Scripts/net/Slmodv7_6/Original%20Files/MissionScripting.lua) of the `MissionScripting.lua` file which is used to replace DCS', and if you want the dcs-retribution script to work properly you have to edit it, too.
-Go and edit this file : `<saved games>\dcs\Scripts\net\Slmodv7_5\SlmodMissionScripting.lua`. 
+It also ships its own version of the `MissionScripting.lua` file (bundled in the slmod repo under `Scripts/net/Slmodv7_x/Original Files/`) which is used to replace DCS', and if you want the dcs-retribution script to work properly you have to edit it, too.
+Go and edit this file : `<saved games>\dcs\Scripts\net\Slmodv7_x\SlmodMissionScripting.lua`, where `Slmodv7_x` is the version directory matching your installed slmod (e.g. `Slmodv7_6`). Check your install for the exact version folder name.
 
 Make sure to comment the lines mentionned in the previous section.
 
@@ -74,20 +72,26 @@ You should also make the modification to the original file in DCS folder (see pr
 
 ### Environment variables
 
-The dcs-retribution script will try and write the `state.json` file at the following locations :
+The dcs-retribution script will try and write the `state.json` file at the following locations, in order, using the first one that works :
 
 - `%RETRIBUTION_EXPORT_DIR%` (an environment variable)
 - the dcs-retribution install folder, stored in the mission (probably not the same on the server and on the computer that generated the mission)
 - the system's temporary folder (as defined in the `%TEMP%` environment variable)
-- DCS' install directory
+- the working directory — the `Missions\` subfolder of the DCS Saved Games write directory (`lfs.writedir()`)
 
 This will be stated in the DCS log file (accessible in `<saved games>\dcs\logs\dcs.log`) like this :
 ```
-2022-10-20 20:44:52.652 INFO    SCRIPTING: DCSRetribution|discoverDebriefingFilePath|75: Using DCS Retribution install folder for state.json
-2022-10-20 20:44:52.652 INFO    SCRIPTING: DCSRetribution|87: DCS Retribution state will be written as json to [[D:\dev\_VEAF\dcs_retribution\state.json]]
+INFO    SCRIPTING: DCSRetribution: The state.json file will be created in the DCS Retribution install folder : (D:\dev\_VEAF\dcs_retribution\state.json)
 ```
 
 You can (and should) set the `%RETRIBUTION_EXPORT_DIR%` environment variable on your server. Please note that you'll have to restart DCS, and maybe even your server, depending on your configuration, before it's taken into account.
+
+The script also honours `%RETRIBUTION_EXPORT_STAMPED_STATE%`: when set, it writes timestamped state files (rather than overwriting a single `state.json`), which can be useful for debugging or keeping a history of a mission's state exports.
+
+### Other relevant settings
+
+- **Server port:** Retribution's internal server listens on port **16880** by default. You can change it under **File → Preferences** (a restart is required for the new port to take effect).
+- **Supercarrier deck-crew:** the **"Use supercarrier deck-crew"** option (Mission Generator settings, on by default) controls whether supercarrier deck crew are generated. Keep it in mind if you run carrier operations on a dedicated server.
 
 ## Preparing the mission
 
@@ -109,8 +113,8 @@ When the mission is over, double-check that the `state.json` file is updated : c
 
 If in doubt, end the mission on the server (running another mission is enough ; I keep one "empty" mission on each theater, it's very quick to run).
 
-Then download the `state.json` file on the mission computer, and enter it in dcs-retribution, using the "Manually submit" button :
+Then download the `state.json` file on the mission computer, and enter it in dcs-retribution, using the "Manually Submit [Advanced users]" button :
 
 ![](https://i.imgur.com/Izml39p.jpg)
 
-If the "Waiting for mission completion" window is not visible anymore (you may have closed it, or the program), simply click the "Take off" button again.
+If the "Waiting for mission completion" window is not visible anymore (you may have closed it, or the program), click the "Take off" button again to bring it back. **Note:** clicking "Take off" regenerates the mission and opens a fresh waiting window — it does not merely re-open the previous one. Since you are submitting an existing `state.json` from the server rather than flying the regenerated mission, just use the new waiting window's "Manually Submit [Advanced users]" button to load your downloaded state file.
