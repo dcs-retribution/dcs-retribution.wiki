@@ -34,31 +34,9 @@ During the campaign, you can still adjust both your and the enemy's income multi
 
 In addition to unit culling and budget management, the mission generator page in the settings menu gives you a few more options.
 
-![](https://imgur.com/fgDgTfy.jpg)
+The individual Performance settings are defined in [Mission Generator settings › Performance](Mission-Generator-settings#performance).
 
-**Smoke visual effect on the front line:** can have a big framerate impact if you are looking directly at it. If you regularly perform CAS and notice a drop in framerates while you are over the frontlines, consider turning this option off. Note that this only has an impact on GPU, so if you are CPU bound (and most people are), it may have little to no impact unless you are using a very old video card.
-
-**Convoys drive the full distance between control points** is a performance option which will limit the length of the convoy routes, when the setting is disabled (it's enabled by default). DCS ground vehicle pathfinding AI is CPU heavy, especially when traversing long distances or when having to avoid obstacles and buildings, so this setting aims to help with campaigns which have a lot of ground vehicles between control points. Often the vehicles will not be able to traverse the entire length of the supply route during the mission, so running pathfinding for the whole route will be unnecessary. This is more of a problem on old campaigns that do not have supply routes and convoy spawns properly defined. On newer campaigns, it should not have a significant impact.
-
-**Generate infantry squads alongside vehicles:** More units equals more resources required. Infantry does not count towards the behind-the-scenes determination of a frontline victory/loss so removing them will not affect gameplay. Note: manpads will still spawn when this option is still turned off if you have the Manpads on frontline option checked.
-
-**Generate carcasses for units destroyed in previous turns:** Another case where more units equals more resources required. Unchecking this box will remove dead units and will help improve performance.
-
-The Mission Generator → Performance section also contains the following options (defaults in parentheses):
-
-* **Maximum ground units deployed per frontline by faction** (60; range 10–300): caps how many ground units each side fields at a front line. Lowering it is one of the most direct ways to cut CPU load in ground-heavy campaigns.
-* **Disable convoys** (off): stops ground supply convoys from spawning at all — heavier-handed than the convoy-route-length option above, but removes their pathfinding cost entirely.
-* **Disable shipping-convoys** (off): same, for cargo-ship convoys.
-* **Front line troops prefer roads** (off): routes front-line units along roads, which can reduce pathfinding cost but may change how they move.
-* **Moving ground units** (on): when disabled, front-line ground units hold static instead of maneuvering, removing per-unit pathfinding.
-* **Artillery strikes** (on): disable to skip generating artillery fire tasks.
-* **Generate fire tasks for missile sites** (off): when on, missile sites are given fire tasks.
-* **SAM starts in red alert mode** (off): starts SAMs alert rather than searching; primarily a gameplay/CPU trade-off.
-* **Smoke generator spacing** (higher = less smoke): increase to thin out frontline smoke generators for a lighter GPU load.
-* **Disable untasked OWNFOR aircraft at airfields** / **Disable untasked OPFOR aircraft at airfields** (both off): remove idle, unassigned aircraft parked at airfields. This replaces the older single combined "disable idle aircraft" setting with per-coalition control.
-* **De-spawn AI in the air upon RTB** (off): AI flights whose start-up type was changed to "In-Flight" will de-spawn over their base on return, rather than landing and lingering.
-* **Do not cull threatening IADS** (on): keeps SAMs that threaten your flights out of the culling pass even when they fall outside an exclusion zone — safer for gameplay, slightly costlier.
-* **Do not cull carrier's surroundings** (on): keeps units around carriers from being culled.
+DCS ground vehicle pathfinding AI is CPU heavy, especially when traversing long distances or when having to avoid obstacles and buildings, so campaigns with a lot of ground vehicles between control points are particularly affected.
 
 # Skynet IADS Script
 
