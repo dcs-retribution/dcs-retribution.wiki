@@ -22,5 +22,7 @@ We don't recommend anyone take on more than one or two campaigns, perhaps more i
 
 ## Resources
 
-* [Campaign design guide](Custom-Campaigns)
-* [Campaign format version details](https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/version.py)
+* [Campaign design guide](Custom-Campaigns) — how to author and structure a campaign, including the campaign YAML format
+* [Campaigns directory](https://github.com/dcs-retribution/dcs-retribution/tree/dev/resources/campaigns) — the shipped campaign files you'll be editing
+* [Issue tracker](https://github.com/dcs-retribution/dcs-retribution/issues) — report or track campaign breakage
+* [Campaign format version details](https://github.com/dcs-retribution/dcs-retribution/blob/dev/game/version.py) — the `CAMPAIGN_FORMAT_VERSION` constant; check this when a campaign needs migrating to a newer save/campaign format
