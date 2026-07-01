@@ -1,4 +1,10 @@
-## Situation: 
+# Using noVNC to access Retribution as a web interface
+
+> ⚠️ **Security warning:** this setup exposes your machine over the network with **no security implemented** beyond the VNC password. Only use it for people you trust on a private network — never on a public server.
+>
+> ℹ️ **Community-contributed workaround.** This page is a first-person write-up of one user's setup, not official guidance. It was written and tested against **noVNC 1.2.0**; noVNC is now at 1.4+ and its directory layout, filenames, and WebSocket handling have changed, so some steps below may not match current versions.
+
+## Situation:
 My flight group and I want to create missions using Retribution. I run the campaign on my dedicated server, which is a Windows 10 Guest VM.
 Generally we use the Server Interface provided by ED to control the server. Missions are synced by a Google Drive sync.
 So everybody is able to upload missions and run them on the server remotely, without having to use some sort of third party interface - like VNC or Remote Desktop.
@@ -10,8 +16,8 @@ Asking for a solution I was pointed to use Remote Desktop for such an endeavour 
 To access the Retribution Tool I used VNC and set it up the following way...
 
 ### Setting up Retribution area
-On the Windows VM set up a second screen in which you want to position Retribution. Note that the resolution should be somewhat below your clients-resolution 
-for example: 
+On the Windows VM set up a second screen in which you want to position Retribution. Note that the resolution should be somewhat below your clients-resolution
+for example:
 If you use 1080p on your client then it would be best that the resolution on your VM is below that (1680x1050) - otherwise your browser bars/frames will cost viewing area.
 If you fancy remove the Taskbar from that screen.
 
@@ -39,17 +45,17 @@ Change to the tab _Access Control_ and allow loopback connections
 
 ## Setting up noVNC and websockify
 * [Download noVNC](https://github.com/novnc/noVNC) and extract it to a folder of your liking.
-* change the websocket.json (../noVNC-1.2.0/core/websocket.json - Line 185) to following: > ``this_websocket = new WebSocket(uri, ['binary',base64']);``
+* *(noVNC 1.2.0 only — obsolete on modern noVNC.)* change the websocket file (`../noVNC-1.2.0/core/websocket.json` - Line 185) to the following: > ``this_websocket = new WebSocket(uri, ['binary','base64']);`` — **Note:** `core/websocket.json` no longer exists in current noVNC (1.4+); binary WebSocket support is built in, so this manual patch is not needed on modern versions and can be skipped.
 * [Download Websockify](https://github.com/novnc/websockify)
 * Start websockify using (for example) the following parameters:
-``..\websockify.exe 5902 127.0.0.1:5901 --web ..\noVNC-1.2.0`` 
+``..\websockify.exe 5902 127.0.0.1:5901 --web ..\noVNC-1.2.0``
 > * Explanation:
 > * ..\websockify.exe - please provide the correct path to the executable
 > * 5902 - any port you want to use for your connection
 > * 127.0.0.1:5901 - localhost + the port your VNC server is listening on
 > * --web - parameter for the web interface to show
 > * ..\noVNC-1.2.0 - the path to your noVNC folder
-* rename the _vnc.html_ to _index.html_ so you don't need to enter it in the URL afterwards
+* rename the _vnc.html_ to _index.html_ so you don't need to enter it in the URL afterwards. **Note:** modern noVNC ships its own `index.html` / redirect, so on current versions this rename is usually unnecessary and may interfere with noVNC's own routing — check before renaming.
 
 There are some more parameters to websockify to wrap executables or start them on connection, which I haven't had a look on yet.
 
@@ -58,5 +64,5 @@ Start websockify using the parameters given (or adapted). Start Retribution and 
 Start a Browser and enter the URL:port of your machine. Enter you password - now you should see your Retribution tool.
 
 ## Notes
-I did all that for people I trust and not for a public server. Keep in mind that this provides an access to your machine, there is no security implemented. 
-Why did I use an area instead of an executable wrapping? Because Retribution uses popups, if I wrap VNC only to Retribution.exe those popups might not show up - providing an area I avoid this.
+I did all that for people I trust and not for a public server. Keep in mind that this provides an access to your machine, there is no security implemented.
+Why did I use an area instead of an executable wrapping? Because Retribution uses popups, if I wrap VNC only to the Retribution executable (`retribution_main.exe`) those popups might not show up - providing an area I avoid this.
