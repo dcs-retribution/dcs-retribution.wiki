@@ -1,14 +1,14 @@
 The latest build of the development branch can be found [here](https://github.com/dcs-retribution/dcs-retribution/actions/workflows/build.yml?query=branch%3Adev+event%3Apush). That page shows the build for every change that goes into our development branch. Builds at the top of the page are newer. If you click on them and are logged in to GitHub, you can download the release from the "Artifacts" section of the page.
 
-**This is a development branch. Occasionally, there are broken things. But it's still better to use a current build that supports the latest version of DCS than an old build that does not support the current DCS version.
+**This is a development branch. Occasionally, there are broken things. But it's still better to use a current build that supports the latest version of DCS than an old build that does not support the current DCS version.**
 
-Save games almost always work across builds (we strive for compatibility), but you should back up any save games you definitely don't want to lose before loading them with a development build, just in case.**
+**Save games almost always work across builds (we strive for compatibility), but you should back up any save games you definitely don't want to lose before loading them with a development build, just in case.**
 
 # Downloading an alpha or beta build
 1. Make sure you are signed in to Github. Github does not allow downloading of preview builds without an account.
-2. While we previously provided beta builds, there are none currently available. Pretty much all our active users are on the alpha build, and that is what we recommend everyone use.
+2. There is no separate "beta" build offered right now — almost all active users are on the alpha (preview) build, and that is what we recommend. (A betas notification channel still exists for `test*` branch builds, but you normally won't need one.)
 3. Alpha builds do occasionally contain uncaught bugs. But generally, they are fine for use. If you notice what you think might be a bug in the latest alpha build, report it on the discord and we will investigate.
-4. If you wish to use the latest alpha build, the easiest way is to click on the latest link in the #alphas channel on our Discord
+4. Get the latest alpha build one of two ways: open the [dev-branch builds on GitHub Actions](https://github.com/dcs-retribution/dcs-retribution/actions/workflows/build.yml?query=branch%3Adev+event%3Apush), or click the latest link in the **#alphas** channel on our Discord. Both lead to the same build artifact.
 5. The download link is at the bottom of the page after you click on a build. Look for the section titled "Artifacts".
 6. If the zip file you have downloaded does not contain an executable, you have likely downloaded the source code instead of the compiled build. This typically happens because you are not logged in on Github.
 7. Do not overwrite one build with another. Delete all of the old build's files first.
