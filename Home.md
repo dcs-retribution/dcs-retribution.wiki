@@ -3,13 +3,13 @@
 # What is DCS: Retribution Dynamic Campaign?
 
 DCS Retribution was forked from [DCS Liberation](https://github.com/dcs-liberation/dcs_liberation),
-which is a [DCS World](https://www.digitalcombatsimulator.com/en/products/world/) turn based single-player or co-op dynamic campaign. 
+which is a [DCS World](https://www.digitalcombatsimulator.com/en/products/world/) turn based single-player or co-op dynamic campaign.
 It is an external program that generates full and complex DCS missions and manage a persistent combat environment.
 In essence, it's a DCS mission generator, consisting of the following building blocks:
 
-- [Campaigns](Custom-campaigns)
-- [Factions](Custom-Factions) 
-- [Squadrons](Squadrons-and-pilots)
+- [Campaigns](Custom-campaigns) — the scenario template: the map, the control-point network, starting front lines, and objectives that a mission is generated from.
+- [Factions](Custom-Factions) — which aircraft, ground vehicles, ships, and air defenses each side has access to.
+- [Squadrons](Squadrons-and-pilots) — the units and pilots that fly the missions, drawn from the chosen factions.
 
 The campaign acts as a template, populated by units available, based on the factions and timeline chosen and generates a new mission (`retribution_nextturn.miz`) every time you hit the *launch* button in the UI.
 
@@ -48,16 +48,16 @@ The project was forked from Liberation during September-October 2022, around the
 
 Please support Ukraine against Russian Aggression.
 
-![Logo](https://github.com/dcs-retribution/dcs-retribution/raw/main/resources/ui/splash_screen.png)]
+![Logo](https://github.com/dcs-retribution/dcs-retribution/raw/main/resources/ui/splash_screen.png)
 
-#
+---
 For other tutorials and information, see the navigation bar on the right side of the wiki or use the search function by collapsing the _Pages_ tab on the top right of the navigation pane.
 
 If you want to help us update the wiki, join the [#🔭research](https://discord.com/channels/1015931619187621999/1025826436101177484) discord channel.
 
-**Disclaimer: as of June 2023, DCS Retribution is under active development and it's possible some of these wiki pages may sometimes be out of date**
+**Disclaimer: DCS Retribution is under active development, so some of these wiki pages may occasionally be out of date.**
 
-#
+---
 Join us on Discord: [DCS: Retribution](https://discord.gg/b4x34Bg4We)
 
 Important: [Code of Conduct](Code-of-Conduct)
