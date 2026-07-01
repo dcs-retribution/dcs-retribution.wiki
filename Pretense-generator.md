@@ -23,7 +23,7 @@ Pretense has its own economy when it comes to frontline units, garrisons, buildi
 
 # Missions and squadrons
 The Pretense generator will generate AI Pretense missions and also attempt to create the desired number of player flyable slots at each airfield.
-1. For the initial controlling faction at airfields durign the campaign start, the AI flights will be generated based on the campaign yaml and the campaign creation wizard when the Retribution campaign is generated.
+1. For the initial controlling faction at airfields during the campaign start, the AI flights will be generated based on the campaign yaml and the campaign creation wizard when the Retribution campaign is generated.
 1. Next, the Pretense generator will generate transport squadrons if these missions were not fulfilled by the first step.
 1. Each airfield will also contain both AI and player flights, provided they have enough parking space for it, for the other faction after the airfield has changed hands. These squadrons can naturally not be defined in the campaign yaml, so new squadrons for these flights will be generated using the regular Retribution squadron generation logic (more details [[here|Squadrons-and-pilots#generated-squadrons]]). The Pretense generator will attempt to generate squadrons for all possible Pretense mission types.
 
