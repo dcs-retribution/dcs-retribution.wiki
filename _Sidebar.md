@@ -31,6 +31,26 @@
 
 [Tips for AI handling](Tips-for-AI-Handling)
 
+## Settings
+
+[Settings](Settings)
+
+[Difficulty](Difficulty-settings)
+
+[Campaign Management](Campaign-Management-settings)
+
+[Campaign Doctrine](Campaign-Doctrine-settings)
+
+[Pretense settings](Pretense-settings)
+
+[Mission Generator](Mission-Generator-settings)
+
+[Plugins](Plugins)
+
+[Plugin Options](Plugin-Options)
+
+[Advanced configuration](Advanced-configuration)
+
 ## Additional content
 
 [Community campaigns](Community-campaigns)
