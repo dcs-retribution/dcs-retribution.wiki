@@ -7,7 +7,7 @@ Now that you have started a new campaign, let's go through the UI to get an unde
 
 *use browser zoom function to see all details on the picture above*
 
-#
+---
 ### 1 - Toolbar
 
 ![Toolbar](https://user-images.githubusercontent.com/67376231/141199508-8c5bc375-8ba9-47f1-ab08-7f17cd471cd1.png)
@@ -15,14 +15,17 @@ Now that you have started a new campaign, let's go through the UI to get an unde
 Buttons from left to right
 - *New Game* - starts the process of a new campaign as described in the [Getting Started](Getting-Started) guide.
 - *Open* - Load a previously saved campaign file `*.retribution`
-- *Save* - Save the currently active campaign
+- *Save* - Save the currently active campaign (a *Save As* option is also available from the File menu)
 - *Discord Server* - Link to the DCS Retribution Discord server
 - *Github Repo* - Link to the DCS Retribution Github repository (code & wiki)
+- *Ukraine* - Link in support of Ukraine
+- *DCS: Pretense* - Link to the DCS: Pretense Discord server
+- *Generate a Pretense Campaign from the running campaign* - exports the current campaign as a DCS: Pretense mission
 - *Settings* - opens current campaign settings dialogue
 - *Stats* - opens current campaign statistics dialogue
 - *Notes* - opens the campaign notes
 
-#
+---
 ### 2 - Info section
 
 ![Info](https://user-images.githubusercontent.com/67376231/141201004-5f4c5c90-d99e-448e-b54b-42db4258a3fd.png)
@@ -30,21 +33,25 @@ Buttons from left to right
 Displays information about ...
 - selected factions
 - current turn number including date and time
-- weather forcast
+- weather forecast
 
 *pro tip: If you mouse hover over the weather forecast, you will get information about the cloud base altitude*
 
-#
-### 3 - Actions panel 
+The active campaign's name is shown in the Retribution window title bar. The map zoom level is retained when switching between campaigns.
+
+---
+### 3 - Actions panel
 
 ![Actions panel](https://user-images.githubusercontent.com/67376231/141201409-f76ff449-125a-41ce-ad23-ea6ce1125544.png)
 
 Provides access to ...
 - *Budget* - opens finances dialogue, showing income sources and amounts
 - *Intel* - opens intelligence dialogue, showing details on the air & ground forces numbers (can also show enemies data)
-- *Misc* - opens air wing dialogue, showing details about squadrons and the inventory
+- *Misc* - contains two buttons:
+  - *Air Wing* - opens the air wing dialogue, showing details about squadrons and the inventory
+  - *Transfers* - opens the pending transfers dialogue, showing ground/air unit transfers in progress
 
-#
+---
 ### 4 - Turn panel
 
 ![Turn panel](https://user-images.githubusercontent.com/67376231/141202526-65f53aaa-acd9-4bc5-bf0e-ca711d7ab986.png)
@@ -60,10 +67,10 @@ Lets you ...
 
 *Read the information given in this dialogue carefully!*
 
-#
+---
 ### 5 - Planning panel
 
-Here you can edit/remove packages and flights of various types
+Here you can edit/remove packages and flights of various types. With a package selected in the Packages list, pressing the `Delete` key cancels it.
 
 ![Packages planning](https://user-images.githubusercontent.com/67376231/141204682-51a70759-5f19-48ec-b833-40f2d94d4e70.png)
 
@@ -71,28 +78,33 @@ Here you can edit/remove packages and flights of various types
 
 *Check out the details on available [task types](Mission-planning#task-types)*
 
-#
+---
 ### 6 - Map & Overlays
 
 ![Map and Overlays](https://user-images.githubusercontent.com/67376231/141206019-417edc37-cac3-4d1d-8c7a-39f833e8d593.png)
 
-Here you can see the campaign map with the following elemtens
-- A - *Ruler* - meassure distances, similar to the DCS F10 map feature
+Here you can see the campaign map with the following elements
+- A - *Ruler* - measure distances, similar to the DCS F10 map feature
 - B - *Overlays* - enable/disable various overlays as shown below
 - C - *Display filters* - enable/disable various filters
+
+**Map interactions:**
+- Hovering a SAM threat or detection ring highlights its emitter, and hovering an emitter highlights its ring.
+- Hovering a friendly flight's route line highlights it in yellow; clicking the line selects that package in the ATO sidebar.
+- This highlighting behaviour can be toggled from the map layer control.
 
 #### Overlays
 
 ![tut13_overlays](https://user-images.githubusercontent.com/67376231/141213357-c262413a-5a03-4942-8130-c9319294978f.png)
 
 
-#
+---
 ### 7 - Info panel
 Showing system output
 ![Info panel](https://user-images.githubusercontent.com/67376231/141206373-6b81e49e-d111-4323-bbfc-63b4f634c8d5.png)
 
 
-#
+---
 ## Map Icons
 ### Major point of interests
 - [Control points](#control-points)
@@ -132,19 +144,19 @@ FOB = Forward operation base
 
 ![tut10_friendly_fob](https://user-images.githubusercontent.com/67376231/141210185-50c2f32f-ab5f-41e6-beb0-55224971c54f.png)
 
-Since version 5.x , FOBs host FARPs that can be used for rotorwing operations.
+FOBs host FARPs that can be used for rotorwing operations.
 
 You can **left** click on a friendly FOB to open FOB management dialogue
 - buy/sell ground units (HQ static defences)
 - buy/sell rotorwing aircraft (Heliport)
 - initiate unit transfers
-- **IF** he FOB is the control point closest to the frontline, you can set the [frontline ground units stance](Frontline-Strategies-Stances), e.g. defining their speed of advancement
+- set the [frontline ground units stance](Frontline-Strategies-Stances) via the **Ground Forces HQ** tab, e.g. defining their speed of advancement. This tab is present on every FOB (and on any airbase that can deploy ground units), with a separate stance selector for each connected enemy control point
 
 Lines to and from a FOB:
 - red line indicates route to the frontline
 - white line indicates friendly convoy/supply route
 
-#
+---
 
 #### **Objective locations**
 [Objective locations](Custom-campaigns#objective-locations) are structures of various types.
@@ -168,7 +180,7 @@ Enemy SAM sites
 
 Damaged SAM sites will show a "health bar" underneath the icon.
 
-#
+---
 
 #### Frontlines
 
@@ -176,6 +188,6 @@ Damaged SAM sites will show a "health bar" underneath the icon.
 
 In the example above, you can see the friendly FOB in dark blue, surrounded by SAM sites and static defences. A red line leading up to the front (orange bar), going further to the right, leading to the next enemy control point.
 
-The orange bar indicates a fronline. A campaign can have multiple frontlines, depending on the campaign setup.
+The orange bar indicates a frontline. A campaign can have multiple frontlines, depending on the campaign setup.
 
 You can **right** click on a frontline to open the mission planning dialogue.
