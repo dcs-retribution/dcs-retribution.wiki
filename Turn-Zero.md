@@ -12,11 +12,11 @@ On the map, click on an airbase (or right click and select "Open base menu") to 
 
 ### Aircraft recruitment
 
-In Airfield Command tab, click on the "+" button to order new aircraft: 
+In Airfield Command tab, click on the "+" button to order new aircraft:
 
 
 
-Purchased aircraft will arrive at the airfield next turn. Orders can be canceled and aircraft can be sold using the "-" button. **Sales are immediate and cannot be canceled**, so be careful to not sell aircraft you need for the turn.
+Purchased aircraft will arrive at the airfield next turn. Orders can be canceled and aircraft can be sold using the "-" button. A sale made this turn can be undone the same turn by clicking the "+" button again (buying restores a pending sale before it purchases a new aircraft). Just be aware that once you end the turn the sale is final.
 
 Purchases are limited by your available budget and by the amount of parking available next turn. Current aircraft, ordered aircraft, and aircraft transferring in or out of the airbase this turn contribute to the next turn's parking limits.
 
@@ -24,9 +24,9 @@ You will need to buy aircraft for your entire faction, not just your own aircraf
 
 ### Ground unit recruitment
 
-In the Ground Forces HQ menu you can recruit ground forces that will fight on the front line. On turn 0, you can recruit ground units at any friendly control point as turn 0 is considered a setup phase. After turn 0, ground units can only be recruited from control points that have a factory. If you lose your factory (or factories if you have more than one), you will no longer be able to procure ground units for the rest of the campaign. While you have a factory, you can recruit ground units at any control point, but they will be automatically recruited from the nearest control point with a factory and transported to that control point via convoy. A convoy will move one supply route segment per turn.
+In the Ground Forces HQ menu you can recruit ground forces that will fight on the front line. You place ground-unit *orders* at any friendly control point, but (after turn 0) the units themselves are always sourced from your nearest control point that has a [factory](Custom-Campaigns#objective-locations): they are built there and then transported to the ordering control point by [convoy](Unit-Transfers#convoys), moving one supply route segment per turn. Turn 0 is a setup phase, so on turn 0 units appear immediately at any friendly control point without needing a factory or convoy. Because production depends on factories, if you lose your factory (or all of them) you can no longer procure ground units for the rest of the campaign.
 
-Ground units are important, since they will fight on the front line to progress toward the nearby enemy bases and defend your airbase against enemy ground attacks. However, all is not lost if you lose the ability to recruit ground units (i.e. your factory is destroyed). You can still use air assault to capture control points. 
+Ground units are important, since they will fight on the [front line](Frontline-Movement) to progress toward the nearby enemy bases and defend your airbase against enemy ground attacks. However, all is not lost if you lose the ability to recruit ground units (i.e. your factory is destroyed). You can still use air assault to capture control points.
 
 ## Ending the turn
 
