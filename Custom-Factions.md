@@ -12,7 +12,7 @@ You can find the default factions included in Retribution in the **\resources\fa
 
 If there is no error, your custom faction will appear in the New Game Wizard. Please note that factions saved in your DCS saved games folder will appear at the bottom of the list and not in alphabetical order.
 
-If there is an error with the file it will not appear, please check the content of the console output, it might contain hints about the error. First, please verify the yanl/json syntax is valid.
+If there is an error with the file it will not appear, please check the content of the console output, it might contain hints about the error. First, please verify the yaml/json syntax is valid.
 
 # File format
 
@@ -20,6 +20,8 @@ This yaml or json file should contain the following fields:
 
 * **country** : The country to be used in DCS. Careful, if it is not a valid country name in DCS, the mission generation will not work.
 * **name** : Name of the faction in DCS Retribution UI
+* **authors** : (Optional) The author(s) of the faction file, shown as metadata.
+* **description** : (Optional) A description of the faction, shown as metadata (may contain HTML).
 * **locales** : List of locales to use when generating random pilot names once predefined names are exhausted (if the field is left empty, "en_US" is used by default)
 * **aircrafts** : List of Aircrafts available to this faction
 * **awacs** : List of AWACS planes available to this faction
@@ -30,7 +32,7 @@ This yaml or json file should contain the following fields:
 * **logistics_units** : List of units used for logistics
 * **air_defense_units** : List of anti air units and ewrs
 * **missiles** : List of missile units (not used yet)
-* **requirements** : List of required mods for this faction to work
+* **requirements** : Dict of required mods for this faction to work, mapping each mod's name to a URL where it can be obtained, e.g. `{"Community A-4E": "https://heclak.github.io/community-a4e-c/"}`. Use `{}` if the faction needs no mods.
 * **preset_groups** : List of preset ForceGroups which can be used to add multiple related units at once (will be used for complex groups like SAM Systems)
 * **naval_units** : List of naval units like Carriers, Destroyers or Cruisers
 * **carrier_names** : List of possible name for carriers (will be picked randomly if there is more than one)
@@ -40,18 +42,21 @@ This yaml or json file should contain the following fields:
 * **doctrine** : Either "modern" for modern doctrine, "coldwar" for coldwar doctrine, or "ww2" for WW2 doctrine. Doctrine controls the altitude of flights and other flight planner AI parameters.
 * **building_set** : Either "default" for default set, "ww2ally" for WW2 ally buildings, "ww2germany" for WW2 german building or "ww2free" for a ww2 building set that does not require the WW2 asset pack.
 * **liveries_overrides** : List of aircraft and liveries to set.  It is possible to have multiple liveries for aircraft, and Retribution will pick one out of the list randomly.  The livery must be available to the country set in order to appear.  If the livery doesn't show up in Mission Editor for that country, it won't show up in your Retribution mission either. The name of the livery can be found in its description.lua (if it's not there, then use the exact name of the livery's folder).
+* **liveries_overrides_ground_forces** : Same as `liveries_overrides`, but for ground vehicles. A dict mapping a ground-unit variant name to a list of livery names; Retribution picks one at random. The livery must be available for the vehicle's country.
+* **weapons_introduction_year_overrides** : Dict mapping a weapon-group name to a year, overriding the nominal DCS introduction year of that weapon for this faction. Useful to restrict advanced weapons to a later date for a client state (e.g. block a faction from AIM-120s).
+* **cargo_ship** : The ship unit type used for cargo-shipping convoys. Defaults to `Bulker Handy Wind`; WW2 factions should pick a period-appropriate vessel.
 * **unrestricted_satnav** : Enable this option to allow unrestricted SATNAV in the mission. This will allow the use of GPS by non-US countries, e.g. non-US F/A-18s will be able to use GPS for alignment. This value is optional and may be either `true` or `false`. If not set this defaults to `false`.
 
 **Note:**
 
-*I highly recommend you look at the default files provided in DCS Retribution for examples.* 
+*I highly recommend you look at the default files provided in DCS Retribution for examples.*
 All parameters have default values, so you do not have to set them all up necessarily.
 
 When changing a livery, if an aircraft is a Core DCS aircraft or module such as the MiG-19P, the livery must be in the Modules Liveries section and not your Saved Games folder.
 
 It is recommended, that your faction has access to all unit types, e.g. at least one tank, one IFV, one APC  and so on in order for the auto purchase option for the player and the AI to work.
 
-## Aircraft, ground unit und naval names
+## Aircraft, ground unit and naval names
 
 Ground, naval, and air units in the faction file use the name of the unit in Retribution rather than the name in DCS.
 
@@ -71,6 +76,8 @@ Ground units use the same format, but are located in `resources/units/ground_uni
 ## Preset Groups
 
 Ground and naval objectives (as opposed to front-line units) are defined using preset groups.. All available preset groups are located in `resources/groups`. They can be added to the faction by adding the name from the preset group in the list `preset_groups`. All units from the preset group will then be available to the faction. A more detailed description of the preset groups and the new layout system can be found in the corresponding wiki page.
+
+Note that the YAML block below is the format of a **preset-group definition file** in `resources/groups/` — it is **not** placed inside the faction file. Your faction file only references preset groups by name as plain strings (see `preset_groups` in the example JSON further down).
 
 ```yaml
 name: Patriot # This name will be placed in the faction json
@@ -190,140 +197,6 @@ Below is an example of a factions file :
 }
 ```
 
-## Annex - Possible Aircraft
+## Possible aircraft
 
-Warning: this list is probably incomplete and wrong. It is not kept up to date when Retribution changes. If you want the truth you have to look at the YAML files shipped with the version of Retribution you're using.
-
-* *A-4E Skyhawk*
-* *A-10A Thunderbolt II*
-* *A-10C Thunderbolt II (Suite 7)*
-* *A-10C Thunderbolt II (Suite 3)*
-* *A-20G Havoc*
-* *Boston Mk.III*
-* *A-50*
-* *AH-1J SeaCobra*
-* *AH-1W SuperCobra*
-* *AH-64A Apache*
-* *AH-64D Apache Longbow*
-* *AJS-37 Viggen*
-* *An-26B*
-* *An-30M*
-* *AV-8B Harrier II Night Attack*
-* *B-1B Lancer*
-* *B-17G Flying Fortress*
-* *Fortress Mk.III*
-* *B-52H Stratofortress*
-* *Bf 109 K-4 Kurf\xFCrst*
-* *C-17A*
-* *C-101CC Aviojet*
-* *C-130*
-* *CH-47D*
-* *CH-53E*
-* *E-2C Hawkeye*
-* *E-3A*
-* *F-4E Phantom II*
-* *F-4EJ Kai Phantom II*
-* *F-4F Phantom II*
-* *Phantom F.3*
-* *F-5E Tiger II*
-* *F-14A Tomcat (Block 135-GR Late)*
-* *F-14B Tomcat*
-* *F-15C Eagle*
-* *F-15J Eagle*
-* *F-15E Strike Eagle*
-* *F-16A*
-* *F-16CM Fighting Falcon (Block 50)*
-* *F-2A*
-* *F-22A Raptor
-* *F-86F Sabre*
-* *F-117A Nighthawk*
-* *F/A-18C Hornet (Lot 20)*
-* *EF-18A+ Hornet*
-* *CF-188 Hornet*
-* *Fw 190 A-8 Anton*
-* *Fw 190 D-9 Dora*
-* *C-130J-30 Super Hercules*
-* *I-16 Ishak*
-* *IL-76MD*
-* *IL-78M*
-* *J-11A Flanker-L*
-* *JAS 39 Gripen A/G*
-* *JAS 39 Gripen*
-* *FC-1 Fierce Dragon*
-* *JF-17 Thunder*
-* *Ju 88 A-4*
-* *Ka-50 Hokum*
-* *KC-135 Stratotanker*
-* *KC-130*
-* *KC-135 Stratotanker MPRS*
-* *KJ-2000*
-* *L-39ZA Albatros*
-* *Mirage 2000C*
-* *Mi-8MTV2 Hip*
-* *Mi-24P Hind-F*
-* *Mi-24V Hind-EMi-24V Hind-E*
-* *Mi-26*
-* *Mi-28N Havoc*
-* *MiG-15bis Fagot*
-* *J-6A*
-* *MiG-19P Farmer-B*
-* *J-7B*
-* *MiG-21bis Fishbed-N*
-* *MiG-23ML Flogger-G*
-* *MiG-23MLD Flogger-K*
-* *MiG-25PD Foxbat-E*
-* *MiG-25RBT Foxbat-B*
-* *MiG-27K Flogger-J2*
-* *MiG-29A Fulcrum-A*
-* *MiG-29G Fulcrum-A*
-* *MiG-29S Fulcrum-C*
-* *MiG-31 Foxhound*
-* *Mirage 2000-5*
-* *MQ-9 Reaper*
-* *OH-58D Kiowa Warrior*
-* *P-47D-30 Thunderbolt (Late)*
-* *Thunderbolt Mk.II (Mid)*
-* *P-47D-30 Thunderbolt (Early)*
-* *Thunderbolt Mk.II (Early)*
-* *P-47D-40 Thunderbolt*
-* *Thunderbolt Mk.II (Late)*
-* *Mustang Mk.IV (Late)*
-* *P-51D-30-NA Mustang*
-* *Mustang Mk.IV (Early)*
-* *P-51D-25-NA Mustang*
-* *RQ-1A Predator*
-* *S-3B Tanker*
-* *S-3B Viking*
-* *SA 342L Gazelle*
-* *Gazelle AH.1*
-* *SA 342M Gazelle*
-* *SA342Minigun*
-* *SA 342M Gazelle Mistral*
-* *SH-60B Seahawk*
-* *Spitfire LF Mk IX*
-* *Spitfire LF Mk IX (Clipped Wings)*
-* *Su-17M4 Fitter-K*
-* *Su-22M4 Fitter-K
-* *Su-24M Fencer-D*
-* *Su-24MK Fencer-D*
-* *Su-24MR*
-* *Su-25 Frogfoot*
-* *Su-25T Frogfoot*
-* *Su-27 Flanker-B*
-* *Su-30 Flanker-C*
-* *Su-30MKK Flanker-G*
-* *J-15 Flanker X-2*
-* *Su-33 Flanker-D*
-* *Su-34 Fullback*
-* *Su-57 Felon*
-* *Tornado GR4*
-* *Tornado IDS*
-* *Tu-22M3 Backfire-C*
-* *Tu-95MS Bear-H*
-* *Tu-142 Bear-F*
-* *Tu-160 Blackjack*
-* *UH-1D Iroquois*
-* *UH-1H Iroquois*
-* *UH-60A*
-* *WingLoong-I*
-* *Yak-40*
+The authoritative list of aircraft — and their exact variant names — is the set of YAML files shipped in `resources/units/aircraft/`. Use the names under each file's `variants:` section rather than a hand-maintained list. The same applies to ground units (`resources/units/ground_units/`) and ships (`resources/units/ships/`).
