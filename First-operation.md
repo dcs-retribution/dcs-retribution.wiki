@@ -1,10 +1,10 @@
-Now that you're on turn 1, you should see some messages about reinforcements and mission planning in the info panel at the bottom of the screen: 
+This tutorial picks up where the [Turn Zero](Turn-Zero) setup guide leaves off: you've generated your campaign and advanced to turn 1, the first turn on which you fly. Now that you're on turn 1, you should see some messages about reinforcements and mission planning in the info panel at the bottom of the screen:
 
 ![Info panel](https://user-images.githubusercontent.com/315852/102669213-d741e900-4142-11eb-83d3-858e62643fec.png)
 
-## War on the ground 
+## War on the ground
 
-The goal of the campaign is to capture all the enemy control points. To do so, you will need to: 
+The goal of the campaign is to capture all the enemy control points. To do so, you will need to:
 
 * Help your ground units progress to the enemy bases.
 * Destroy enemy aircraft.
@@ -15,7 +15,7 @@ On the map, you can see that the frontline between Gudauta and Sochi Adler is ac
 
 ![Gudata/Sochi front line](https://user-images.githubusercontent.com/315852/102669351-3273db80-4143-11eb-9181-b6e7c21f8828.png)
 
-Ground units purchased at Gudauta will be positioned along this front line. By default your ground units will adopt a defensive stance and wait for the enemy. To push toward Sochi, set their stance in the Ground Forces HQ (discussed in the previous tutorial)
+Ground units purchased at Gudauta will be positioned along this front line. By default, front-line stances are managed automatically by the AI (the "Automatically manage front line stances" HQ automation setting is on by default), so your units will advance or hold based on the balance of forces without any input from you. If you want to drive stances yourself — for example, to deliberately push toward Sochi — disable that setting and set the stance manually in the Ground Forces HQ (discussed in the previous tutorial).
 
 ![Front line stance selection](https://user-images.githubusercontent.com/315852/102669440-6c44e200-4143-11eb-9c11-c6cc73acb7f0.png)
 
@@ -25,11 +25,11 @@ See the [Front line stances guide](Frontline-Strategies-Stances) for a descripti
 
 Planning your own missions is covered in the next tutorial, but you still need to choose a flight to play as. This is done by adding "client slots" to a flight.
 
-To add a client slot, choose a package in the Air Tasking Order (ATO) panel on the left, and then double click the group you want to fly. In this example I've selected a BARCAP flight protecting Gudauta.
+To add a client slot, choose a package in the Air Tasking Order (ATO) panel on the left, and then double click the flight you want to fly. In this example I've selected a BARCAP flight protecting Gudauta.
 
 ![ATO panel](https://user-images.githubusercontent.com/315852/102671854-90ed8980-4144-11eb-8c4c-5f36dd0d0a00.png)
 
-Click the up arrow next to the client slot count to add a slot for a player.
+In the flight's roster, each pilot slot has a **"Player"** checkbox next to it. Tick the checkbox for the slot you want to fly as, which converts that pilot into a player-controlled slot.
 
 ![Add a client slot](https://user-images.githubusercontent.com/315852/102672124-dc079c80-4144-11eb-8f9c-80efb06393da.png)
 
@@ -37,7 +37,7 @@ After closing this window, the UI will update to account for the player slot. Be
 
 ![negative start time](https://user-images.githubusercontent.com/315852/102672165-f2155d00-4144-11eb-93c9-c38450050bb2.png)
 
-You can either automatically resolve this when launching the mission, or double click the package in the panel above the flight and adjust the package's time-over-target (TOT). This is discussed further in the next tutorial. For now, just click the "ASAP" button so we can take off as soon as possible.
+You can either automatically resolve this when launching the mission, or double click the package in the panel above the flight and adjust the package's time-over-target (TOT). This is discussed further in the next tutorial. For now, just tick the "ASAP" checkbox in the package dialog so we can take off as soon as possible.
 
 ![ASAP TOT](https://user-images.githubusercontent.com/315852/102672380-7962d080-4145-11eb-8a5f-f7173df001fd.png)
 
@@ -53,7 +53,7 @@ It may take some time to generate the mission. When complete, a window will appe
 
 **Do not close this Window until your mission is complete. Generated missions are only valid for as long as this window is open.** If you need to make changes to your plan, close the window, make your changes, and then press take off again. **You will need to load the newly generated mission.**
 
-If the window does not appear, check the command prompt window that opened with Retribution and look for error messages in the log. You will likely need to [file a bug](https://github.com/dcs-retribution/dcs-retribution/issues).
+If the window does not appear, check the log for error messages. If you launched Retribution from a console you'll see them in that command prompt window; otherwise open the log file at `logs\retribution.log` inside your Retribution install directory. You will likely need to [file a bug](https://github.com/dcs-retribution/dcs-retribution/issues).
 
 ## Launching the mission
 
@@ -81,9 +81,9 @@ This was a BARCAP mission, so follow your flight plan to the mission location an
 
 ## Submitting mission results
 
-**Note:** This section was written for an older version of DCS Retribution. The text is accurate, but the screenshots are out of date.
+**Note:** This section was written for an older version of DCS Retribution. Both the screenshots and some of the details (button labels, the client-slot workflow) may differ from the current UI.
 
-Once you exit the mission in DCS World, in DCS Retribution a mission result window will appear, click on Accept results and then OK to proceed to next turn. If DCS hasn't updated the state.json to signify the mission has ended (which does happen occasionally), Retribution won't know to show the Accept Results button. However, this isn't really a problem as you can click on the Manually Submit button, then select the state.json file (it should be within the Retribution folder by default).
+Once you exit the mission in DCS World, in DCS Retribution a mission result window will appear, click on Accept results and then OK to proceed to next turn. If DCS hasn't updated the state.json to signify the mission has ended (which does happen occasionally), Retribution won't know to show the Accept Results button. However, this isn't really a problem as you can click on the "Manually Submit [Advanced users]" button, then select the state.json file (it should be within the Retribution folder by default).
 
 ![Mission complete window](https://user-images.githubusercontent.com/315852/102678870-1468a400-4160-11eb-8d3d-1c5fa4a150e3.png)
 
