@@ -36,7 +36,7 @@ A split point is added after the egress point. This is where flights will split 
 
 When the auto-planner builds packages, flight size is randomized for BARCAP, CAS, OCA and Anti-ship flights. The relative odds of a 2-, 3-, or 4-ship are set by three weight factors under **Campaign Management → Flight Planner Automation**: the chance of an *i*-ship flight is `WF_i / (WF2 + WF3 + WF4)`. Set a weight to 0 to disable that flight size.
 
-**Primary task distance weight (NM)** controls squadron selection: a smaller value makes the planner ignore squadrons whose primary task matches the mission but which are stationed too far from the target, trading task-fit for proximity.
+**Primary task distance weight (NM)** controls squadron selection: a smaller value makes the planner ignore squadrons whose primary task matches the mission but which are stationed too far from the target, trading task-fit for proximity. The distances the auto-planner uses are configurable in [Campaign Doctrine settings › Doctrine distances](Campaign-Doctrine-settings#doctrine-distances).
 
 ## Unlimited fuel
 Turning on unlimited fuel does not mean AI aircraft will never run out of fuel, because that will make a2A refueling flights pointless. Rather, AI aircraft will have "unlimited fuel" (i.e. their fuel levels cannot drop below 40%) from start up all the way till they reach the Join waypoint. After which, they will be switched back to limited fuel all the way till they reach their Split waypoint, where unlimited fuel is turned on once more.
