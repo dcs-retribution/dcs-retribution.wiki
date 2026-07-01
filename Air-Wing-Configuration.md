@@ -8,7 +8,7 @@ Every coalition has an *air wing*: the collection of squadrons available to it, 
 
 The dialog has one tab per coalition (**Blue** and **Red**), a list of your aircraft types on the left, and the settings for the squadrons of the selected type on the right.
 
-<!-- SCREENSHOT → drag image here in the GitHub wiki editor. File: airwing-config-dialog.png — The full Air Wing Configuration dialog on the Blue tab for Battle of Abu Dhabi: the aircraft-type list on the left and one squadron's settings box on the right. -->
+<img width="1187" height="800" alt="Screenshot 2026-07-01 194401" src="https://github.com/user-attachments/assets/6469da40-7c70-4d9c-83d1-425555a6b598" />
 *The Air Wing Configuration dialog (Blue coalition): aircraft-type list on the left, squadron settings on the right.*
 
 ### When it appears, and how to reopen it
@@ -30,7 +30,7 @@ So the faction sets the menu, the campaign picks a starting meal, and the Air Wi
 
 Select an aircraft type on the left; each squadron of that type appears as a settings box on the right. Every field can be changed:
 
-<!-- SCREENSHOT → drag image here. File: airwing-squadron-box.png — A single squadron configuration box close-up (e.g. the Blue CV F-14B squadron), showing Name, Nickname, Livery, Max size, Primary task, Base, the parking readout, the player-slots box, and the Remove / Replace buttons. -->
+<img width="1238" height="733" alt="Screenshot 2026-07-01 194426" src="https://github.com/user-attachments/assets/cec8da1d-d9cb-4521-9c0e-62e32d86ea76" />
 *A single squadron's settings box.*
 
 - **Name / Nickname** — free text. The nickname has a re-roll button to pick a random one. Cosmetic; shown in the UI and briefings.
@@ -54,7 +54,7 @@ Select an aircraft type on the left; each squadron of that type appears as a set
 
 Click **Add Squadron** below the aircraft-type list. A popup asks for four things:
 
-<!-- SCREENSHOT → drag image here. File: airwing-add-squadron.png — The "Add new Squadron" popup showing the Aircraft, Primary task, Base, and Preset selectors. -->
+<img width="281" height="344" alt="Screenshot 2026-07-01 194452" src="https://github.com/user-attachments/assets/14dd7cc6-06fe-46d1-9153-79377cb582f7" />
 *The Add Squadron popup.*
 
 - **Aircraft** — any type your faction can field at one of your bases.
