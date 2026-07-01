@@ -1,15 +1,20 @@
 # Stances
 
+Frontline ground unit stances control how your deployed ground forces behave — how far and how aggressively they advance, or whether they dig in or fall back. You set a stance per connected enemy control point from the **Ground Forces HQ** tab of a control point's menu.
+
+> **Automating stances:** the **"Automatically manage front line stances"** setting (Campaign Management → HQ Automation, on by default) hands stance selection to the AI, which picks them from the same ground-force-balance thresholds described under [AI stance selection](#ai-stance-selection) below. Turn it off if you want full manual control of your stances.
+
 ## DEFENSIVE
 * Units will adopt defensive stance with medium group of units
 * ### All units:
   * Hold position and defend
-  
+
 ## AMBUSH
-* Units will adopt a defensive stance a bit different from 'DEFENSIVE', ATGM & INFANTRY with RPG will be located on frontline with the armored units. (The groups of units will be smaller)
+* A defensive stance that behaves like 'DEFENSIVE' but deploys **smaller groups of units** (group-size pool `[1, 1, 2, 2, 2, 2, 4]`, versus DEFENSIVE's `[2, 4, 6]`). Tasking is otherwise identical to DEFENSIVE — units hold position and defend.
+* Note: the special "ATGM & infantry positioned forward on the frontline" behaviour implied by the stance name is **not implemented**; the only functional difference from DEFENSIVE is the smaller group sizes.
 * ### All units:
   * Hold position and defend
-  
+
 ## AGGRESSIVE
 * Units will attempt to make progress with medium sized group of units
 * ### Tanks and IFVs:
@@ -33,25 +38,28 @@
 * Units will progress aggresively toward enemy units, attempting to eliminate the enemy force
   * ### Tanks and IFVs
     * Close distance and attack the three nearest enemy groups
-    * Attempt to move forward up to 16 KM after killing their targets.
+    * After engaging their targets, if the enemy base is within 16 KM, tanks and IFVs advance to attack it (otherwise no further forward move is added).
     * Focuses on kills before advancement.
 
-## Units with behavior altered only by Retreat:
+## Support units (APCs, ATGMs, Artillery):
+These units never lead an advance, but they are not static either — RETREAT is the only stance that moves them *backward*.
 * ### APCs and ATGM:
-  * Will never move too much forward, but will follow along any offensive
+  * Will never move too far forward, but will follow along behind any offensive stance (AGGRESSIVE, BREAKTHROUGH, ELIMINATION), advancing up to 16 KM toward the enemy base. In DEFENSIVE, AMBUSH, and RETREAT they hold with the main force.
 
 * ### Artillery
   * Will always fire at a group within range, and fallback when damaged except when retreating.
 
-## Enemy stance selection:
-* If enemy has more units available than player:
-   * Aggressive 60% chance
-   * Elimination 20% chance
-   * Breakthrough 20% chance
-* If player has more units available than enemy:
-  * Defensive 60% chance
-  * Ambush 20% chance
-  * Aggressive 20% chance
-* If enemy and player have same number of units:
-  * Random chance of any stance.
+## AI stance selection:
+The AI does not roll random percentages. Each turn its planner picks a stance deterministically from the **ground force balance** at the frontline — the ratio of the AI's deployable front-line units to the opposing side's (`balance = friendly / enemy`). The most aggressive stance whose threshold the balance meets is chosen:
 
+| Ground force balance | Stance chosen |
+| --- | --- |
+| ≥ 2.0 | BREAKTHROUGH |
+| ≥ 1.5 | ELIMINATION |
+| ≥ 0.8 | AGGRESSIVE |
+| ≥ 0.5 | DEFENSIVE |
+| below 0.5 | RETREAT (always available as the fallback) |
+
+If the enemy side has no deployable units, the balance is treated as infinite (BREAKTHROUGH).
+
+**AMBUSH is never selected by the AI** — it is a player-only stance.
