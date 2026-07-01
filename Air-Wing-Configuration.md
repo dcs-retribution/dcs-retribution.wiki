@@ -22,7 +22,7 @@ Three separate layers decide what ends up in your air wing. It helps to keep the
 
 1. **The faction** (chosen on the faction-selection page of the New Game wizard) decides *which aircraft exist* for your side at all. If an aircraft isn't in your faction, it can never appear.
 2. **The campaign's squadron configuration** decides your *starting* squadrons: which slots exist, at which bases, with which preferred aircraft and tasks. This is authored in the campaign file — see [Custom campaigns › Squadron configuration](Custom-campaigns#squadron-configuration) and [Squadrons and pilots](Squadrons-and-pilots).
-3. **This dialog** is your chance to *override that starting layout* before you play — without editing any files.
+3. **This dialog** is your **ONLY** chance to *override that starting layout* before you play — without editing any files.
 
 So the faction sets the menu, the campaign picks a starting meal, and the Air Wing Configuration dialog lets you send items back to the kitchen. Because a squadron can only use aircraft its faction actually has, an aircraft that's listed in the campaign but missing from your faction is silently substituted for the best available alternative — which is why the squadrons you see may not match the campaign file exactly.
 
