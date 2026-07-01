@@ -29,6 +29,8 @@
 
 [Squadrons and pilots](Squadrons-and-pilots)
 
+[Tips for AI handling](Tips-for-AI-Handling)
+
 ## Additional content
 
 [Community campaigns](Community-campaigns)
@@ -36,6 +38,8 @@
 [Pretense generator](Pretense-generator)
 
 [Preview Builds](Preview-builds)
+
+[Betas](Betas)
 
 ## Dedicated Servers
 
@@ -49,7 +53,7 @@
 
 [Custom factions](Custom-Factions)
 
-[Layouts (WIP)](https://dcs-liberation.readthedocs.io/en/latest/modding/layouts.html)
+[Layouts](https://github.com/dcs-retribution/dcs-retribution/blob/dev/docs/modding/layouts.rst)
 
 [Lua Plugins](Lua-Plugins)
 
@@ -70,6 +74,8 @@
 [[Adding a new aircraft module|New-aircraft-module-checklist]]
 
 [[Adding a new terrain module|New-terrain-module-checklist]]
+
+[Creating shape files in QGIS for map data](Creating-shape-files-in-QGIS-for-map-data)
 
 [Release process](Release-process)
 
