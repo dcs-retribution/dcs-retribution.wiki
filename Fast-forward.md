@@ -1,5 +1,7 @@
 # Using Fast Forward
 
+The fast-forward stop condition and combat-resolution method are set in [Mission Generator settings › Gameplay](Mission-Generator-settings#gameplay).
+
 Fast forward is a useful feature that moves clock ahead so players don't have to wait until take-off time. It's also very handy if you want to get the bulk of your own side's AI aircraft airborne and on the way to their targets when you spawn in. You feel like you're slotting in to a conflict already in progress, rather than every single jet starting up and taxiing at the same time you do.
 
 Fast forward (FF) happens when you push the take-off button. You can see the effects of FF when you look at mission time in the `Turn` section of the main GUI. Map view will also show friendly flights. You cannot change any settings after `Take off` has been pushed. If you want to make changes, you must reload game state.
