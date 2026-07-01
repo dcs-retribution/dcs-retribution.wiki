@@ -4,7 +4,7 @@ Auto-purchase options are available for players. There are three aspects which c
 * Front line reinforcement
 * Aircraft reinforcement
 
-Each of these can be enabled during campaign creation and toggled later in the setting menu.
+Each of these can be enabled during campaign creation and toggled later under **Campaign Management → HQ Automation** in the settings menu (Preferences).
 
 Each of these behaviors are the same as opfor uses.
 
@@ -16,9 +16,9 @@ Runway repairs will take precedence over front line and air unit reinforcement.
 
 ## Front line reinforcement
 
-Up to half of the budget remaining after repairing runways will be spent on units to reinforce front lines.
+After runway repairs, part of the remaining budget goes to front-line units. The split between ground units and aircraft is not fixed — it is balanced each turn from your current air-vs-ground investment against the **AI ground unit procurement budget ratio** setting (default 50%).
 
-Reinforcements will first be purchased at control points with active front lines that have fewer than 30 units. Once all active front lines have at least 30 units, additional units will be assigned to all control points at random.
+Reinforcements go first to control points with active front lines that are below their reserve target. That target is the control point's unit-count limit times the **front-line reserves factor** (default 130%); the limit itself scales with nearby ammo depots. Once active front lines are staffed, any remaining budget buys reserves at other owned control points that are below the **reserves procurement target** (default 10 units), iterating owned points in a fixed order — not at random.
 
 ## Aircraft reinforcement
 
@@ -29,6 +29,16 @@ https://github.com/dcs-retribution/dcs-retribution/tree/dev/resources/units/airc
 
 When attempting to fulfill an order for a mission, the purchase will be attempted at the airfield in range of the target, with parking available, closest to the mission target. Airbases outside the enemy's threat zone will be preferred. This will result in more regular, safer, albeit longer flight plans.
 
-Aircraft are selected to fit the unfulfilled missions. Retribution maintains a preferred list of aircraft for each mission type as well as a list of all capable aircraft. A random selection will be made from the preferred list first, but if empty or too expensive the capable list will be used.
+Aircraft are chosen deterministically. For each unfilled mission, Retribution ranks all capable airframes by the task-score weights defined in their aircraft YAML files, then picks the best available squadron by primary-task match, distance to the target, and configured priority. There is no random selection.
 
 If no capable aircraft in range can be purchased, the remaining budget will roll over to the next turn.
+
+## Configuring the AI
+
+All of these thresholds are adjustable under **Campaign Management → HQ Automation**, with separate OWNFOR and OPFOR values:
+
+* **AI ground unit procurement budget ratio (%)** — governs the ground-unit vs aircraft budget split.
+* **AI ground unit front-line reserves factor (%)** — multiplies each front-line control point's unit-count limit to set its reserve target.
+* **AI ground unit reserves procurement target** — how many reserve units to buy at other owned control points.
+
+The same section also holds **Automatically manage front line stances** (default on), which lets the AI commander choose each front line's stance instead of using a fixed default.
