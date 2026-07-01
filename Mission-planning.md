@@ -18,9 +18,9 @@ Flights will have their takeoff delayed long enough that all flights can arrive 
 * All other shore player flight start types will spawn immediately. Use delayed runway and air starts with caution, as there is no way to prevent the player from being spawned into the path of another flight.
 * Player flights from the boat will spawn immediately (https://github.com/dcs-retribution/dcs-retribution/issues/375).
 
-To prevent player flights from being delayed, use the "Never delay player flights" option in the campaign settings. This is mostly useful for multiplayer squadrons where player want to go through pre-flight checks together. **This does not alter your mission time. It only lets you sit in a cockpit while you wait.** This means that it's not a way to "speed up" when you can take off. You are merely changing how you wait. If you want to generate the mission at your actual start time, use the [Fast Forward option](https://github.com/dcs-retribution/dcs-retribution/wiki/Fast-forward).
+To prevent player flights from being delayed, use the "Player flights ignore TOT and spawn immediately" option on the Mission Generator settings page. This is mostly useful for multiplayer squadrons where player want to go through pre-flight checks together. **This does not alter your mission time. It only lets you sit in a cockpit while you wait.** This means that it's not a way to "speed up" when you can take off. You are merely changing how you wait. If you want to generate the mission at your actual start time, use the [Fast Forward option](https://github.com/dcs-retribution/dcs-retribution/wiki/Fast-forward).
 
-When planning a mission, if you do not care specifically when the package reaches the target but instead want to plan the mission to begin as soon as possible, use the "ASAP" button next to the TOT in the package UI.
+When planning a mission, if you do not care specifically when the package reaches the target but instead want to plan the mission to begin as soon as possible, tick the "ASAP" checkbox in the package dialog.
 
 ## Rendezvous planning
 
@@ -32,14 +32,22 @@ A join point is added after the hold point. At this point the flights will rende
 
 A split point is added after the egress point. This is where flights will split off from each other to head to RTB.
 
+## Flight Planner Automation
+
+When the auto-planner builds packages, flight size is randomized for BARCAP, CAS, OCA and Anti-ship flights. The relative odds of a 2-, 3-, or 4-ship are set by three weight factors under **Campaign Management → Flight Planner Automation**: the chance of an *i*-ship flight is `WF_i / (WF2 + WF3 + WF4)`. Set a weight to 0 to disable that flight size.
+
+**Primary task distance weight (NM)** controls squadron selection: a smaller value makes the planner ignore squadrons whose primary task matches the mission but which are stationed too far from the target, trading task-fit for proximity.
+
 ## Unlimited fuel
 Turning on unlimited fuel does not mean AI aircraft will never run out of fuel, because that will make a2A refueling flights pointless. Rather, AI aircraft will have "unlimited fuel" (i.e. their fuel levels cannot drop below 40%) from start up all the way till they reach the Join waypoint. After which, they will be switched back to limited fuel all the way till they reach their Split waypoint, where unlimited fuel is turned on once more.
+
+For CAP flights (BARCAP/TARCAP) the boundary is different: unlimited fuel is turned off at the **racetrack start** waypoint and turned back on at the **racetrack end** waypoint, rather than at Join/Split.
 
 The intent is to prevent AI aircraft from RTBing due to low fuel before they reach their ingress waypoint and complete their mission. However, AI aircraft may still seek out and land at neutral airfields while RTBing if they judge fuel levels to be too low to reach their home airfield. Unlimited fuel is turned on once again at Split so as to prevent AI aircraft from running out of fuel and falling out of the sky while waiting for landing clearance, as DCS's ATC does not have any way to prioritise landing clearance for aircraft on minimal fuel.
 
 ## Task types
 
-Below is a list of all the currently available task types for flights. More will be added in future updates.
+Below is a list of all the currently available task types for flights.
 
 ### Air Assault
 An Air Assault mission is a special helo mission which can be planned against enemy control points to insert troops and capture the point. The flights will fly to the pickup point to load troops and continue to the drop off location where they will insert the units. The units will then head to the center of the zone created by the Assault Waypoint. It is important that the drop off waypoint is within the boundary of this assault waypoint zone. Otherwise the troops will not head to the target zone. When this mission is tasked from a carrier then there will be no pick up needed as the troops can be loaded directly from the deck of the carrier.
@@ -65,9 +73,9 @@ A Battlefield Air Interdiction (BAI) mission can be planned at enemy objective a
 
 ### BARCAP
 
-A BARCAP mission can be planned at any friendly objective area. Its purpose is to prevent enemy aircraft from entering the area. The flight will arrive at the target area at the package's TOT and begin a race-track pattern patrol and remain for a predefined amount of time (currently 30 minutes). The race-track will be oriented toward the nearest enemy airbase.
+A BARCAP mission can be planned at any friendly objective area. Its purpose is to prevent enemy aircraft from entering the area. The flight will arrive at the target area at the package's TOT and begin a race-track pattern patrol and remain for a predefined amount of time (60 minutes by default, set by "Desired BARCAP on-station time" on the Campaign Doctrine settings page). The race-track will be oriented toward the nearest enemy airbase.
 
-**NOTE:** You might see some BARCAP flights that look like their waypoints are too far away from their objective but they will still be covered within their engagement zone. You can verify that they are still in range by selecting the "Display Selected BARCAP Commit Range" in the Display dropdown menu.
+**NOTE:** You might see some BARCAP flights that look like their waypoints are too far away from their objective but they will still be covered within their engagement zone. To confirm they are still in range, select the flight on the map — its commit boundary is drawn automatically whenever a flight with a patrol flight plan is selected.
 
 ### CAS
 
@@ -97,7 +105,7 @@ An OCA/Aircraft mission can be planned against an enemy airfield. Its purpose is
 
 ### OCA/Runway
 
-An OCA/Runway mission can be planned against an enemy airfield. Its purpose is to damage the runway to prevent the enemy from using the airbase to launch future missions. The flight will rendezvous with the rest of its package and proceed to its ingress point before lining up with and bombing the runway. If the runway is sufficiently damaged in a single turn it will be destroyed. 
+An OCA/Runway mission can be planned against an enemy airfield. Its purpose is to damage the runway to prevent the enemy from using the airbase to launch future missions. The flight will rendezvous with the rest of its package and proceed to its ingress point before lining up with and bombing the runway. If the runway is sufficiently damaged in a single turn it will be destroyed.
 
 The amount of damage required to destroy a runway is defined by DCS. A single 2000 lb bomb (of any sort, it does not need to be a penetrator) is enough to kill a runway. Dedicated anti-runway munitions like BLU-107s will always work as long as at least a single one hits. If you use lower yield bombs, more than one may be required. A successfully destroyed runway will show up in the DCS debrief as a "dead" event with initiator "0".
 
@@ -137,4 +145,39 @@ Note that strike packages are assigned coordinates to attack, not units. If the 
 
 ### TARCAP
 
-A TARCAP can be assigned to any enemy objective area. TARCAP flights behave similarly to BARCAP except that it will only remain at the target area for as long as the members of the package that are requesting an escort plan to be there. If there are no other package members, the flight will patrol for a predefined amount of time (currently 30 minutes). TARCAP will arrive on station 2 minutes ahead of the join time of the rest of the package to ensure coverage has been established by the time the package arrives. This means that TARCAPs are not a good choice for targets that are near enemy SAMs.
+A TARCAP can be assigned to any enemy objective area. TARCAP flights behave similarly to BARCAP except that it will only remain at the target area for as long as the members of the package that are requesting an escort plan to be there. If there are no other package members, the flight will patrol for a predefined amount of time (60 minutes by default, using the same "Desired BARCAP on-station time" setting as BARCAP). TARCAP will arrive on station 2 minutes ahead of the join time of the rest of the package to ensure coverage has been established by the time the package arrives. This means that TARCAPs are not a good choice for targets that are near enemy SAMs.
+
+### Refueling (package)
+
+A package refueling tanker is assigned to a specific package to provide air-to-air refueling for that package's flights. The auto-planner can add these automatically to Strike, OCA and DEAD packages — each governed by its own toggle on the Mission Generator settings page ("Auto-planner plans refueling flights for Strike / OCA / DEAD packages"). This is distinct from the theater tanker, which orbits for general use rather than being tied to a package.
+
+### Recovery Tanker
+
+A recovery tanker is a carrier-based tanker flight that orbits near the carrier to support aircraft recovering aboard. It is planned as its own flight type within a package and is distinct from the theater tanker.
+
+## Editing packages and flights
+
+### Auto-Create package
+
+The package planning dialog has an **Auto-Create** button that builds a complete package for a selected target in one click — the primary flight plus supporting flights (escorts, SEAD, etc.) — using the same logic as the auto-planner.
+
+### Planning as OPFOR
+
+You can view and edit the OPFOR Air Tasking Order and plan missions as OPFOR, in addition to configuring OPFOR squadrons (liveries, mission types). This is useful for setting up specific enemy behavior or for host-controlled multiplayer scenarios.
+
+### Editing a flight
+
+The flight edit dialog exposes several per-flight options:
+
+* **Callsign** — set a specific callsign for a flight. Aircraft-specific callsigns (from the aircraft's DCS type) are used in addition to the faction callsign lists.
+* **Fuel** — set a custom fuel load for the flight, overriding the aircraft default.
+* **Livery** — override the squadron livery for an individual flight, or per individual pilot/slot, separately from the squadron-level livery.
+* **Datalink** — for aircraft that support datalink (e.g. the F-16C with Link 16), Retribution automatically assigns a unique datalink identifier and configures the network. Basic datalink properties (VCL, VCN, network ID) can be edited here.
+
+### Waypoints
+
+In the flight's waypoints tab you can:
+
+* Insert custom **NAV** waypoints into a flight plan without degrading it to a fully custom flight plan.
+* Delete **REFUEL**, **NAV** and **DIVERT** waypoints without degrading the plan. You are warned before any edit that would degrade the plan to a custom one.
+* **Rename** individual waypoints.
