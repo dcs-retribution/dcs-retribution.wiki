@@ -8,6 +8,8 @@ Each of these can be enabled during campaign creation and toggled later under **
 
 Each of these behaviors are the same as opfor uses.
 
+These behaviors are toggled in [Campaign Management settings › HQ Automation](Campaign-Management-settings#hq-automation).
+
 ## Automatic runway repair
 
 If enabled, damaged runways will automatically begin repairs if they are affordable.
