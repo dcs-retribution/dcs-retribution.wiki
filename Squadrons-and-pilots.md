@@ -1,6 +1,6 @@
 ## Pilots
 
-Each aircraft in the mission will be assigned one pilot. Each pilot belongs to a squadron. Pilots are assigned to aircraft using the flight edit dialog (later they will be assignable when creating flights).
+Each aircraft in the mission will be assigned one pilot. Each pilot belongs to a squadron. Pilots are assigned to aircraft using the flight edit dialog.
 
 **Note:** Multi-crew aircraft get only one pilot. Non-pilot air crews are not modeled in Retribution. Other player slots will still be available in game.
 
@@ -11,7 +11,7 @@ unassigned, but will not be used next turn.
 
 Pilots cannot be manually created once the game has started. New pilots will be created automatically as they are needed.
 
-Optionally (off by default), new pilots will be recruited to the squadron each turn at a limited rate (currently one per squadron) if the squadron is not full. Pilots are a limited resource just like aircraft.
+New pilots are recruited to each squadron every turn at a limited rate, as long as the squadron is not full (see **Squadrons** below for the limit and rate). Pilots are a limited resource, just like aircraft.
 
 ### Players
 
@@ -58,10 +58,10 @@ If the faction has no locales defined, names will be generated using `en_US` (th
 Squadrons define a group of pilots that fly a single type of aircraft and perform a predefined set of missions. The types of missions that are automatically assigned during mission planning can be chosen in the squadron menu. The squadron has a fixed livery.
 
 Adding squadrons to the campaign after it has already started:
-Click on "Air Wing" in the top bar, then navigate to "Faction OWNFOR". Add the aircraft type of choice to your faction using the dialog which opens. Then make sure that you have the AWCD-cheat enabled so you can see the Cheats tab, open the Air Wing Configuration Dialog & add a new squadron of the same aircraft type. After that, you should be able to plan flights with the new aircraft/squadron, without having to start a new campaign.
+Click on "Air Wing" in the top bar, then navigate to "Faction OWNFOR". Add the aircraft type of choice to your faction using the dialog which opens. Then make sure that you have the "Enable Air Wing adjustments" cheat option enabled so you can see the Cheats tab, open the Air Wing Configuration Dialog & add a new squadron of the same aircraft type. After that, you should be able to plan flights with the new aircraft/squadron, without having to start a new campaign.
 ![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/6c9e208a-8cd0-474d-8e1d-3853587af2fb) ![image](https://github.com/dcs-retribution/dcs-retribution/assets/89945461/085e2e06-51d1-417f-914b-5fd774bc9bb9)
 
-Optionally (off by default) squadrons have a maximum number of pilots (currently 24). Once a squadron reaches its limit no new pilots will be recruited until pilots are either killed or sent on leave. Each understaffed squadron will replenish pilots at a limited rate (currently four pilots per squadron) at the end of each turn. Both the limit and the replenishment rate are configurable in the game settings.
+Squadrons have a maximum number of pilots (default 16), enabled by default. Once a squadron reaches its limit, no new pilots will be recruited until pilots are either killed or sent on leave. Each understaffed squadron will replenish pilots at a limited rate (default four pilots per squadron) at the end of each turn. The limit, the replenishment rate, and whether limits are enforced at all are configurable under **Campaign Management → Pilots and Squadrons**. A separate per-squadron aircraft limit (off by default) can also cap how many aircraft a squadron may buy.
 
 ### Predefined squadrons
 
@@ -115,13 +115,11 @@ players:
 
 The country and aircraft fields will be used to match squadrons that are found against the squadrons being used. The country should be spelled exactly as it would be in a faction file. Factions that use Combined Joint Task Forces nations will have access to all squadrons with matching aircraft.
 
-The `role` field is currently non-functional. The `role` field will later be shown in the UI as information for the player.
-
 The `mission_types` field determines which mission types to assign to the squadron. The spelling of each entry in `mission_types` should match the spelling of the mission that is used in the Retribution UI. If the squadron specifies a mission type that the aircraft is not capable of, an error will be emitted in the log and the incompatible mission type will not be used for the squadron.
 
 The `livery` field, if set, will be the livery used by all aircraft of this squadron. Default liveries included in DCS should match the quoted portion of the livery name in https://github.com/pydcs/dcs/blob/master/dcs/planes.py. For example, the name for the HAF 330 Thunder livery for a Greek F-16 is `HAF_ 330_Thunder`
 
-Alternatively, multiple liveries can be defined with the `livery_set` field. The liveries will be selected at random from the provided list.
+Alternatively, multiple liveries can be defined with the `livery_set` field. Liveries are picked by random round-robin: each is used once, in random order, before any repeats.
 ```yaml
 livery_set:
   - VF-41 Black Aces AJ100 (1999 Allied Force)
@@ -200,4 +198,3 @@ radio_presets:
     - 306.10
     - 315.00
     - 315.50
-```
