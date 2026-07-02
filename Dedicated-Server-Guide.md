@@ -115,6 +115,6 @@ If in doubt, end the mission on the server (running another mission is enough ; 
 
 Then download the `state.json` file on the mission computer, and enter it in dcs-retribution, using the "Manually Submit [Advanced users]" button :
 
-![](https://i.imgur.com/Izml39p.jpg)
+<img width="679" height="602" alt="Screenshot 2026-07-01 223824" src="https://github.com/user-attachments/assets/e563b0a2-a1b2-41f4-936d-abfa32a2b79b" />
 
 If the "Waiting for mission completion" window is not visible anymore (you may have closed it, or the program), click the "Take off" button again to bring it back. **Note:** clicking "Take off" regenerates the mission and opens a fresh waiting window — it does not merely re-open the previous one. Since you are submitting an existing `state.json` from the server rather than flying the regenerated mission, just use the new waiting window's "Manually Submit [Advanced users]" button to load your downloaded state file.
