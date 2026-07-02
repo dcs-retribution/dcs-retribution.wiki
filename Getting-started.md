@@ -106,7 +106,8 @@ Generator settings:
 
 Mod settings:
 * If you want any of these mods considered during your campaign generators, please select accordingly
-* You are required to have the selected mods already installed and operational prior to DCS Retribution campaign generation
+* You are required to have the selected mods already installed and operational prior to DCS Retribution campaign generation. Retribution does not bundle these mods and will not download them for you.
+* Even with a mod installed and selected here, its units only appear if the **factions** you chose actually include them — otherwise Retribution generates no missions using them.
 
 ---
 ### Campaign options
@@ -124,7 +125,7 @@ The player assists section enables automatic management of repairs and purchases
 
 The DCS Supercarrier option also lives on this page (and can be changed later in the in-game settings). For a full run-down of all the settings possible here, see [Settings](Settings).
 
-Also note, you can load previously saved settings configurations if you have exported them from other games. 
+Also note, you can load previously saved settings configurations if you have exported them from other games.
 
 ---
 ### Conclusion
