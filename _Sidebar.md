@@ -7,7 +7,6 @@
 3. [Turn Zero](Turn-Zero)
 4. [First operation](First-operation)
 5. [Setting up a custom Strike mission](Setting-up-a-custom-Strike-mission)
-6. [Campaign "Battle of Abu Dhabi" Play Through Tutorial](Campaign-Battle-of-Abu-Dhabi-Play-Through)
 
 ## Manual
 
