@@ -19,4 +19,17 @@ Settings › **LUA Plugins** — enable or disable the Lua scripts injected into
 | Skynet IADS | [Integrated Air Defence System](https://github.com/walder/Skynet-IADS) linking SAMs into a coordinated network | On | [Configure](Plugin-Options#skynet-iads) |
 | Splash Damage 3.4.2 | Adds realistic area splash damage to unguided munitions | Off | [Configure](Plugin-Options#splash-damage-342) |
 
+### Why enable Skynet IADS?
+
+Skynet IADS is on by default, and it's worth understanding what it fixes. Out of the box, DCS SAMs behave crudely: their radars are active all the time, and they launch the instant any aircraft edges into their maximum range. That makes them easy to detect and to defeat by "cheesing" — poking in and out of the range ring until the site exhausts its missiles.
+
+Skynet greatly improves SAM behaviour in several ways:
+
+- **IADS networking** — links radars, EWRs, and other sensors so the network shares track information rather than each site fighting blind.
+- **Radar discipline** — radars stay dark until a target is actually in range, and go dark again when they detect an anti-radiation missile inbound, so HARMs can genuinely *suppress* a site.
+- **Smarter engagement** — missiles hold fire until a shot has a reasonable probability of connecting, instead of firing at maximum range.
+- **Performance** — active radars are a major resource cost, so keeping them dark also improves mission performance.
+
+The trade-off is that Skynet's linked, disciplined SAMs are meant as a coordination challenge for larger multiplayer groups; if you fly solo or in a small group alongside AI SEAD, be aware it changes how (and how well) AI SEAD aircraft do their job. See [Plugin Options › Skynet IADS](Plugin-Options#skynet-iads) for the configurable knobs.
+
 See [Lua Plugins](Lua-Plugins) for how the plugin system works, the `plugin.json` schema, and adding third-party plugins.
