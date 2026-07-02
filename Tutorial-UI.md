@@ -3,14 +3,14 @@ Now that you have started a new campaign, let's go through the UI to get an unde
 # UI Elements
 ## Overview
 
-![Overview-numbered](https://user-images.githubusercontent.com/67376231/141204221-fb9ed33d-9eb9-413e-bdd8-47fd88676be3.png)
+<img width="1741" height="925" alt="main-screen" src="https://github.com/user-attachments/assets/cce65204-8b60-4b6d-b2ec-750198e92b1d" />
 
 *use browser zoom function to see all details on the picture above*
 
 ---
 ### 1 - Toolbar
 
-![Toolbar](https://user-images.githubusercontent.com/67376231/141199508-8c5bc375-8ba9-47f1-ab08-7f17cd471cd1.png)
+<img width="429" height="70" alt="toolbar" src="https://github.com/user-attachments/assets/208cac6b-aa83-4ebe-bbee-dc8f1d84ba24" />
 
 Buttons from left to right
 - *New Game* - starts the process of a new campaign as described in the [Getting Started](Getting-Started) guide.
@@ -63,7 +63,7 @@ Lets you ...
 
 #### Mission dialogue
 
-![Mission dialogue](https://user-images.githubusercontent.com/67376231/141202987-6a9c4746-e6f8-4d7c-bfc8-b274cfc5ed1e.png)
+<img width="679" height="602" alt="waiting-completion" src="https://github.com/user-attachments/assets/acf71583-d1d0-4aeb-9d71-59ec06cd9fe6" />
 
 *Read the information given in this dialogue carefully!*
 
@@ -81,7 +81,7 @@ Here you can edit/remove packages and flights of various types. With a package s
 ---
 ### 6 - Map & Overlays
 
-![Map and Overlays](https://user-images.githubusercontent.com/67376231/141206019-417edc37-cac3-4d1d-8c7a-39f833e8d593.png)
+<img width="1023" height="593" alt="map-screen" src="https://github.com/user-attachments/assets/3b095f2a-ed1f-409c-9245-9bf0c38906c9" />
 
 Here you can see the campaign map with the following elements
 - A - *Ruler* - measure distances, similar to the DCS F10 map feature
@@ -95,8 +95,7 @@ Here you can see the campaign map with the following elements
 
 #### Overlays
 
-![tut13_overlays](https://user-images.githubusercontent.com/67376231/141213357-c262413a-5a03-4942-8130-c9319294978f.png)
-
+<img width="231" height="562" alt="view-filter" src="https://github.com/user-attachments/assets/ab759c01-517d-47b1-af31-7226cb9a5b94" />
 
 ---
 ### 7 - Info panel
