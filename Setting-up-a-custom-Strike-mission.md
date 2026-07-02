@@ -1,5 +1,3 @@
-Note that the images on this page are from an earlier version of the app and can look quite different from the current Retribution UI. The written steps may also differ from the current workflow in places — treat this page as a general guide rather than a literal click-by-click walkthrough.
-
 ## Determining a target :
 
 The first step is to find a target to Strike.
@@ -13,17 +11,17 @@ There are multiple kinds of buildings and air defenses sites.
 
 Choosing a building :
 
-Before you choose a building to destroy, you should know that some of them are more valuable to the enemy. The more building the enemy has, the more reinforcement he'll receive.
+Before you choose a building to destroy, you should know that some of them are more valuable to the enemy. The more buildings the enemy has, the more reinforcement they'll receive.
 
 The buildings that contribute most to the enemy war effort are oil facilities ("Oil") and oil derricks ("Derrick"), with factories ("Factory") a more modest earner. A "FARP" contributes only a little, and a "FOB" contributes nothing at all to the enemy budget.
 
-So let's target the oil station near Sukhumi :
+So let's target the oil station near Sukhumi:
 
 ![](https://imgur.com/Z0bNIHQ.png)
 
 You can hover over the icon with the mouse to get the Building tactical identifier, here it is "JAGUAR"
 
-Now, **right-click the target building on the map** to open the strike mission planning dialogue, and choose departure from the nearby aircraft carrier :
+Now, **right-click the target building on the map** to open the strike mission planning dialogue, and choose departure from the nearby aircraft carrier:
 
 ![](https://imgur.com/gdSgLx8.png)
 
@@ -35,7 +33,7 @@ So your flight has been created and will appear on the flight list. Add a client
 
 ![](https://imgur.com/Nd3NQ8R.png)
 
-In waypoints tab, click on add waypoint :
+In waypoints tab, click on add waypoint:
 
 ![](https://imgur.com/jQ2K7Vx.png)
 
