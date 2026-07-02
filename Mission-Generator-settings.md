@@ -245,6 +245,8 @@ Turns the combat landing flag on in the AI landing waypoint task. Affects how AI
 
 Sets the target duration for generated missions. The mission planner uses this value when scheduling flights and calculating the number of support aircraft (AWACS, tankers, BARCAP) required.
 
+This value only bounds AI *planning* — neither side (nor your own flights, if you let the AI plan them) schedules anything past it. You can still fly a mission longer than this, but expect it to feel empty toward the end: enemy CAPs may no longer be on station and overall activity drops off. You can also end a mission at any time, with the caveat that AI flights which hadn't finished their tasks won't have completed them.
+
 ---
 
 ### Maximum frontline width (km)
