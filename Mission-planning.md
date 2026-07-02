@@ -22,6 +22,8 @@ To prevent player flights from being delayed, use the "Player flights ignore TOT
 
 When planning a mission, if you do not care specifically when the package reaches the target but instead want to plan the mission to begin as soon as possible, tick the "ASAP" checkbox in the package dialog.
 
+**Flying to the plan.** However you spawn in, keeping the mission's timing is up to you, and timing matters. If you spawn early, use the extra time to set up and look around before rolling for takeoff — and expect to orbit the HOLD waypoint longer to meet your published departure time. If you take off late or get delayed, you may need to speed up or skip the hold to catch your timings back up.
+
 ## Rendezvous planning
 
 Some task types will rendezvous with the rest of the package before proceeding to the mission area. This is typically the case for strike/DEAD flights and their escorts. For these task types, additional waypoints will be added to the flight plan:
@@ -31,6 +33,19 @@ A hold point will be added after the ascent point. Climb to altitude and orbit u
 A join point is added after the hold point. At this point the flights will rendezvous with the rest of the package and head toward their target. The TOT of this waypoint is set the same for each flight.
 
 A split point is added after the egress point. This is where flights will split off from each other to head to RTB.
+
+### Standard flight-plan waypoints
+
+A typical package flight plan runs through the following named waypoints, in order:
+
+- **HOLD** — orbit here until the whole package is assembled. The kneeboard flight plan publishes the *departure time*: when to leave HOLD and head for JOIN.
+- **JOIN** — the package coalesces into formation and pushes toward the ingress point.
+- **INGRESS** — the final push-off point toward the target.
+- **TARGET** — the package objective.
+- **EGRESS** — the exit leg after the target.
+- **SPLIT** — where flights break off from each other to RTB.
+
+On the campaign map, each waypoint shows as a pin with the altitude and time the flight is expected to hit it. This same route, with its waypoint times, is available on the kneeboard inside the DCS cockpit.
 
 ## Flight Planner Automation
 
@@ -156,6 +171,10 @@ A package refueling tanker is assigned to a specific package to provide air-to-a
 A recovery tanker is a carrier-based tanker flight that orbits near the carrier to support aircraft recovering aboard. It is planned as its own flight type within a package and is distinct from the theater tanker.
 
 ## Editing packages and flights
+
+### Editing a route on the map
+
+You can reshape a flight's route directly on the campaign map by clicking and dragging its waypoint pins — not just player flights, but *any* flight, friendly or AI. Retribution automatically recalculates each waypoint's timing to still meet the flight's fragged TOT. Because you can zoom the map in far enough to read the terrain, this is useful for routing flights through valleys and behind ridgelines to mask them from SAMs, enemy radars, and AAA.
 
 ### Auto-Create package
 
