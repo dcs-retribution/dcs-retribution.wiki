@@ -41,6 +41,8 @@ Default: `50`. Range: 0–100.
 **Restrict weapons by date (WIP)** — Restricts weapon availability based on the campaign date. Data is extremely incomplete so does not affect all weapons.
 Default: `Off`. Note: this feature is marked as a work-in-progress; coverage is partial and many weapons are unaffected.
 
+The date this checks against comes from the **Time Period** you pick in the New Game wizard, which has *two* separate effects: the season (Spring/Summer/Fall/Winter) sets the map's season textures, while the year is what this option keys off. With it enabled, all flights on both sides are limited to ordnance in service by that year — e.g. a Cold War–era year removes AIM-120s, JDAMs/JSOWs, and other later weapons. Leaving this off ignores the year entirely (the season textures still apply).
+
 **Apply target-based weapon settings to player loadouts** — When enabled, applies target-specific weapon settings from weapon configurations to player-controlled aircraft. AI aircraft always receive target-based settings. This includes settings for degraded loadouts.
 Default: `On`.
 
