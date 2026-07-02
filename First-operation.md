@@ -59,7 +59,7 @@ If the window does not appear, check the log for error messages. If you launched
 
 ## Launching the mission
 
-Launch DCS World, load the mission via the Mission interface, or Mission Editor. Select the `retribution_nextturn.miz` file that should have been generated in the default mission folder. 
+Launch DCS World, load the mission via the Mission interface, or Mission Editor. Select the `retribution_nextturn.miz` file that should have been generated in the default mission folder.
 
 <img width="1309" height="812" alt="mission-picker" src="https://github.com/user-attachments/assets/ccb4b713-0fb5-49f8-8642-e3bb01c0b108" />
 
@@ -83,7 +83,7 @@ This was a BARCAP mission, so follow your flight plan to the mission location an
 
 ## Submitting mission results
 
-Once you exit the mission in DCS World, in DCS Retribution a mission result window will appear, click on Accept results and then OK to proceed to next turn. If DCS hasn't updated the state.json to signify the mission has ended (which does happen occasionally), Retribution won't know to show the Accept Results button. However, this isn't really a problem as you can click on the "Manually Submit [Advanced users]" button, then select the state.json file (it should be within the Retribution folder by default).
+Once you exit the mission in DCS World, in DCS Retribution a mission result window will appear, click on Accept results and then OK to proceed to next turn. If DCS is still running, you may need to Alt-Tab back to the Retribution window to see this dialog. If DCS hasn't updated the state.json to signify the mission has ended (which does happen occasionally), Retribution won't know to show the Accept Results button. However, this isn't really a problem as you can click on the "Manually Submit [Advanced users]" button, then select the state.json file (it should be within the Retribution folder by default).
 
 <img width="679" height="602" alt="mission-completion" src="https://github.com/user-attachments/assets/737b6c8d-baec-4826-b71a-fa5859b36574" />
 
@@ -91,6 +91,6 @@ Then click on Okay
 
 <img width="679" height="508" alt="debriefing" src="https://github.com/user-attachments/assets/e43ddfb4-c859-4046-8a4c-3ed5d01bd244" />
 
-Depending on your results, the frontline will progress in your favor or not. 
+Depending on your results, the frontline will progress in your favor or not.
 
 Now repeat until the end of the war! Have fun playing DCS Retribution!
