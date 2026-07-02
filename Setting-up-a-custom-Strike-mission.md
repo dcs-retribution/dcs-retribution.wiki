@@ -2,54 +2,36 @@
 
 The first step is to find a target to Strike.
 
-Here is our campaign for instance :
+Here is our campaign for instance:
 
-![](https://imgur.com/J8nSJfi.png)
+<img width="1143" height="634" alt="strike-map" src="https://github.com/user-attachments/assets/ad88e816-976f-4183-aee6-588f0b5be1ff" />
 
 As you know, the small red square icons are enemy buildings or air defenses.
 There are multiple kinds of buildings and air defenses sites.
 
-Choosing a building :
+Choosing a building:
 
 Before you choose a building to destroy, you should know that some of them are more valuable to the enemy. The more buildings the enemy has, the more reinforcement they'll receive.
 
 The buildings that contribute most to the enemy war effort are oil facilities ("Oil") and oil derricks ("Derrick"), with factories ("Factory") a more modest earner. A "FARP" contributes only a little, and a "FOB" contributes nothing at all to the enemy budget.
 
-So let's target the oil station near Sukhumi:
+Let's target the warehouse near Kutaisi
 
-![](https://imgur.com/Z0bNIHQ.png)
+<img width="260" height="221" alt="choosing-target" src="https://github.com/user-attachments/assets/b60a4dc1-21b7-4898-b8ab-16eed864c519" />
 
-You can hover over the icon with the mouse to get the Building tactical identifier, here it is "JAGUAR"
+You can hover over the icon with the mouse to get the Building tactical identifier, here it is "OTTER"
 
-Now, **right-click the target building on the map** to open the strike mission planning dialogue, and choose departure from the nearby aircraft carrier:
+Now, **right-click the target building on the map** to open the Mission Package dialog:
 
-![](https://imgur.com/gdSgLx8.png)
+<img width="1002" height="472" alt="create-package" src="https://github.com/user-attachments/assets/def985f8-327d-41ef-b902-09b7004c504c" />
 
-Click on Add flight, and add a two-aircraft STRIKE flight. I'll use F/A-18C in this example.
+Click on Add flight, and add a STRIKE flight. Check the "Player" button next to a pilot to ensure you have a client slot to fly from.
 
-![](https://imgur.com/ceYRiQx.png)
+<img width="479" height="590" alt="add-flight" src="https://github.com/user-attachments/assets/6811e189-7ac4-44f1-b962-d1ddc99efaf6" />
 
-So your flight has been created and will appear on the flight list. Add a client slot for you and head for the "Waypoints" tab in the mission planner, with your flight selected.
+Click on Create, and see your flight planned with waypoints automatically. 
 
-![](https://imgur.com/Nd3NQ8R.png)
-
-In waypoints tab, click on add waypoint:
-
-![](https://imgur.com/jQ2K7Vx.png)
-
-In the selection box, type in "JAGUAR", the name of the objective we want to strike. The matching entries are listed in the format `[JAGUAR] : <building name> #<index>` (one per building at that objective); pick the first one.
-
-![](https://imgur.com/DwlAyyj.png)
-
-Keep the "Include all objects from the same location :" checkbox checked. Then click on Add
-
-![](https://imgur.com/noPWGUw.png)
-
-This will have created a waypoint in your flight plan for each enemy building located at objective "JAGUAR" :
-
-![](https://imgur.com/0ugaKSd.png)
-
-Then click on take off to start DCS, and let's drop a GBU-38 on each waypoint!
+Then click on take off to start DCS, and let's drop a GBU-38 on the targets!
 
 ![](https://imgur.com/ip1cqIo.png)
 
