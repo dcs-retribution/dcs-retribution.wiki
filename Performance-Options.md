@@ -20,7 +20,7 @@ Culling exclusion zones can be displayed on the map using the "Culling exclusion
 
 The starting budget and income multiplier not only affects the difficulty of your campaign but it can have a dramatic impact on performance in your campaign. If you are finding that the default values are causing too much of a burden on your campaign, try adjusting them down. If you already see a negative performance impact in your first turn flying a mission, try lowering the starting budget and re-generating the campaign. As a rough guide, keep the maximum aircraft under 150 per side.
 
-The starting budget and income multiplier is set during the initial campaign generation. During the campaign, you can still adjust both your and the enemy's income multiplier in the settings menu.
+The starting budget and income multiplier is set during the initial campaign generation. During the campaign, you can still adjust both your and the enemy's income multiplier in the [Difficulty settings menu](Difficulty-settings#ai-difficulty).
 
 
 # Miscellaneous Performance Options
