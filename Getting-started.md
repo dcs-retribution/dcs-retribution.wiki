@@ -64,12 +64,12 @@ In the top left corner, click on **File** --> **New Game** to start the new camp
 
 Click on next to start campaign configuration
 
-FIXME
+![New game wizard](https://user-images.githubusercontent.com/67376231/140951605-5f377f3f-055d-4636-91e5-f63daa6066aa.png)
 
 ---
 ### Theater configuration
 
-Choose your campaign/map and start date. Stay away from the very performance heavy campaigns like Black Sea (which is marked as 3/3 for performance) for now. As an example, Operation Vectron's Claw is a Caucasus campaign that runs pretty well and allows both carrier ops and land bases. Note that the picture below is of a very old build from years ago, hence the low number of campaigns available. Retribution has many more campaigns available at this point.
+Choose your campaign/map and start date. Be aware of campaigns listing heavy performance impact, as they may need more tweaking of [Performance Options](Performance-Options).
 
 <img width="1554" height="869" alt="new-game-wizard" src="https://github.com/user-attachments/assets/2015fae7-7734-4f02-9e51-51a19595a11c" />
 
