@@ -4,9 +4,7 @@ Given the wide amount of differences between systems, it will take some trial an
 
 # Distant Unit Culling
 
-Enabling "Culling of distant units" in the Mission Generator settings can improve performance by removing some distant units from the generated mission. One could potentially turn on culling for the first turn (where performance will likely be the worst) and then reduce the distance or disable it entirely for subsequent turns.
-
-![Picture of culling options](https://i.imgur.com/sDfpF5f.jpg)
+Enabling "Culling of distant units" in the [Mission Generator settings](Mission-Generator-settings#performance) can improve performance by removing some distant units from the generated mission. One could potentially turn on culling for the first turn (where performance will likely be the worst) and then reduce the distance or disable it entirely for subsequent turns.
 
 Distant unit culling removes all ground units (including buildings) that are beyond the set range from any culling exclusion zone. These culling exclusion zones are placed:
 
@@ -22,13 +20,8 @@ Culling exclusion zones can be displayed on the map using the "Culling exclusion
 
 The starting budget and income multiplier not only affects the difficulty of your campaign but it can have a dramatic impact on performance in your campaign. If you are finding that the default values are causing too much of a burden on your campaign, try adjusting them down. If you already see a negative performance impact in your first turn flying a mission, try lowering the starting budget and re-generating the campaign. As a rough guide, keep the maximum aircraft under 150 per side.
 
-The starting budget and income multiplier is set during the initial campaign generation:
+The starting budget and income multiplier is set during the initial campaign generation. During the campaign, you can still adjust both your and the enemy's income multiplier in the settings menu.
 
-![](https://imgur.com/alzVngc.jpg)
-
-During the campaign, you can still adjust both your and the enemy's income multiplier in the settings menu:
-
-![](https://imgur.com/GYMTsYU.jpg)
 
 # Miscellaneous Performance Options
 
