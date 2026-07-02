@@ -492,4 +492,4 @@ Enhanced weapon damage and explosion model. Supersedes Splash Damage 2.x. Adds w
 
 ---
 
-See also: [Plugins](Plugins) — enable/disable plugins | [Lua Plugins](Lua-Plugins) — plugin system internals, plugin.json reference, and third-party plugins.
+See also: [Plugins](Plugins) — enable/disable plugins | [Adding Lua Plugins](Addng-Lua-Plugins) — plugin system internals, plugin.json reference, and third-party plugins.
