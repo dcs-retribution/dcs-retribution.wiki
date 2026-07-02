@@ -21,7 +21,7 @@ By default player pilots cannot be killed. This can be toggled in the difficulty
 
 Preference of player pilots during automatic mission planning is selectable as an option in the settings menu.
 
-![image](https://user-images.githubusercontent.com/315852/119912025-6aabf100-bf0f-11eb-8a81-8fe88149f696.png)
+<img width="909" height="321" alt="player planning preference" src="https://github.com/user-attachments/assets/3609d9b2-b9a7-4368-9314-1ebcaf3b8418" />
 
 The options are:
 
