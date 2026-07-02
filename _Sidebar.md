@@ -74,7 +74,7 @@
 
 [Layouts](https://github.com/dcs-retribution/dcs-retribution/blob/dev/docs/modding/layouts.rst)
 
-[Lua Plugins](Lua-Plugins)
+[Adding Lua Plugins](Adding-Lua-Plugins)
 
 [Custom Loadouts](Custom-Loadouts)
 
