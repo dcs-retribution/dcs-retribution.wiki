@@ -32,4 +32,4 @@ Skynet greatly improves SAM behaviour in several ways:
 
 The trade-off is that Skynet's linked, disciplined SAMs are meant as a coordination challenge for larger multiplayer groups; if you fly solo or in a small group alongside AI SEAD, be aware it changes how (and how well) AI SEAD aircraft do their job. See [Plugin Options › Skynet IADS](Plugin-Options#skynet-iads) for the configurable knobs.
 
-See [Lua Plugins](Lua-Plugins) for how the plugin system works, the `plugin.json` schema, and adding third-party plugins.
+See [Adding-Lua Plugins](Adding-Lua-Plugins) for how the plugin system works, the `plugin.json` schema, and adding third-party plugins.
