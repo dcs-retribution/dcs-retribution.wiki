@@ -219,25 +219,6 @@ variants:
   "[CH] KrAZ-6322 Truck": {}
 ```
 
-### DCS Liberation 6 (info retained for archival purposes only)
-
-Please note, that this is no longer required in DCS Retribution, as the capability list has been replaced by the task weights, detailed above. These instructions are only retained for DCS Liberation version 6 reference purposes.
-
-Open [ai_flight_planner_db.py](https://github.com/dcs-retribution/dcs-retribution/blob/179850cdb6011dc897227cf25ebebf32168443ba/game/ato/ai_flight_planner_db.py)
-
-Add your plane to the lists it needs to be in, so DCS Liberation is aware of its capabilities. **These lists are in priority order**:
-
-**Example:**
-
-```python
-CAP_CAPABLE = [
-#   ....
-    Su_57,
-    F_22A,
-#   ....
-]
-```
-
 ## Step 5: Create default payload and inject custom weapons
 
 See [Custom Loadouts](Custom-Loadouts)
