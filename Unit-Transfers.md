@@ -2,11 +2,11 @@
 
 Squadrons can be transferred through the Air Wing pane by double-clicking on a squadron. You will have to transfer the squadron itself, not individual aircraft.
 
-![](https://i.imgur.com/a4KU76h.jpg)
+<img width="1002" height="573" alt="Air Wing" src="https://github.com/user-attachments/assets/91689b30-5686-4cb7-9645-5f6c4051ba58" />
 
 The transfer destination can then be selected from the pulldown menu at the bottom of the pane.
 
-![](https://i.imgur.com/1fX0Lef.jpg)
+<img width="1011" height="780" alt="Squadron" src="https://github.com/user-attachments/assets/df916901-4479-4da4-bced-2593c8ee43af" />
 
 # Transferring Ground Units
 
