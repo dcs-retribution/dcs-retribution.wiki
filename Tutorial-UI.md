@@ -92,6 +92,8 @@ Here you can see the campaign map with the following elements
 - Hovering a SAM threat or detection ring highlights its emitter, and hovering an emitter highlights its ring.
 - Hovering a friendly flight's route line highlights it in yellow; clicking the line selects that package in the ATO sidebar.
 - This highlighting behaviour can be toggled from the map layer control.
+- **Right-clicking a non–control-point icon** (a SAM, vehicle group, etc.) shows details about that group's composition.
+- **Naval control points** (aircraft and helicopter carriers) can be repositioned: right-click and drag the ship's icon. A semi-transparent icon connected by a line shows the future station, which takes effect next turn. During a mission carriers steam into the wind and relocate to the designated position between missions.
 
 #### Overlays
 
@@ -190,3 +192,11 @@ In the example above, you can see the friendly FOB in dark blue, surrounded by S
 The orange bar indicates a frontline. A campaign can have multiple frontlines, depending on the campaign setup.
 
 You can **right** click on a frontline to open the mission planning dialogue.
+
+**Campaign axis colours.** A thick line — the *campaign axis* — connects all the control points of the campaign, both yours and the enemy's, and shows where the fighting advances or retreats. Its segments are colour-coded:
+
+- **Dark red** — a segment under enemy control.
+- **Salmon** — the segment currently being fought over (the active front).
+- **Orange bar** — the front line itself, the current FEBA.
+
+As your missions succeed the front line advances down the axis toward the next enemy control point; capture it and that segment turns blue while the next one down turns salmon. If the enemy prevails, the front line retreats back up the axis instead.
