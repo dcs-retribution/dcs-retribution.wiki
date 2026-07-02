@@ -18,7 +18,7 @@ Stable releases get outdated very quickly. Unless the current release build is p
 
 First launch splash screen
 
-![DCS Retribution first launch screenshot](https://user-images.githubusercontent.com/67376231/140951014-5dab4087-35e5-404e-a4e5-007db927bdb6.png)
+<img width="1504" height="925" alt="splash" src="https://github.com/user-attachments/assets/42331733-1240-43b0-9312-f296756359fe" />
 
 **Important Note before you launch DCS Retribution :**
 
@@ -57,21 +57,21 @@ The **File → Preferences** window is where you set the paths and app-level opt
 
 In the top left corner, click on **File** --> **New Game** to start the new campaign wizard.
 
-![New Game screenshot](https://user-images.githubusercontent.com/67376231/140951212-056c6ff1-21f0-47f8-8846-d3698c4af6c6.png)
+<img width="405" height="257" alt="new-game" src="https://github.com/user-attachments/assets/1aa1f40f-adf0-4a62-b686-a9e5e14ed4fd" />
 
 ---
 ### Introduction
 
 Click on next to start campaign configuration
 
-![New game wizard](https://user-images.githubusercontent.com/67376231/140951605-5f377f3f-055d-4636-91e5-f63daa6066aa.png)
+FIXME
 
 ---
 ### Theater configuration
 
 Choose your campaign/map and start date. Stay away from the very performance heavy campaigns like Black Sea (which is marked as 3/3 for performance) for now. As an example, Operation Vectron's Claw is a Caucasus campaign that runs pretty well and allows both carrier ops and land bases. Note that the picture below is of a very old build from years ago, hence the low number of campaigns available. Retribution has many more campaigns available at this point.
 
-![Theater configuration](https://user-images.githubusercontent.com/67376231/140952505-bc3dbcc3-2cea-4cf9-b5a2-9fbd9c583c7a.png)
+<img width="1554" height="869" alt="new-game-wizard" src="https://github.com/user-attachments/assets/2015fae7-7734-4f02-9e51-51a19595a11c" />
 
 1. Choose your campaign (implies the DCS map)
 2. Campaign author & remarks
@@ -84,14 +84,14 @@ Choose your campaign/map and start date. Stay away from the very performance hea
 
 You can use the default factions shown (what the author intended) or choose your Player Faction and Enemy Faction. Note that the list of available aircraft is what's available for the campaign designer and not necessarily what will be available in the campaign.
 
-![Faction selection](https://user-images.githubusercontent.com/67376231/140954024-397020b8-ce3f-4c67-b99b-6b71da71f205.png)
+<img width="1554" height="942" alt="faction-selection" src="https://github.com/user-attachments/assets/443bd72e-b301-4549-af35-556e748755e3" />
 
 ---
 ### Generator options
 
 Select any additional generation options you'd like to use.
 
-![Generator options](https://user-images.githubusercontent.com/67376231/140954756-830238ea-cbcd-48f9-bb69-3014612a211e.png)
+<img width="1673" height="964" alt="generator-options" src="https://github.com/user-attachments/assets/7a486936-7be3-483f-9328-0888798d6bdd" />
 
 Generator settings:
 - *No Aircraft Carriers* - select if you don't want any CVNs in your campaign, even if the faction you selected has them available
@@ -111,27 +111,20 @@ Mod settings:
 ---
 ### Campaign options
 
-(This wizard page is titled **Campaign options** in Retribution. Note that the starting budgets are set on the previous *Generator settings* page, not here.)
 
-![Campaign options](https://user-images.githubusercontent.com/67376231/140956004-d4967da9-66ea-454f-a2ef-4e34eaf7d08f.png)
+<img width="1673" height="964" alt="campaign-options" src="https://github.com/user-attachments/assets/e112c7c4-1c74-4c98-b03f-815a0a231296" />
 
 Economy options:
 - *Player income multiplier* - defines the multiplier of the player per-round income which depends on the type and number of [objectives](Custom-Campaigns#objective-locations) held
 - *Enemy income multiplier* - defines the multiplier of the enemies per-round income which depends on the type and number of [objectives](Custom-Campaigns#objective-locations) held
 
-The DCS Supercarrier option also lives on this page (and can be changed later in the in-game settings).
-
-Player assists:
-- *Automate runway repairs* - system will automatically repair player owned, destroyed runways if enough budget is available
-- *Automate front-line purchases* - system will automatically buy front-line ground units
-- *Automate aircraft purchases* - system will automatically buy aircraft
-
-*The system currently will spend 50% on aircraft and 50% on ground unit purchases*
-
-
 Adjust difficulty and economy options as desired. A greater budget and income multiplier for the enemy will increase campaign difficulty. Note that more purchasing power can result in the campaign becoming busier as more units such as aircraft and vehicles appear during play. If this affects FPS, try reducing the income multipliers.
 
-The player assists section enables automatic management of repairs and purchases so the player can focus on other aspects of the campaign. These options can be toggled later in the game settings. These options are described in detail in [the manual](Auto-purchase-options).
+The player assists section enables automatic management of repairs and purchases so the player can focus on other aspects of the campaign. These options can be toggled later in the game settings. These options are described in detail in [Settings](Settings).
+
+The DCS Supercarrier option also lives on this page (and can be changed later in the in-game settings). For a full run-down of all the settings possible here, see [Settings](Settings).
+
+Also note, you can load previously saved settings configurations if you have exported them from other games. 
 
 ---
 ### Conclusion
@@ -141,7 +134,7 @@ The player assists section enables automatic management of repairs and purchases
 ---
 ### Air Wing Configuration aka Squadrons
 
-![Squadrons](https://user-images.githubusercontent.com/67376231/140958086-897dab55-f9e7-43a7-87fe-703afa32bf9e.png)
+<img width="1187" height="800" alt="air-wing-config" src="https://github.com/user-attachments/assets/cae6435f-6dbf-4099-b101-b52bac2e9e2b" />
 
 The list of available squadrons is affected by the following factors:
 * Campaign configuration, done by the campaign author
@@ -154,6 +147,6 @@ See [Air wing configuration](Air-Wing-Configuration) for more details.
 
 If you are happy with your choices, close the squadrons window and trigger the campaign generation.
 
-![Screenshot of generated campaign](https://user-images.githubusercontent.com/67376231/140958913-4c35cb4c-4b1f-4b39-9d2d-918d2d3bafcf.png)
+<img width="1651" height="925" alt="campaign-created" src="https://github.com/user-attachments/assets/002efb04-a7be-4785-9bc2-e0fdfdd4f405" />
 
 Voila! Your campaign has been generated! We recommend you save your game at this point.
