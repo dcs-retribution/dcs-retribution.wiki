@@ -355,9 +355,12 @@ A FOB a a capturable point that can spawn ground units but not aircraft.
 
 _pro tip: 300ft spacing between the invisible FARP pads recommended_
 
-![Heliport](https://user-images.githubusercontent.com/67376231/141648488-ed3c33a3-7025-4d92-8b0b-86e0813be3aa.png)
+![Heliport](https://user-images.githubusercontent.com/67376231/141648
+<img width="1026" height="974" alt="Screenshot 2026-07-01 221240" src="https://github.com/user-attachments/assets/287ce7bb-2ebe-4c6f-bc9e-60acac5e9ebd" />
 
-![FARP](https://user-images.githubusercontent.com/67376231/141648316-e39b3bc9-b943-47c5-a345-1cf4db05fde2.png)
+488-ed3c33a3-7025-4d92-8b0b-86e0813be3aa.png)
+
+![FARP](https://user-images.githubusercontent.com/67376231/141648316-e39b3bc9-b943-47c5-a345-1
 
 The group name of the unit is used to name the FOB.
 
