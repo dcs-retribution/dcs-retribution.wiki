@@ -1,21 +1,23 @@
 This tutorial picks up where the [Turn Zero](Turn-Zero) setup guide leaves off: you've generated your campaign and advanced to turn 1, the first turn on which you fly. Now that you're on turn 1, you should see some messages about reinforcements and mission planning in the info panel at the bottom of the screen:
 
-![Info panel](https://user-images.githubusercontent.com/315852/102669213-d741e900-4142-11eb-83d3-858e62643fec.png)
+<img width="703" height="130" alt="info-panel" src="https://github.com/user-attachments/assets/11fb32e7-efc7-4938-8e85-44dd60925ef7" />
 
 ## War on the ground
 
 The goal of the campaign is to capture all the enemy control points. To do so, you will need to:
 
-* Help your ground units progress to the enemy bases.
+* Help your ground units progress to and capture the enemy bases.
 * Destroy enemy aircraft.
 * Destroy enemy buildings (they provide the enemy with income).
 * Destroy enemy air defenses.
+* Airlift ground units to assault unprotected control points.
 
-On the map, you can see that the frontline between Gudauta and Sochi Adler is active.
 
-![Gudata/Sochi front line](https://user-images.githubusercontent.com/315852/102669351-3273db80-4143-11eb-9181-b6e7c21f8828.png)
+On the map, you can see that the frontline between Ghazni Heliport and FOB Langman is active.
 
-Ground units purchased at Gudauta will be positioned along this front line. By default, front-line stances are managed automatically by the AI (the "Automatically manage front line stances" HQ automation setting is on by default), so your units will advance or hold based on the balance of forces without any input from you. If you want to drive stances yourself — for example, to deliberately push toward Sochi — disable that setting and set the stance manually in the Ground Forces HQ (discussed in the previous tutorial).
+<img width="550" height="506" alt="front-line" src="https://github.com/user-attachments/assets/e88cc4b6-707e-4dc0-a206-ca0b3ce3447c" />
+
+Ground units purchased at Ghazni will be positioned along this front line. By default, front-line stances are managed automatically by the AI (the "Automatically manage front line stances" HQ automation setting is on by default), so your units will advance or hold based on the balance of forces without any input from you. If you want to drive stances yourself — for example, to deliberately push toward FOB Langman — disable that setting and set the stance manually in the Ground Forces HQ (discussed in the previous tutorial).
 
 ![Front line stance selection](https://user-images.githubusercontent.com/315852/102669440-6c44e200-4143-11eb-9c11-c6cc73acb7f0.png)
 
