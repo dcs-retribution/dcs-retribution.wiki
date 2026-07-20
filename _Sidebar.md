@@ -70,6 +70,8 @@
 
 [Custom campaigns](Custom-Campaigns)
 
+[Motorpools](Motorpools)
+
 [Custom factions](Custom-Factions)
 
 [Layouts](https://github.com/dcs-retribution/dcs-retribution/blob/dev/docs/modding/layouts.rst)
