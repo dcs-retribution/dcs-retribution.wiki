@@ -18,7 +18,7 @@ The **Garage A** should be located **outside the control point's 3,000 m capture
 
 Leave clear space around the Garage A, especially along the local +x/+y and −x/−y diagonals (≈50 m+ each way), so parked vehicles and the depot don't collide with each other or neighboring spawns; and keep the whole thing outside the 3,000 m capture radius.
 
-<img width="1800" height="1646" alt="motorpool" src="https://github.com/user-attachments/assets/14ccbf82-c3e5-4428-b774-810b1cbd87cd" />
+<img width="1019" height="1510" alt="motorpool" src="https://github.com/user-attachments/assets/0fc09d74-1590-4b54-877c-fec677149909" />
 
 ### Origin and orientation
 
