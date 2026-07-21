@@ -7,7 +7,7 @@ Motorpools are opt-in. A control point renders one only if the campaign authors 
 ## Authoring a motorpool
 
 Place a **Garage A** fortification static (`Fortification.Garage_A`) in the campaign `.miz`, on the side (`Combined Joint Task Forces Blue` or `Combined Joint Task Forces Red`) that should own it.
-The **Garage A** should be located **outside the control point's 3,000 m capture radius.** See [Capture zone](#capture-zone) below.
+The **Garage A** should be located **outside a 2nm radius from the control point.** See [Capture zone](#capture-zone) below.
 
 * Retribution assigns the static to the **nearest control point** at load and stores it as a preset location.
 * At new-game generation each authored location becomes a motorpool objective, gated on the **Spawn strikeable motorpool reserves** setting (on by default).
@@ -18,11 +18,14 @@ The **Garage A** should be located **outside the control point's 3,000 m capture
 
 Leave clear space around the Garage A, especially along the local +x/+y and −x/−y diagonals (≈50 m+ each way), so parked vehicles and the depot don't collide with each other or neighboring spawns; and keep the whole thing outside the 3,000 m capture radius.
 
-<img width="1019" height="1510" alt="motorpool" src="https://github.com/user-attachments/assets/0fc09d74-1590-4b54-877c-fec677149909" />
+<img width="900" height="620" alt="motorpool-layout" src="https://github.com/user-attachments/assets/ba1ebc97-af00-4607-8955-e494b58f0de1" />
 
 ### Origin and orientation
 
-• The Garage A static's position in the campaign `.miz` is the motorpool's origin (`tgo.position`). The static's heading sets the orientation. At heading 0 the grid is world-axis-aligned; at any other heading the entire layout is rotated clockwise about the origin to follow the garage facing.
+The Garage_A is the motorpool's **anchor**. Its position is used exactly as authored: the
+building is spawned on the marker, not offset away from it. Its heading determines the
+orientation of the building and the vehicle area. Plan the vehicle area in the Garage_A's
+local **+x/+y** direction, leaving clear terrain in front of that corner.
 
 ### Parked-vehicle grid
 
@@ -33,16 +36,13 @@ From `motorpoolpopulator.py`:
 • Filled row-by-row: slot `index` → column = `index % 5`, row = `index // 5`, with `dx = col×12`, `dy = row×12` (both positive). Slot 0 sits exactly on the origin.
 • So the grid grows in local +x / +y from the Garage A. Columns sit at 0, 12, 24, 36, 48 m.
 
-### Where the depot building goes
-
-From `motorpoolgenerator._spawn_depot`:
-
-• The Garage A depot is placed at 50 m in the local −x/−y corner (`_DEPOT_OFFSET_M = 50.0`) — diagonally opposite the +x/+y vehicle grid — then rotated by the garage heading.
-• 50 m is deliberately just past the grid's max reach (48 m), so the depot never overlaps a parked vehicle at any heading. It's inert scenery (bombing it does nothing) and respawns every mission even at zero reserve.
-
 ### Overall footprint
 
-The full site spans from the depot corner (−50 m, −50 m local) to the far corner of the vehicle grid (+48 m, +48 m at max) — roughly a ~100 m × 100 m box at the maximum cap, rotated to the garage heading. At the default cap it's about 100 m on the depot-to-grid diagonal but the vehicle part is only ~48 × 12 m. The layout is recomputed every mission and is ephemeral. If the TGO is performance-culled (`generate()` returns early), nothing renders — not even the depot.
+At the default maximum, the directional vehicle area reaches approximately **310 ft**
+from the anchor along its longest axis (150 ft offset plus about 160 ft of grid reach). Allow
+roughly **300 ft × 300 ft** for the complete motorpool site, including
+building clearance and the vehicle area. Exact occupied space varies with the number of
+vehicles rendered.
 
 ## How a motorpool behaves
 
@@ -58,7 +58,7 @@ A motorpool generates no income and does not replace factories or ammunition dep
 
 ### Capture zone
 
-A control point cannot be taken by ground assault while live motorpool units sit inside its capture radius. If an authored motorpool falls inside the 3,000 m radius, the UI warns at new-game generation and again when the save is loaded. Keep Garage A statics clear of the capture radius.
+A control point cannot be taken by ground assault while live motorpool units sit inside its capture radius (currently 3000m). If an authored motorpool falls inside the a 2nm radius (to make it easy for campaign measurements in the mission editor), the UI warns at new-game generation and again when the save is loaded. Keep Garage A statics clear of the capture radius.
 
 ## How flights interact
 
