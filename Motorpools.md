@@ -19,7 +19,7 @@ The authored Garage A is the motorpool's anchor:
 
 The layout rotates with the building. A heading of 0° points the local grid axes along the map axes; 90°, 180°, and 270° rotate the same layout clockwise. Any intermediate heading works the same way. The diagram shows the four cardinal cases.
 
-<img width="1200" height="1580" alt="motorpool-layout" src="https://github.com/user-attachments/assets/37ef5503-b169-4ddd-babc-cc6abed1421e" />
+<img width="600" height="790" alt="motorpool-layout" src="https://github.com/user-attachments/assets/37ef5503-b169-4ddd-babc-cc6abed1421e" />
 
 ### Capture zone
 
