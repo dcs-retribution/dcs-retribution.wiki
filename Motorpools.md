@@ -4,7 +4,7 @@ Motorpools are opt-in. A control point renders one only when the campaign author
 
 ## Authoring a motorpool
 
-Place a **Garage A** fortification static (`Fortification.Garage_A`) in the campaign `.miz` and set its coalition to the side that should own it. Retribution assigns the location to the nearest control point when the campaign loads.
+Place a **Garage A** fortification static (`Fortification.Garage_A`) in the campaign `.miz` and set its coalition to the side that should own it (i.e. CJTF Blue or CJTF Red). Retribution assigns the location to the nearest control point when the campaign loads.
 
 ### Placement and orientation
 
