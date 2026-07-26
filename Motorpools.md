@@ -25,7 +25,7 @@ The layout rotates with the building. A heading of 0° points the local grid axe
 
 A control point cannot be taken by ground assault while live motorpool units remain inside its capture zone. The gameplay threshold is **3,000 m**, approximately **2 nm** for mission-editor planning.
 
-If an authored motorpool falls inside the capture zone, the UI warns at new-game generation and again when the save is loaded. Keep the Garage A and the complete motorpool site outside the capture zone.
+If an authored motorpool falls inside the capture zone, the UI warns at new-game generation and again when the save is loaded. Keep the Garage A and the complete motorpool site outside the capture zone. The warning **ONLY** checks the Garage A anchor, so authors should also manually ensure that the entire vehicle grid remains outside the capture zone.
 
 ## How a motorpool behaves
 
@@ -42,7 +42,7 @@ A motorpool generates no income and does not replace factories or ammunition dep
 ## How flights interact
 
 * **Strikeable.** Players can plan strike and BAI packages against a motorpool exactly like other theater objectives.
-* **Auto-targeted.** The AI commander plans strike and BAI packages (with escorts) against enemy motorpools that hold reserve armor. Targets are considered only when motorpools are enabled, the spawn cap is above zero, and the owning control point actually has reserves.
+* **Auto-targeted.** The AI commander considers enemy motorpools for an escorted BAI package, with STRIKE offered as a fallback when BAI cannot form. Targets are considered only when motorpools are enabled, the spawn cap is above zero, and the owning control point actually has reserves.
 * **Depot building is inert.** Bombing the Garage A building itself does nothing. It respawns every mission, produces no debrief loss, and never touches armor. Only the parked vehicles matter. The map always shows the depot as present, never "destroyed".
 * **Debrief.** Motorpool kills appear in the post-mission debrief as a "Motorpool units lost" row, with per-type detail lines.
 * **Map symbol.** A maintenance-facility installation symbol, distinct from armor groups.
