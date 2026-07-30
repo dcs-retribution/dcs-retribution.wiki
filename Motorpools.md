@@ -8,18 +8,21 @@ Place a **Garage A** fortification static (`Fortification.Garage_A`) in the camp
 
 ### Placement and orientation
 
-The authored Garage A is the motorpool's anchor:
+Place the Garage A marker at the building location and orient it in the direction the garage faces. Reserve space **behind the garage**, opposite its heading, for the motorpool vehicles.
 
-- Place the static where you want the building to stand. The building is rendered at that exact marker; it is not moved to another corner of the site.
-- Use the static's heading to choose the direction of the motorpool. The reserve-vehicle area follows the Garage A heading.
-- Plan clear terrain in the Garage A's local **+x/+y** direction. This is the side where the vehicle grid is built.
-- The first vehicle position is **150 ft along each local axis** from the Garage A marker, approximately 212 ft diagonally from the building.
-- The grid has **5 columns**. Vehicle spacing is **12 m** in both axes; columns therefore span 0, 12, 24, 36, and 48 m within the grid. Individual vehicle spacing remains in metres.
-- At the default cap, allow approximately **300 ft × 300 ft** for the complete motorpool site. The default rendered layout reaches roughly **310 ft** from the Garage A anchor along its longest grid axis. Exact occupied space depends on the number of reserve vehicles rendered.
+The first vehicle row begins approximately **45.72 m (150 ft) behind the Garage A marker**. Vehicles are spaced **12 m apart** across the row, perpendicular to the garage heading. Additional rows continue farther behind the garage.
 
-The layout rotates with the building. A heading of 0° points the local grid axes along the map axes; 90°, 180°, and 270° rotate the same layout clockwise. Any intermediate heading works the same way. The diagram shows the four cardinal cases.
+Examples:
 
-<img width="600" height="790" alt="motorpool-layout" src="https://github.com/user-attachments/assets/37ef5503-b169-4ddd-babc-cc6abed1421e" />
+- Garage facing north: vehicles spawn south of the garage in east-west rows.
+- Garage facing east: vehicles spawn west of the garage in north-south rows.
+- Garage facing south: vehicles spawn north of the garage in west-east rows.
+- Garage facing west: vehicles spawn east of the garage in south-north rows.
+
+For intermediate headings, the parking area rotates with the garage: vehicles remain behind the building, and each row remains perpendicular to the garage heading.
+
+<img width="1232" height="1650" alt="image" src="https://github.com/user-attachments/assets/2d5f24aa-4437-456f-b4d8-1f4e83283919" />
+
 
 ### Capture zone
 
