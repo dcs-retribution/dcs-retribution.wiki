@@ -1,4 +1,8 @@
-Running a Retribution mission with the dedicated server, even for single-player and <em>even on the same machine</em>, can significantly improve frame rates, but may cause AI wingmen to behave strangely during taxi.
+Running a Retribution mission with the dedicated server, even for single-player, can significantly improve frame rates, but may cause AI wingmen to behave strangely during taxi. While we have previously suggested running a server on the same machine as the client even for singleplayer as a way to improve performance, this no longer provides significant performance improvements since we now have a multi-threaded singleplayer client.
+
+## How performance degradation manifests differently on a server
+
+In singleplayer, the bottleneck is almost always the CPU, and performance issues manifest as low framerate or stuttering. On a server, performance issues do not manifest as low framerate because CPU cycles on the server are decoupled from framerate on the client. What you will see instead is aircraft flying backwards or warping/skipping around when the server is not able to keep up with the load.
 
 ## Dedicated Server set up without DCS server files
 
