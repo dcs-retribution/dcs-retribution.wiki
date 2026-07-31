@@ -2,6 +2,10 @@ Below are some of the settings that you can try adjusting to optimize the perfor
 
 Given the wide amount of differences between systems, it will take some trial and error for you to find the settings that work for your campaign. Don't be afraid to test out different settings to see how they impact your game!
 
+# The Number One FPS killer - Unit Count
+
+If you are having performance issues, the best way to resolve them is to reduce unit count, whether that is by reducing the number of squadrons, the number of aircraft in squadrons, or reducing the max number of frontline units (adjustable in the settings). While distant unit culling can be helpful on the old-style "full map" campaigns, it does not have much of an impact on newer campaigns.
+
 # Distant Unit Culling
 
 Enabling "Culling of distant units" in the [Mission Generator settings](Mission-Generator-settings#performance) can improve performance by removing some distant units from the generated mission. One could potentially turn on culling for the first turn (where performance will likely be the worst) and then reduce the distance or disable it entirely for subsequent turns.
