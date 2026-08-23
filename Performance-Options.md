@@ -37,7 +37,7 @@ DCS ground vehicle pathfinding AI is CPU heavy, especially when traversing long 
 
 # Skynet IADS Script
 
-Using Skynet can help improve performance as it manages most of the SAMs in the campaign and keeps them shut off until an enemy unit is within a pre-determined firing range. The trade-off is that, because Skynet-managed SAMs stay dark until they choose to engage, AI SEAD flights may be unable to prosecute their assigned SAM targets and can end up returning to base without a kill. Note that the Skynet IADS plugin is **enabled by default**; if you do not want it, you must turn it off in the plugin settings. Skynet is not required to get playable framerates in most campaigns, so weigh the pros and cons before relying on it for singleplayer.
+Using Skynet can help improve performance as it manages most of the SAMs in the campaign and keeps them shut off until an enemy unit is within a pre-determined firing range. The trade-off is that, because Skynet-managed SAMs stay dark until they choose to engage, AI SEAD flights may be unable to prosecute their assigned SAM targets and will very likely end up returning to base without attacking their target. Note that the Skynet IADS plugin is **enabled by default**; if you do not want it, you must turn it off in the plugin settings. Skynet is not required to get playable framerates in most campaigns, so weigh the pros and cons before relying on it for singleplayer.
 
 # Tacview
 
