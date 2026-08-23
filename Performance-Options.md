@@ -8,7 +8,7 @@ If you are having performance issues, the best way to resolve them is to reduce 
 
 # Distant Unit Culling
 
-Enabling "Culling of distant units" in the [Mission Generator settings](Mission-Generator-settings#performance) can improve performance by removing some distant units from the generated mission. One could potentially turn on culling for the first turn (where performance will likely be the worst) and then reduce the distance or disable it entirely for subsequent turns.
+Enabling "Culling of distant units" in the [Mission Generator settings](Mission-Generator-settings#performance) can improve performance by removing some distant units from the generated mission. One could potentially turn on culling for the first turn (where performance will likely be the worst) and then reduce the distance or disable it entirely for subsequent turns. The biggest impact will be seen on the old "full map" campaigns. On the newer and smaller campaigns, culling will have less of an impact and you will likely get a bigger performance boost by simply reducing overall unit account as described above.
 
 Distant unit culling removes all ground units (including buildings) that are beyond the set range from any culling exclusion zone. These culling exclusion zones are placed:
 
