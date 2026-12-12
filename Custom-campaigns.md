@@ -672,6 +672,27 @@ To define a AAA location, place a unit (red or blue) of any of the following typ
 * SPAAA Vulcan M163
 * SPAAA ZSU-23-4 Shilka "Gun Dish"
 
+#### Hand-placed air defense sites (FIXED)
+
+_Needs a build that includes [PR #983](https://github.com/dcs-retribution/dcs-retribution/pull/983)._
+
+The markers above place a stock layout around one unit. To lay out a site unit by unit instead, draw the whole site in the mission editor and name the vehicle group with the prefix `FIXED`, for example `FIXED SA-2 Damascus` or `FIXED-1`. The prefix is not case-sensitive. It must be followed by a space, a dash or another non-letter, or end the name, so a group named `FIXEDSITE` is not a FIXED site.
+
+* Draw it in either coalition. Like any objective, the site belongs to the closest control point, and nothing generates there while that control point is neutral.
+* Every unit spawns where it was drawn, with the heading it was drawn with.
+* A FIXED group is only ever an air defense site: long range, medium range or short range SAM, AAA or EWR. It is never read as a FOB, armor group, front line, convoy spawn or any other object, whatever its first unit.
+* Retribution works out the site's type from the preset group its units match best. Launchers and tracking radars count far more than guns, so an SA-2 site with heavy gun cover is still a medium range SAM. Units that no preset group names fall back to their own class (a lone SA-8 is short range, a lone EWR is an EWR). A group with no air defense unit does not generate, and the error is in the log.
+* On a long or medium range SAM site, the drawn short range SAMs, AAA and MANPADS form the site's point defense group in the IADS.
+
+**When the owning faction cannot field the drawn units**
+
+* Trucks always stay.
+* Support units the faction cannot field, such as a search radar or command post, are left out. The rest of the site still generates as drawn.
+* If the faction cannot field a drawn launcher or tracking radar, its own closest-matching system for that type of site goes into the drawn radar and launcher spots. Each of its radars takes the drawn radar spot that matches it best. Radars left without a spot go beside the site, and drawn spots left over stay empty. On a short range or AAA site, drawn guns the faction can field stay as drawn.
+* Only a faction with no system at all for the site's type gets a stock site instead, placed at the group's first unit with the usual downgrade (long range, then medium range, and so on). [Air defense overrides](#overriding-air-defensesam-generation) in the campaign yaml only apply to this stock site.
+
+The faction's stock layout can also add its optional extras (trucks, power, point defense) around the group's first unit. An extra that would stand within 15 m of another unit of the site is left out.
+
 ---
 ## Unit Type Quick Reference:
 
@@ -682,6 +703,7 @@ Long range SAM | Red | SAM Patriot LN M901<br />SAM SA-10 S-300PS "Grumble" TEL 
 Medium range SAM | Red | SAM Hawk LN M192<br />SAM NASAMS LN AIM-120B<br />SAM NASAMS LN AIM-120C<br />SAM SA-2 LN SM-90<br />SAM SA-3 S-125 LN 5P73 | 800ft
 Short range SAM | Red | SAM Avenger (Stinger)<br />SAM Rapier LN<br />SAM SA-19 Tunguska "Grison"<br />SAM SA-9 Strela 1 "Gaskin" TEL | 800ft
 AAA | Either | AAA 8,8cm Flak 18<br />SPAAA Vulcan M163<br />SPAAA ZSU-23-4 Shilka "Gun Dish" | 700ft
+[Hand-placed air defense site](#hand-placed-air-defense-sites-fixed) | Either | Any air defense units, in a group named `FIXED ...` | Room for the drawn site
 Factory | Blue| Workshop A | Building should fit
 Ammo Depot | Either | Ammunition depot | 350ft
 Strike target | Either | Tech combine | 350ft
