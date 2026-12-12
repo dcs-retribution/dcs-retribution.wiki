@@ -674,8 +674,6 @@ To define a AAA location, place a unit (red or blue) of any of the following typ
 
 #### Hand-placed air defense sites (FIXED)
 
-_Needs a build that includes [PR #983](https://github.com/dcs-retribution/dcs-retribution/pull/983)._
-
 The markers above place a stock layout around one unit. To lay out a site unit by unit instead, draw the whole site in the mission editor and name the vehicle group with the prefix `FIXED`, for example `FIXED SA-2 Damascus` or `FIXED-1`. The prefix is not case-sensitive. It must be followed by a space, a dash or another non-letter, or end the name, so a group named `FIXEDSITE` is not a FIXED site.
 
 * Draw it in either coalition. Like any objective, the site belongs to the closest control point, and nothing generates there while that control point is neutral.
